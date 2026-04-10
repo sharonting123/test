@@ -1,0 +1,9 @@
+results/*.json
+results/*.md
+results/*.xlsx
+config/eas_models.json
+config/mysql.local.json
+.env
+__pycache__/
+*.pyc
+.venv/

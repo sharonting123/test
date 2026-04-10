@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-04-06 03:10:33",
+  "models": {
+    "chatglm2-6b": {
+      "model": "chatglm2-6b",
+      "max_new_tokens": 128,
+      "warmup": 1,
+      "vllm_support": "未测",
+      "int4_note": "未测",
+      "ttft_ms": 35.55,
+      "decode_tokens_per_s": 25.24,
+      "approx_new_tokens": 128,
+      "vram_peak_gb": 12.531,
+      "transformers_ok": true,
+      "transformers_display": "是"
+    }
+  }
+}

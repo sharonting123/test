@@ -1,0 +1,304 @@
+{
+  "items": [
+    {
+      "gold_sql": "SELECT project_no, bid_amount FROM shggzy_bid_result WHERE bid_amount > 1000000 AND bid_content LIKE '%询价%';",
+      "ref_exec_error": null,
+      "question": "中标金额在100万以上且采购方式为询价的项目有哪些？",
+      "exact_match": false,
+      "zeroshot": {
+        "pred_sql": "SELECT id, title, project_no, bid_amount \nFROM shggzy_bid_result \nWHERE bid_amount > 1000000 \n  AND bid_content LIKE '%询价%' \nORDER BY bid_amount DESC;",
+        "valid": true,
+        "exec_acc": true,
+        "pred_exec_error": null
+      },
+      "fewshot": {
+        "pred_sql": "<think>\n好的，用户的问题是：“中标金额在100万以上且采购方式为询价的项目有哪些？”我需要根据提供的数据库表结构来生成对应的SQL查询语句。\n\n首先，分析用户的需求。用户提到了两个条件：中标金额超过100万，以及采购方式为询价。但根据表结构说明，表中没有专门的采购方式字段，比如purchase_method。因此，我需要查看可用的字段，看看如何判断采购方式。\n\n表中有一个bid_content字段，是公告正文，其中提到“采购方式”可能在正文中以某种形式出现。例如，可能在bid_content中包含“询价”这样的关键词。因此，需要使用LIKE来搜索bid_content中是否包含“询价”。\n\n接下来，处理金额条件。中标金额存储在bid_amount字段，类型是DECIMAL，所以可以直接比较。用户要求100万以上，即1000000元。因此，条件是bid_amount > 1000000。\n\n然后，用户问的是“项目有哪些”，通常需要返回项目编号和中标金额，可能还需要其他信息，但根据示例，用户可能只需要项目编号和金额。但根据示例中的情况，比如示例1返回的是project_no和bid_amount，所以这里可能也类似。不过用户的问题没有明确说明要哪些字段，但根据常规需求，可能需要显示项目编号、中标金额、采购方式（虽然采购方式可能需要从bid_content中提取），但根据表结构，无法直接获取采购方式，只能通过bid_content中的内容来判断。\n\n因此，SQL语句需要从shggzy_bid_result表中选择相关字段，如project_no、bid_amount，并且在WHERE子句中使用两个条件：bid_amount > 1000000，并且bid_content LIKE '%询价%'。此外，可能需要考虑是否需要对结果进行排序，但用户没有提到，所以可能不需要。另外，是否需要使用YEAR函数？用户的问题中没有涉及年份，所以不需要。\n\n需要注意的是，表中没有project_name字段，所以不能使用该字段，只能用project_no。同时，用户提到如果问题涉及采购方式且表中无专列，可以对bid_content或title使用LIKE。这里采购方式是询价，所以应该用bid_content LIKE '%询价%'。\n\n综上，生成的SQL应该是选择project_no和bid_amount，其中bid_amount",
+        "valid": false,
+        "exec_acc": null
+      }
+    },
+    {
+      "gold_sql": "SELECT CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END AS purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END ORDER BY total DESC;",
+      "ref_exec_error": null,
+      "valid": false,
+      "question": "各采购方式的中标总金额分别是多少？（统计序号4）",
+      "exact_match": false,
+      "exec_acc": null,
+      "zeroshot": {
+        "pred_sql": "<think>\n好的，用户的问题是“各采购方式的中标总金额分别是多少？（统计序号4）”。首先，我需要理解用户的需求。他们想要按采购方式分类，统计每个类别的中标总金额。但根据提供的表结构，发现并没有直接存储采购方式的字段，比如purchase_method。所以需要想办法从现有字段中提取采购方式的信息。\n\n查看表结构，发现bid_content字段是公告正文，其中提到“二、项目名称”部分可能包含项目信息，但用户说明中提到，如果问题涉及采购方式且表中无专列，可以对bid_content或title使用LIKE。因此，可能需要通过正则表达式或字符串匹配来从bid_content中提取采购方式。\n\n不过，用户的问题中提到“采购方式”，而表中没有对应的列，所以必须从bid_content中查找。可能的采购方式如公开招标、邀请招标、竞争性谈判等，这些关键词可能出现在公告正文中。因此，需要使用正则表达式或LIKE来匹配这些关键词。\n\n接下来，考虑如何编写SQL。由于采购方式可能以不同的形式出现，可能需要使用正则表达式来提取。例如，使用REGEXP_SUBSTR或类似函数来提取采购方式的关键词。但MySQL的正则函数可能有限，可能需要使用SUBSTRING_INDEX和LOCATE等函数组合来处理。\n\n不过，用户可能希望直接使用LIKE来匹配常见的采购方式关键词。例如，假设采购方式可能出现在bid_content中，可以使用多个LIKE条件来匹配不同的采购方式，然后进行分组统计。\n\n但这样可能会比较复杂，因为需要处理多个可能的采购方式。另一种方法是使用正则表达式来匹配所有可能的采购方式，并提取出来。例如，使用REGEXP_SUBSTR(bid_content, '公开招标|邀请招标|竞争性谈判|单一来源|询价')，然后将结果作为采购方式分类。\n\n不过，考虑到用户可能没有提供具体的采购方式列表，可能需要更通用的方法。或者，可能用户的问题中的“采购方式”是指从bid_content中提取的某个字段，比如在标题或正文中的某个部分。\n\n另外，用户提到“统计序号4”，可能是指统计的第四个部分，但不确定具体含义，可能需要忽略或按常规处理。\n\n综合来看，正确的做法是：由于表中没有采购方式字段，必须从bid_content中提取。因此，使用正则表达式或LIKE来匹配采购方式关键词"
+      },
+      "fewshot": {
+        "pred_sql": "<think>\n好的，用户的问题是“各采购方式的中标总金额分别是多少？（统计序号4）”。首先，我需要理解用户的需求。他们想要按采购方式统计中标总金额。但根据提供的表结构，发现表中并没有直接存储采购方式的字段，比如purchase_method。这时候需要看说明部分，说明中提到，如果问题涉及采购方式且表中无专列，可以对bid_content或title使用LIKE。\n\n所以，我需要从bid_content字段中提取采购方式的信息。但如何提取呢？可能需要通过关键字来识别采购方式。例如，采购方式可能在公告正文中以某种方式提及，比如“公开招标”、“邀请招标”等。但用户的问题中没有给出具体的关键词，所以可能需要假设采购方式的信息存在于bid_content中，并通过LIKE来匹配。\n\n不过，直接使用LIKE可能不够准确，因为无法确定具体的关键词。但根据问题要求，当表中没有专列时，只能对bid_content使用LIKE。因此，可能需要根据常见的采购方式关键词来过滤，比如“公开招标”、“竞争性谈判”等。但用户的问题并没有给出具体的采购方式名称，所以可能需要将采购方式作为字段名，但表中没有，所以可能需要使用bid_content中的内容作为采购方式的标识。\n\n或者，可能用户提到的“采购方式”在表中没有对应的列，所以需要从bid_content中提取。但如何提取呢？比如，可能采购方式出现在bid_content的某个位置，比如“采购方式：公开招标”之类的。但如果没有明确的字段，可能需要使用正则表达式或者关键字匹配，但MySQL的LIKE不支持正则，只能使用通配符。\n\n这时候可能需要假设用户希望根据bid_content中的某些关键词来分类采购方式，但如果没有明确的指示，可能无法准确提取。但根据问题要求，必须使用bid_content或title进行LIKE查询。因此，可能需要将采购方式作为LIKE的条件，但用户的问题并没有给出具体的采购方式名称，所以可能需要重新理解问题。\n\n或者，用户可能误以为表中有purchase_method字段，但实际上没有。因此，正确的做法是根据问题中的“采购方式”来判断，可能需要从bid_content中提取，但如何提取呢？例如，可能采购方式出现在bid_content的某个位置，比如“采购方式：公开招标”，所以可以使用LIKE '%公开招标%'来匹配。但用户的问题并没有给出具体的采购方式名称，"
+      }
+    },
+    {
+      "gold_sql": "SELECT project_no, winner, bid_amount FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 3;",
+      "ref_exec_error": null,
+      "valid": true,
+      "question": "中标金额排名前3的项目信息",
+      "exact_match": false,
+      "exec_acc": false,
+      "zeroshot": {
+        "pred_sql": "SELECT * FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 3;",
+        "pred_exec_error": null
+      },
+      "fewshot": {
+        "pred_sql": "SELECT *。不过，有时候SELECT *可能不太高效，但根据用户的问题，可能更倾向于直接获取所有字段。\n\n所以最终的SQL应该是SELECT * FROM shggzy_bid_result ORDER BY bid_amount DESC;",
+        "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '。不过，有时候SELECT *可能不太高效，但根据用户的问题，可' at line 1\")\n[SQL: SELECT *。不过，有时候SELECT *可能不太高效，但根据用户的问题，可能更倾向于直接获取所有字段。\n\n所以最终的SQL应该是SELECT * FROM shggzy_bid_result ORDER BY bid_amount DESC;]\n(Background on this error at: https://sqlalche.me/e/20/f405)"
+      }
+    },
+    {
+      "gold_sql": "SELECT CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END AS purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END ORDER BY total DESC;",
+      "ref_exec_error": null,
+      "question": "各采购方式的中标总金额分别是多少？（统计序号34）",
+      "exact_match": false,
+      "zeroshot": {
+        "pred_sql": "SELECT \n    REGEXP_SUBSTR(bid_content, '公开招标|邀请招标|竞争性谈判|单一来源|询价', 1, 1) AS procurement_method,\n    SUM(bid_amount) AS total_amount\nFROM shggzy_bid_result\nGROUP BY procurement_method;",
+        "valid": true,
+        "exec_acc": false,
+        "pred_exec_error": null
+      },
+      "fewshot": {
+        "pred_sql": "<think>\n好的，用户的问题是“各采购方式的中标总金额分别是多少？（统计序号34）”。首先，我需要理解用户的需求。他们想要按采购方式统计中标总金额。但根据提供的表结构，发现表中并没有直接存储采购方式的字段，比如purchase_method。这时候需要看是否有其他字段可以间接获取采购方式的信息。\n\n查看表结构，发现有一个bid_content字段，它是公告正文，其中规范的“项目名称”写在“二、项目名称”段。虽然用户提到如果问题涉及采购方式且表中无专列，可以对bid_content或title使用LIKE。但这里用户的问题是关于采购方式的，而表中没有对应的列，所以可能需要从bid_content中提取采购方式的信息。\n\n不过，用户的问题可能是指采购方式，比如公开招标、邀请招标等，这些信息可能在公告正文中提及。但如何从bid_content中提取呢？可能需要使用LIKE来查找包含特定采购方式关键词的行。但问题在于，用户并没有给出具体的采购方式名称，而是要求统计各采购方式的总金额，这可能意味着需要根据某些关键词来分类。\n\n但根据用户提供的示例，比如示例4中使用YEAR函数来处理日期，而这里可能需要类似的方法。不过，由于没有采购方式的字段，可能需要假设用户可能是指通过某些关键词来识别采购方式，比如在bid_content中查找“公开招标”、“邀请招标”等关键词。但如果没有明确的字段，这样的查询可能不够准确。\n\n或者，可能用户提到的“采购方式”是指其他字段，比如agency（代理机构）或者bidder（采购人），但根据表结构，这些字段可能不直接对应采购方式。这时候可能需要进一步确认，但根据现有信息，只能基于表结构来处理。\n\n另一个可能性是，用户可能误以为存在purchase_method字段，但实际上表中没有。因此，可能需要向用户澄清，但根据要求，必须根据现有表结构生成SQL。因此，可能需要使用bid_content中的信息来判断采购方式，例如通过LIKE来匹配某些关键词。\n\n例如，假设采购方式可能在bid_content中出现，比如“公开招标”或“邀请招标”，那么可以使用LIKE来筛选这些行，然后按不同的采购方式进行分组，计算总金额。但这样做的问题在于，如何确定不同的采购方式对应的关键词，以及如何正确分类。\n\n不过，用户的问题可能更倾向于统计所有采购",
+        "valid": false,
+        "exec_acc": null
+      }
+    },
+    {
+      "gold_sql": "SELECT winner, YEAR(publish_date) AS yr, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY winner, YEAR(publish_date) HAVING cnt >= 3;",
+      "ref_exec_error": null,
+      "valid": true,
+      "question": "哪些中标供应商在同一年内中标了3个及以上项目？",
+      "pred_exec_error": null,
+      "exec_acc": true,
+      "zeroshot": {
+        "pred_sql": "SELECT winner, YEAR(publish_date) AS year, COUNT(*) AS bid_count\nFROM shggzy_bid_result\nGROUP BY winner, YEAR(publish_date)\nHAVING COUNT(*) >= 3;",
+        "exact_match": false
+      },
+      "fewshot": {
+        "pred_sql": "SELECT winner, YEAR(publish_date) AS yr, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY winner, YEAR(publish_date) HAVING cnt >= 3;",
+        "exact_match": true
+      }
+    },
+    {
+      "gold_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE YEAR(publish_date)=2028;",
+      "ref_exec_error": null,
+      "pred_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE YEAR(publish_date) = 2028;",
+      "valid": true,
+      "question": "2028年公示的中标记录共有多少条？",
+      "pred_exec_error": null,
+      "exact_match": false,
+      "exec_acc": true
+    },
+    {
+      "gold_sql": "SELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;",
+      "ref_exec_error": null,
+      "pred_sql": "SELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;",
+      "valid": true,
+      "question": "数据库中共有多少个不同的中标供应商？",
+      "pred_exec_error": null,
+      "exact_match": true,
+      "exec_acc": true
+    },
+    {
+      "gold_sql": "SELECT CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END AS purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END ORDER BY total DESC;",
+      "ref_exec_error": null,
+      "question": "各采购方式的中标总金额分别是多少？（统计序号75）",
+      "exact_match": false,
+      "zeroshot": {
+        "pred_sql": "SELECT 采购方式, SUM(bid_amount) FROM 表 GROUP BY 采购方式。但采购方式需要从bid_content中提取，所以需要使用子查询或者在SELECT中使用CASE语句来分类。\n\n可能的解决方案是使用CASE WHEN来判断bid_content中是否包含特定采购方式的关键词，然后进行分组。例如：\n\nSELECT \n  CASE \n    WHEN bid_content LIKE '%公开招标%' THEN '公开招标'\n    WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判'\n    -- 其他采购方式...\n    ELSE '其他'\n  END AS;",
+        "valid": true,
+        "exec_acc": false,
+        "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '可能的解决方案是使用CASE WHEN来判断bid_content中是否包含特定' at line 3\")\n[SQL: SELECT 采购方式, SUM(bid_amount) FROM 表 GROUP BY 采购方式。但采购方式需要从bid_content中提取，所以需要使用子查询或者在SELECT中使用CASE语句来分类。\n\n可能的解决方案是使用CASE WHEN来判断bid_content中是否包含特定采购方式的关键词，然后进行分组。例如：\n\nSELECT \n  CASE \n    WHEN bid_content LIKE '%%公开招标%%' THEN '公开招标'\n    WHEN bid_con"
+      },
+      "fewshot": {
+        "pred_sql": "<think>\n好的，用户的问题是“各采购方式的中标总金额分别是多少？（统计序号75）”。首先，我需要理解用户的需求。他们想要按采购方式统计中标总金额。但根据提供的表结构，发现表中并没有直接存储采购方式的字段，比如purchase_method。这时候需要看如何获取采购方式的信息。\n\n根据表结构说明，如果问题涉及采购方式且表中无专列，可以对bid_content或title使用LIKE。所以，采购方式可能隐藏在bid_content字段中。通常，采购方式可能在公告的某个段落里提到，比如“采购方式：公开招标”或者类似的表述。因此，需要从bid_content中提取采购方式的信息。\n\n接下来，我需要确定如何从bid_content中提取采购方式。可能需要使用LIKE语句来匹配包含采购方式关键词的行。例如，采购方式可能包括“公开招标”、“邀请招标”、“竞争性谈判”等。但用户的问题中没有给出具体的采购方式名称，所以可能需要使用正则表达式或者多个LIKE条件来捕获不同的采购方式。\n\n不过，直接使用LIKE可能会比较复杂，因为需要覆盖所有可能的采购方式。但根据用户的问题，可能只需要统计不同采购方式的总金额，而不需要具体每个方式的名称。但这里可能需要先提取采购方式，再进行分组汇总。\n\n但问题在于，如何从bid_content中准确提取采购方式。例如，可能需要查找包含“采购方式”的段落，然后提取后面的文本。但MySQL的字符串函数可能不足以处理复杂的提取，所以可能需要使用正则表达式或者子字符串函数。不过，考虑到用户可能没有提供具体的采购方式名称，可能需要假设采购方式在bid_content中以某种方式出现，比如“采购方式：”后面跟着具体的名称。\n\n因此，可能需要使用LIKE '采购方式：% '来匹配采购方式的行，然后提取后面的文本。但具体如何提取，可能需要使用SUBSTRING_INDEX和SUBSTRING函数来处理。例如，假设采购方式在bid_content中以“采购方式：”开头，后面跟着具体的名称，那么可以使用SUBSTRING_INDEX来提取这部分内容。\n\n不过，这可能比较复杂，而且用户的问题可能希望直接使用现有的字段。但根据表结构，确实没有purchase_method字段，所以必须从bid_content中提取。因此，可能需要使用正则表达式来匹配采购方式的关键词，比如使用REGEXP来查找包含",
+        "valid": false,
+        "exec_acc": null
+      }
+    },
+    {
+      "gold_sql": "SELECT project_no, winner, publish_date FROM shggzy_bid_result WHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 28 DAY) ORDER BY publish_date DESC;",
+      "ref_exec_error": null,
+      "valid": true,
+      "question": "最近28天内公示的中标记录",
+      "exact_match": false,
+      "exec_acc": false,
+      "zeroshot": {
+        "pred_sql": "SELECT * FROM shggzy_bid_result WHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 28 DAY) AND winner IS NOT NULL ORDER BY publish_date DESC;",
+        "pred_exec_error": null
+      },
+      "fewshot": {
+        "pred_sql": "SELECT *可能更合适，但需要确认是否允许使用通配符。\n\n不过，根据示例中的情况，比如示例1和示例3，他们选择了具体的字段。但用户的问题没有指定具体字段，所以可能需要返回所有字段。不过，有时候可能需要根据业务需求选择必要的字段。但根据问题描述，用户可能只需要所有相关的中标记录，所以使用SELECT *可能更合适。不过，可能更规范的做法是选择必要的字段，比如title、project_no、publish_date、bid_amount等。但如果没有明确说明，可能需要使用SELECT *，或者根据示例中的情况，可能用户希望获取所有字段。\n\n不过，考虑到数据库表结构中有很多字段，可能用户需要的是所有相关信息，所以使用SELECT *。但有时候，可能更倾向于选择关键字段，比如标题、项目编号、金额、日期等。但根据示例中的情况，比如示例1选择了project_no和bid_amount，所以可能用户希望获取关键信息。但问题中没有明确说明，所以可能需要;",
+        "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '可能更合适，但需要确认是否允许使用通配符。\\n\\n不过，根据' at line 1\")\n[SQL: SELECT *可能更合适，但需要确认是否允许使用通配符。\n\n不过，根据示例中的情况，比如示例1和示例3，他们选择了具体的字段。但用户的问题没有指定具体字段，所以可能需要返回所有字段。不过，有时候可能需要根据业务需求选择必要的字段。但根据问题描述，用户可能只需要所有相关的中标记录，所以使用SELECT *可能更合适。不过，可能更规范的做法是选择必要的字段，比如title、project_no、publish_date、bid_amount等。但如果没有明确说明，可能需要使用SELECT *，或者根据示例中的情况"
+      }
+    },
+    {
+      "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2026 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+      "ref_exec_error": null,
+      "valid": true,
+      "question": "2026年每个月的中标项目数量统计",
+      "pred_exec_error": null,
+      "exact_match": false,
+      "exec_acc": true,
+      "zeroshot": {
+        "pred_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS count\nFROM shggzy_bid_result\nWHERE YEAR(publish_date) = 2026\nGROUP BY DATE_FORMAT(publish_date, '%Y-%m')\nORDER BY month;"
+      },
+      "fewshot": {
+        "pred_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2026 GROUP BY month ORDER BY month;"
+      }
+    },
+    {
+      "gold_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE agency LIKE '%上海建实财务监理有限公司%' AND YEAR(publish_date)=2028;",
+      "ref_exec_error": null,
+      "pred_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE agency = '上海建实财务监理有限公司' AND YEAR(publish_date) = 2028;",
+      "valid": true,
+      "question": "上海建实财务监理有限公司在2028年代理了多少个项目？",
+      "pred_exec_error": null,
+      "exact_match": false,
+      "exec_acc": true
+    },
+    {
+      "gold_sql": "SELECT project_no FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 1 OFFSET 14;",
+      "ref_exec_error": null,
+      "valid": true,
+      "question": "中标金额排名第15的项目编号是什么？",
+      "pred_exec_error": null,
+      "exact_match": false,
+      "zeroshot": {
+        "pred_sql": "SELECT project_no FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 14,1;",
+        "exec_acc": true
+      },
+      "fewshot": {
+        "pred_sql": "SELECT project_no FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 1,1;",
+        "exec_acc": false
+      }
+    },
+    {
+      "gold_sql": "SELECT agency, AVG(bid_amount) AS avg_amt FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amt DESC LIMIT 1;",
+      "ref_exec_error": null,
+      "valid": true,
+      "question": "平均中标金额最高的前1个代理机构",
+      "pred_exec_error": null,
+      "exact_match": false,
+      "exec_acc": true,
+      "zeroshot": {
+        "pred_sql": "SELECT agency, AVG(bid_amount) AS avg_amount \nFROM shggzy_bid_result \nGROUP BY agency \nORDER BY avg_amount DESC \nLIMIT 1;"
+      },
+      "fewshot": {
+        "pred_sql": "SELECT agency, AVG(bid_amount) AS avg_amount FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amount DESC LIMIT 1;"
+      }
+    },
+    {
+      "gold_sql": "SELECT winner, COUNT(*) AS cnt, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY winner HAVING cnt > 5 ORDER BY total DESC;",
+      "ref_exec_error": null,
+      "valid": true,
+      "question": "中标过5个以上项目的中标供应商名单及其总中标金额",
+      "exact_match": false,
+      "zeroshot": {
+        "pred_sql": "SELECT winner, COUNT(*) AS project_count, SUM(bid_amount) AS total_amount\nFROM shggzy;",
+        "exec_acc": false,
+        "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1146, \"Table 'bidding.shggzy' doesn't exist\")\n[SQL: SELECT winner, COUNT(*) AS project_count, SUM(bid_amount) AS total_amount\nFROM shggzy;]\n(Background on this error at: https://sqlalche.me/e/20/f405)"
+      },
+      "fewshot": {
+        "pred_sql": "SELECT winner, SUM(bid_amount) AS total_amount FROM shggzy_bid_result GROUP BY winner HAVING COUNT(*) > 5;",
+        "exec_acc": true,
+        "pred_exec_error": null
+      }
+    },
+    {
+      "gold_sql": "SELECT agency, AVG(bid_amount) AS avg_amt FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amt DESC LIMIT 3;",
+      "ref_exec_error": null,
+      "valid": true,
+      "question": "平均中标金额最高的前3个代理机构",
+      "pred_exec_error": null,
+      "exact_match": false,
+      "exec_acc": true,
+      "zeroshot": {
+        "pred_sql": "SELECT agency, AVG(bid_amount) AS avg_amount\nFROM shggzy_bid_result\nGROUP BY agency\nORDER BY avg_amount DESC\nLIMIT 3;"
+      },
+      "fewshot": {
+        "pred_sql": "SELECT agency, AVG(bid_amount) AS avg_amount FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amount DESC LIMIT 3;"
+      }
+    },
+    {
+      "gold_sql": "SELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;",
+      "ref_exec_error": null,
+      "pred_sql": "SELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;",
+      "valid": true,
+      "question": "数据库中共有多少个不同的中标供应商？",
+      "pred_exec_error": null,
+      "exact_match": true,
+      "exec_acc": true
+    },
+    {
+      "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2027 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+      "ref_exec_error": null,
+      "valid": true,
+      "question": "2027年每个月的中标项目数量统计",
+      "zeroshot": {
+        "pred_sql": "SELECT DATE;",
+        "exact_match": false,
+        "exec_acc": false,
+        "pred_exec_error": "OperationalError: (pymysql.err.OperationalError) (1054, \"Unknown column 'DATE' in 'field list'\")\n[SQL: SELECT DATE;]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)"
+      },
+      "fewshot": {
+        "pred_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2027 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+        "exact_match": true,
+        "exec_acc": true,
+        "pred_exec_error": null
+      }
+    },
+    {
+      "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2025 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+      "ref_exec_error": null,
+      "valid": true,
+      "question": "2025年每个月的中标项目数量统计",
+      "exact_match": false,
+      "zeroshot": {
+        "pred_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(id) AS count\nFROM shggzy_bid_result\nWHERE DATE_FORMAT(publish_date, '%Y') = '2025'\nGROUP BY DATE_FORMAT(publish_date, '%Y-%m')\nORDER BY month;",
+        "exec_acc": true,
+        "pred_exec_error": null
+      },
+      "fewshot": {
+        "pred_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT;",
+        "exec_acc": false,
+        "pred_exec_error": "OperationalError: (pymysql.err.OperationalError) (1054, \"Unknown column 'publish_date' in 'field list'\")\n[SQL: SELECT DATE_FORMAT(publish_date, '%%Y-%%m') AS month, COUNT;]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)"
+      }
+    },
+    {
+      "gold_sql": "SELECT agency, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY agency ORDER BY cnt DESC LIMIT 10;",
+      "ref_exec_error": null,
+      "valid": true,
+      "question": "按代理机构统计代理项目数，取前10名",
+      "pred_exec_error": null,
+      "exec_acc": true,
+      "zeroshot": {
+        "pred_sql": "SELECT agency, COUNT(*) AS count FROM shggzy_bid_result GROUP BY agency ORDER BY count DESC LIMIT 10;",
+        "exact_match": false
+      },
+      "fewshot": {
+        "pred_sql": "SELECT agency, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY agency ORDER BY cnt DESC LIMIT 10;",
+        "exact_match": true
+      }
+    },
+    {
+      "gold_sql": "SELECT project_no, publish_date FROM shggzy_bid_result WHERE publish_date BETWEEN '2026-04-01' AND '2026-06-30';",
+      "ref_exec_error": null,
+      "valid": false,
+      "question": "2026年第2季度发布的中标公告列表",
+      "exact_match": false,
+      "exec_acc": null,
+      "zeroshot": {
+        "pred_sql": "<think>\n好的，我需要处理用户的问题：“2026年第2季度发布的中标公告列表”。首先，用户想要的是2026年第二季度发布的中标公告。根据数据库表结构，相关的字段是publish_date，也就是公示日期。\n\n首先，确定时间范围。第二季度是4月、5月、6月。所以需要筛选publish_date在2026年4月1日到2026年6月30日之间的记录。这里需要注意日期的格式，表中的publish_date是DATE类型，所以可以直接比较日期值。\n\n接下来，用户提到的是“中标公告列表”，对应的表是shggzy_bid_result，所以查询的主体是这个表。需要选择哪些字段呢？用户可能需要基本的信息，比如标题、项目编号、公示日期、中标供应商、中标金额等。但用户没有明确说明，所以应该选择常用的字段，比如title、project_no、publish_date、winner、bid_amount，可能还有detail_url以便查看详细信息。不过用户可能只需要列表，所以可能不需要所有字段，但根据常规需求，选择关键字段比较合理。\n\n另外，用户的问题中没有提到其他过滤条件，比如特定的项目编号、供应商名称或金额范围，所以不需要额外的WHERE条件，除了时间范围。但需要确认是否要按时间排序，比如按publish_date降序排列，这样最新的公告在前。不过用户没有明确说明排序方式，但通常列表会按时间倒序排列，所以加上ORDER BY publish_date DESC可能更符合预期。\n\n另外，是否需要分页？用户没有提到，所以暂时不考虑LIMIT和OFFSET。此外，是否需要去重？表中有一个url_hash字段用于去重，但用户的问题没有提到重复的问题，所以可能不需要处理。\n\n现在，构建SQL语句。SELECT需要哪些字段？可能包括title、project_no、publish_date、winner、bid_amount、detail_url。但用户可能只需要标题和日期，或者更多。不过根据问题中的“列表”，可能需要足够的信息让用户识别公告，所以选择title、publish_date、winner、bid_amount，以及detail_url以便查看详细内容。但用户可能没有指定，所以可能需要选择所有相关字段，或者根据常见情况选择关键字段。\n\n另外，注意日期过滤的正确性。使用DATE_FORMAT可能不是必须的，因为publish_date已经是DATE类型，直接比较日期范围更直接。例如，publish_date >= '2026-04-"
+      },
+      "fewshot": {
+        "pred_sql": "<think>\n好的，用户的问题是“2026年第2季度发布的中标公告列表”。我需要将这个问题转换成标准的MySQL查询语句。首先，我需要理解用户的需求。用户想要的是2026年第二季度发布的所有中标公告的列表。这里的关键词是“2026年第2季度”和“中标公告列表”。\n\n首先，确定时间范围。第二季度通常指的是4月、5月、6月。所以需要过滤publish_date字段在这些月份内的记录。根据数据库表结构，publish_date是DATE类型，所以可以使用DATE_FORMAT函数来提取年份和季度，或者直接比较月份。\n\n不过，用户可能希望更精确地匹配季度。MySQL中没有直接的季度函数，但可以通过比较月份来实现。例如，第二季度包括4月、5月、6月。因此，可以使用WHERE子句来筛选publish_date在'2026-04-01'到'2026-06-30'之间的记录。\n\n另外，用户提到“中标公告列表”，所以需要选择相关的字段。通常，可能需要标题、项目编号、发布日期、中标金额等信息。但用户没有明确指定字段，所以可能需要选择所有相关字段，或者根据示例中的情况，可能选择标题、项目编号、金额等。但根据示例，比如示例1中选择了project_no和bid_amount，而示例3选择了project_no和bid_amount。但用户的问题只是要列表，可能需要更全面的信息，比如标题、日期、中标供应商等。\n\n不过，根据示例中的情况，可能用户希望得到所有相关字段，或者至少包括标题和日期。但需要确认。例如，示例1中的查询选择了project_no和bid_amount，而示例2是统计，所以可能用户需要的是所有字段，或者至少标题和日期。但问题中没有明确说明，所以可能需要选择所有字段，或者根据常见情况选择标题、项目编号、发布日期等。\n\n另外，用户可能希望结果按时间排序，比如按发布日期升序排列，这样列表会更有序。例如，示例1中按bid_amount排序，而示例3可能按时间排序。但用户的问题中没有提到排序，但可能隐含按时间顺序排列。\n\n现在，考虑如何构造SQL语句。首先，选择需要的字段，比如title、project_no、publish_date、winner、bid_amount等。"
+      }
+    }
+  ],
+  "modes": [
+    "zeroshot",
+    "fewshot"
+  ]
+}

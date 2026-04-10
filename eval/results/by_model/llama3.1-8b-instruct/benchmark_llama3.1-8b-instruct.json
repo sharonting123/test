@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-04-07 06:35:23",
+  "models": {
+    "llama3.1-8b-instruct": {
+      "model": "llama3.1-8b-instruct",
+      "max_new_tokens": 128,
+      "warmup": 1,
+      "vllm_support": "未测",
+      "int4_note": "未测",
+      "ttft_ms": 47.69,
+      "decode_tokens_per_s": 26.86,
+      "approx_new_tokens": 127,
+      "vram_peak_gb": 16.105,
+      "transformers_ok": true,
+      "transformers_display": "是"
+    }
+  }
+}

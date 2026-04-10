@@ -1,0 +1,2745 @@
+{
+  "qwen3-8b-instruct": {
+    "classification": {
+      "zeroshot": {
+        "metrics": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "accuracy_lenient": 1.0,
+          "macro_f1_lenient": 1.0,
+          "per_class": {
+            "A": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "F": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "n_samples": 20,
+          "n_unknown": 0,
+          "details": [
+            {
+              "question": "2046年按代理机构统计各机构代理项目数并排序？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我现在需要处理用户的问题：“2046年按代理机构统计各机构代理项目数并排序？”。首先，我要确定这个问题属于A类还是F类。\n\n首先看问题内容。用户询问的是2046年的数据，具体是按代理机构统计项目数并排序。这里的关键点在于数据查询，涉及到具体的数值统计和排序，这通常需要访问数据库或数据表来获取结果。用户没有提到任何政策、法规或操作规范的问题，而是明确要求统计数据。因此，这应该属于库表查询，也就是A类问题。\n\n不过，我需要确认一下时间是否合理。2046年是一个未来的时间点，当前是2023年，所以这个时间可能有问题。但用户可能是在测试或者假设未来的情况。不管时间是否正确，问题的结构仍然是在请求数据查询，因此分类不变。如果用户的问题涉及政策或法规，比如询问如何处理未来的数据统计，那可能属于F类，但这里没有这样的内容。因此，正确分类应该是A类。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2029年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是关于2029年公示数据中中标金额排前5名的项目编号和金额。首先，问题涉及具体的数据，即项目编号和金额，这些信息通常存储在数据库中。用户要求的是具体的数值和排名，这需要查询数据库来获取准确的结果。因此，这个问题属于库表查询，即A类。没有涉及政策或法规的内容，所以不是F类。确认后，应返回A。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2080年哪家供应商中标次数最多？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是“2080年哪家供应商中标次数最多？”。首先，问题询问的是具体年份（2080年）中标次数最多的供应商，这明显涉及具体数据，比如供应商名称和中标次数。这类信息通常存储在数据库中，可以通过查询获得明确答案。因此，这应该属于A类（库表查询）。不过，需要注意2080年可能是一个未来的时间点，当前数据中可能没有相关记录，但分类标准是基于问题是否需要查询数据库，而不是数据是否存在。所以，正确分类应该是A类。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2074年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是关于2074年公示数据中中标金额前五名的项目编号和金额。首先，问题涉及具体的数据查询，即中标金额和项目编号，这些信息通常存储在数据库中。用户明确要求的是数值和具体的项目信息，这属于库表查询的范畴。此外，问题中没有提到任何政策、法规或操作规范，因此不需要涉及政策咨询。所以，这个问题应该归类为A类。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2069年数据范围内，哪些中标供应商在同一年内至少中标了20个项目？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我现在需要处理用户的问题：“2069年数据范围内，哪些中标供应商在同一年内至少中标了20个项目？”首先，我要确定这个问题属于A类还是F类。\n\n首先，用户的问题涉及具体的数据查询，特别是关于中标供应商的数量和项目数量。用户明确提到了“2069年数据范围内”和“至少中标了20个项目”，这显然是在询问具体的数据库记录。这类问题通常需要访问数据库来获取准确的供应商名单和对应的项目数量。因此，这应该属于A类问题，即库表查询。\n\n接下来，我需要确认是否存在可能的政策咨询成分。用户的问题中没有提到任何关于政策、法规或操作流程的内容，完全集中在数据统计和查询上。因此，F类的可能性很低。此外，用户的问题结构是典型的数据库查询，要求筛选符合条件的供应商，这进一步支持了A类的分类。\n\n另外，需要注意的是，用户提到的年份是2069年，这可能是一个假设或错误的年份，但无论年份是否正确，问题的分类仍基于其内容而非时间的合理性。因此，即使年份有问题，只要问题本身是关于数据查询，就应归类为A类。\n\n综上所述，用户的问题属于A类，因为它需要从数据库中检索具体的供应商信息和项目数量，而不是咨询政策或法规。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2052年哪些公司中标了医疗设备类采购且金额超过100万元？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我现在需要处理用户的问题：“2052年哪些公司中标了医疗设备类采购且金额超过100万元？”首先，我要确定这个问题属于A类还是F类。\n\n首先看问题内容，用户询问的是具体年份（2052年）中标公司及其金额。这明显涉及到具体的数据查询，比如中标公司名称、项目金额等。这类信息通常存储在数据库中，可以通过查询获取。虽然年份是未来的时间，但问题的结构是典型的库表查询，即需要从数据库中检索符合条件的记录。因此，这应该属于A类问题。\n\n不过，我需要确认是否存在其他可能性。比如，用户是否可能在询问政策方面的问题？但问题中没有提到政策、法规或操作流程，而是明确询问中标公司和金额，所以更可能是数据查询。因此，正确分类应该是A类。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2044年中标金额在100万以上且采购方式为竞争性谈判的项目有哪些？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我现在需要处理用户的问题：“2044年中标金额在100万以上且采购方式为竞争性谈判的项目有哪些？”首先，我要确定这个问题属于A类还是F类。\n\n首先，用户的问题涉及具体的数据查询，包括年份、金额范围和采购方式。这些信息通常存储在数据库中，可以通过查询来获取结果。用户明确提到了具体的数值条件，如“100万以上”和“竞争性谈判”，这些都是可以用于数据库筛选的条件。因此，这类问题属于库表查询，即A类。\n\n不过，我需要确认是否存在可能的政策相关因素。例如，是否有关于采购方式的政策规定会影响查询结果？但用户的问题主要是数据检索，而不是询问政策本身。因此，即使存在政策背景，问题的核心仍然是数据查询，所以应归类为A类。\n\n另外，用户提到的年份是2044年，这可能是一个假设或输入错误，但无论年份是否正确，问题的结构仍然是在请求具体数据。因此，不影响分类结果。\n\n综上所述，用户的问题属于A类，需要查询数据库来获取符合条件的项目列表。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "国务院办公厅转发国务院国有资产监督管理委员会关于规范国有企业改制工作意见的通知对合同签订、履行或变更有何要点？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是关于国务院办公厅转发的国务院国有资产监督管理委员会的通知，具体询问该通知对合同签订、履行或变更有何要点。首先，我需要分析问题内容。\n\n用户的问题涉及政策文件的具体内容，特别是关于合同签订、履行和变更的要点。这明显涉及到法律法规和政策规定，而不仅仅是数据查询。因为用户想知道的是政策中的具体要求和要点，而不是具体的数值或数据。因此，这类问题需要查阅相关的政策文件或知识库来提供解释性的回答，而不是通过数据库查询具体的数据。所以，正确的分类应该是F类（政策咨询）。\n</think>\n\nF",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2041年按代理机构统计各机构代理项目数并排序？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我现在需要处理用户的问题：“2041年按代理机构统计各机构代理项目数并排序？”。首先，我要确定这个问题属于A类还是F类。\n\n首先，用户的问题是关于统计和排序代理机构的项目数量，这明显涉及到具体的数据查询。用户想知道的是具体的数字和排名，这通常需要访问数据库中的相关表来获取数据。例如，可能需要查询项目表，按代理机构分组，统计每个机构的项目数，然后按数量排序。这类操作属于库表查询，因此应归类为A类。\n\n接下来，我需要确认是否存在可能的政策咨询成分。用户的问题中没有提到任何关于政策、法规或操作流程的内容，只是要求统计数据。因此，F类的可能性较低。如果用户问的是如何根据某个政策来统计项目数，那可能需要政策咨询，但这里没有这样的迹象。\n\n另外，注意用户提到的年份是2041年，这可能是一个笔误，因为当前是2023年，但无论年份是否正确，问题的核心仍然是数据查询。因此，即使年份有误，问题类型仍应归为A类，因为用户需要的是数据统计结果，而不是政策解释。\n\n最后，确保没有其他隐含的政策问题。用户可能只是需要数据，所以正确分类为A类。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "财政部办公厅关于印发《政府采购公告和公示信息格式规范(2020年版)》的通知对信息公开、公示或公告时限有何要求？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是关于财政部办公厅发布的《政府采购公告和公示信息格式规范(2020年版)》中对信息公开、公示或公告时限的要求。首先，我需要分析问题内容。\n\n用户询问的是具体政策文件中的时限要求，这明显涉及到法律法规和政策规定。问题不是在问具体的数据，比如某个项目的中标金额或供应商名称，而是关于政策中的规定。因此，这类问题需要查阅相关的政策文件或知识库来找到答案，而不是通过查询数据库中的具体数据。所以，正确的分类应该是F类，即政策咨询。\n</think>\n\nF",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2030年哪些公司中标了医疗设备类采购且金额超过500万元？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我现在需要处理用户的问题：“2030年哪些公司中标了医疗设备类采购且金额超过500万元？”首先，我要确定这个问题属于A类还是F类。\n\n首先，用户的问题是关于具体的数据查询，涉及中标公司、医疗设备类采购以及金额超过500万元。这些信息都是具体的、可量化的数据，通常需要访问数据库或采购记录来获取。用户并没有询问政策、法规或操作流程，而是直接请求具体的中标信息。因此，这应该属于库表查询，也就是A类问题。\n\n不过，我需要确认时间是否正确。用户提到的是2030年，但当前时间是2023年，所以2030年的数据可能还未存在。但作为智能助手，可能需要假设用户是在询问未来的情况，或者可能存在输入错误。不过，无论时间如何，问题的分类标准是基于问题内容，而不是数据是否存在。因此，即使时间在未来，问题仍然属于A类，因为它涉及具体的数据查询。\n\n另外，检查是否有政策相关的成分。用户没有提到任何政策、法规或操作规范，只是询问中标公司和金额，所以F类的可能性较低。因此，最终分类应为A类。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2030年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是关于2030年公示数据中中标金额前五名的项目编号和金额。首先，问题涉及具体的数据查询，即中标金额和项目编号，这些信息通常存储在数据库中。用户明确要求的是具体的数值和项目编号，这属于库表查询的范畴。因此，这个问题应该归类为A类。接下来，我需要确认是否有任何政策或法规相关的咨询，但用户的问题没有提到政策、法规或操作规范，因此不需要归类为F类。最终，用户的问题属于A类。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2043年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是关于2043年公示数据中中标金额前五名的项目编号和金额。首先，问题涉及具体的数据查询，即中标金额和项目编号，这些信息通常存储在数据库中。用户明确提到了“数据”和“金额”，这表明需要从数据库中检索具体的信息。此外，问题中的年份2043年可能是一个示例或特定时间范围，但关键点在于用户要求的是具体的数值和项目编号，这属于库表查询的范畴。因此，这个问题应该归类为A类。而F类涉及政策或法规，这里没有提到相关政策的问题，所以排除F类。因此，正确分类是A类。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2068年数据范围内，哪些中标供应商在同一年内至少中标了10个项目？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我现在需要处理用户的问题：“2068年数据范围内，哪些中标供应商在同一年内至少中标了10个项目？”首先，我要确定这个问题属于A类还是F类。\n\n首先，用户的问题是关于特定年份（2068年）内中标供应商的数量，具体是哪些供应商在该年中标了至少10个项目。这明显涉及到具体的数据查询，比如供应商名称、中标项目数量等，这些信息通常存储在数据库中。用户需要的是具体的供应商名单和他们的中标数量，这可以通过查询数据库中的相关表（如供应商表、中标项目表等）来获取。\n\n接下来，我需要确认是否存在可能的政策咨询成分。用户的问题中没有提到任何关于政策、法规或操作流程的内容，比如询问中标标准、政策变化或合规要求等。因此，这个问题不涉及政策咨询，而是纯粹的数据查询。\n\n另外，用户提到的年份是2068年，这可能是一个假设的年份，但无论实际年份如何，问题的性质都是关于数据检索。因此，分类为A类是正确的，因为答案需要从数据库中提取具体数据。\n\n最后，确保没有其他可能的解释。例如，如果用户问的是“中标项目的政策依据”，那会是F类，但这里的问题明确是关于数据统计，所以A类是正确的。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2071年第1季度发布的中标公告有哪些？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是：“2071年第1季度发布的中标公告有哪些？”首先，我需要分析问题内容。\n\n用户询问的是特定年份和季度的中标公告，这明显涉及到具体的数据查询，比如中标公告的列表、数量等。这类信息通常存储在数据库中，可以通过查询获取具体的记录。因此，这应该属于A类问题，即库表查询。而F类问题通常涉及政策、法规或操作流程，比如询问中标公告的发布流程或相关法律规定。用户的问题并没有涉及这些内容，所以不是F类。因此，正确分类应该是A类。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "中国银保监会办公厅关于做好2020年银行业保险业服务“三农”领域重点工作的通知对质疑、投诉或权利救济途径如何表述？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是关于中国银保监会办公厅的一个通知，具体询问其中对质疑、投诉或权利救济途径的表述。首先，我需要分析问题内容。\n\n用户提到的文件是2020年银保监会关于服务“三农”领域重点工作的通知。问题集中在该通知中关于质疑、投诉或权利救济途径的表述。这明显涉及到政策规定和操作规范，属于法律法规或政策咨询的范畴。因为用户需要的是文件中具体的表述方式，而不是查询具体的数据或项目信息。因此，这类问题应该归类为F类，即政策咨询。需要检索相关知识库或文件内容来提供准确的解释，而不是通过数据库查询具体数据。所以，正确分类是F类。\n</think>\n\nF",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2029年公开招标方式的项目占比是多少？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户问的是“2029年公开招标方式的项目占比是多少？”。首先，问题涉及具体的数据，即某个年份的公开招标项目占比。这类数据通常存储在数据库中，可以通过查询获得。因此，这应该属于A类问题。不过，我需要确认是否涉及政策或法规。由于问题只是询问数据，没有提到政策规定或操作流程，所以应归类为A类。可能用户需要的是统计结果，而不是解释政策。因此，正确分类是A。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "农业部、中央农村工作领导小组办公室、财政部等关于认真做好农村土地承包经营权确权登记颁证工作的意见对合同签订、履行或变更有何要点？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "<think>\n好的，我现在需要处理用户的问题，判断是A类还是F类。用户的问题是关于农业部、中央农村工作领导小组办公室、财政部等发布的意见，具体询问这些意见对农村土地承包经营权确权登记颁证工作中的合同签订、履行或变更有何要点。\n\n首先，我要理解用户的问题核心。用户提到的是多个政府部门发布的政策文件，询问的是这些政策中关于合同签订、履行或变更的具体要点。这明显涉及到政策规定和操作规范，属于政策咨询的范畴。\n\n接下来，我需要确认分类标准。A类是库表查询，涉及具体数据，比如金额、名称、数量等，而F类是政策咨询，涉及法律法规、政策规定。用户的问题并没有询问具体的数据，而是询问政策中的要点，因此属于F类。\n\n再进一步分析，用户可能是在寻找这些政策文件中的具体条款或指导方针，比如合同签订的流程、变更的条件等，这些都需要查阅相关政策文件或知识库中的解释，而不是从数据库中查询具体的数据记录。因此，正确的分类应该是F类。\n\n最后，确保没有遗漏其他可能性。用户的问题没有提到任何具体的数据查询，如某个项目的中标金额或供应商名称，因此排除A类。所以最终判断为F类。\n</think>\n\nF",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2064年数据范围内，哪些中标供应商在同一年内至少中标了10个项目？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我现在需要处理用户的问题：“2064年数据范围内，哪些中标供应商在同一年内至少中标了10个项目？”首先，我要确定这个问题属于A类还是F类。\n\n首先，用户的问题是关于特定年份（2064年）内中标供应商的数量，具体是哪些供应商在该年中标了至少10个项目。这明显涉及到具体的数据查询，比如供应商名称、中标项目数量等，这些信息通常存储在数据库中。用户需要的是具体的供应商名单和他们的中标数量，这可以通过查询数据库中的相关表（如供应商表、中标项目表等）来获取。\n\n接下来，我需要确认是否存在可能的政策咨询成分。用户的问题中没有提到任何关于政策、法规或操作流程的内容，比如询问中标标准、政策变化或合规要求等。因此，这个问题不涉及政策咨询，而是纯粹的数据查询。\n\n另外，用户提到的“2064年”可能是一个笔误，因为当前是2023年，但无论年份是否正确，问题的结构仍然属于数据查询。即使年份不存在，问题的分类仍基于其结构，即请求具体数据而非政策解释。\n\n因此，这个问题应归类为A类（库表查询），因为它需要从数据库中检索具体的供应商和中标项目数据。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "财政部关于印发《政务信息系统政府采购管理暂行办法》的通知对信息公开、公示或公告时限有何要求？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是关于财政部印发的《政务信息系统政府采购管理暂行办法》中对信息公开、公示或公告时限的要求。首先，这个问题涉及的是政策规定中的具体条款，特别是关于时限的要求。用户询问的是政策中的具体规定，而不是需要查询数据库中的具体数据，比如中标金额或供应商名称。因此，这类问题应该属于政策咨询，即F类。需要检索相关法规文件来找到答案，而不是查询数据库中的具体数据。所以，正确分类应该是F类。\n</think>\n\nF",
+              "correct_strict": true,
+              "correct_lenient": true
+            }
+          ]
+        },
+        "elapsed_s": 160.64
+      },
+      "fewshot": {
+        "metrics": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "accuracy_lenient": 1.0,
+          "macro_f1_lenient": 1.0,
+          "per_class": {
+            "A": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "F": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "n_samples": 20,
+          "n_unknown": 0,
+          "details": [
+            {
+              "question": "2046年按代理机构统计各机构代理项目数并排序？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是：“2046年按代理机构统计各机构代理项目数并排序？”首先，问题涉及的是具体的数据统计，即按年份和代理机构来统计项目数量并排序。这明显需要查询数据库中的具体数据，比如每个代理机构在2046年的项目数量，然后进行排序。因此，这属于库表查询，即A类。而F类涉及政策或法规，这里没有提到任何政策问题。所以答案应该是A。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2029年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是关于2029年公示数据中中标金额排前5名的项目编号和金额。首先，问题涉及具体的数据，即项目编号和金额，这些信息通常存储在数据库中，可以通过查询获取。用户没有提到任何政策、法规或操作规范，因此不需要检索知识库。所以，这个问题属于A类。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2080年哪家供应商中标次数最多？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，用户的问题是“2080年哪家供应商中标次数最多？”。首先，我需要确定这个问题属于A类还是F类。\n\n首先看问题内容，用户询问的是特定年份（2080年）中标次数最多的供应商。这明显涉及到具体的数据，比如供应商的中标次数，需要从数据库中查询具体的中标记录和统计结果。这类问题属于库表查询，因为答案依赖于实际的数据库中的数据，比如供应商表、中标记录表等，通过统计分析得出结果。\n\n接下来排除F类的可能性。F类涉及政策法规、操作规范等，比如政府采购法的规定、流程、资格要求等。而用户的问题并没有提到任何政策或法规相关内容，只是询问数据，因此不属于F类。\n\n另外，需要注意用户提到的年份是2080年，这可能是一个假设或错误的年份，但无论年份是否真实，问题的分类仍基于问题的结构。即使年份不存在，问题依然在询问具体数据，因此仍属于A类。\n\n因此，正确分类应该是A类。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2074年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是关于2074年公示数据中中标金额排前5名的项目编号和金额。首先，问题涉及具体的数据，即项目编号和金额，这通常需要查询数据库来获取。其次，用户提到的是特定年份的数据，这进一步表明需要从库表中提取信息。虽然问题中提到了“公示数据”，但并没有涉及政策、法规或操作规范，因此不属于政策咨询。因此，这个问题应该归类为A类。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2069年数据范围内，哪些中标供应商在同一年内至少中标了20个项目？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是：“2069年数据范围内，哪些中标供应商在同一年内至少中标了20个项目？” \n\n首先，分析问题内容。用户询问的是特定年份（2069年）内中标项目数量达到或超过20个的供应商名单。这明显涉及到具体的数据查询，需要从数据库中提取符合条件的供应商信息。问题中的关键点包括年份、中标数量、供应商名称，这些都是可以量化和具体查询的数据点。\n\n接下来，考虑分类标准。A类问题涉及具体数据，如金额、数量、名称等，而F类则涉及政策、法规或操作规范。用户的问题没有提到任何政策或法规相关内容，而是明确要求数据查询。因此，这应该归类为A类。\n\n此外，用户提到的年份虽然是未来的时间（2069年），但分类标准并不考虑时间的合理性，而是基于问题是否需要数据查询。因此，即使年份不存在，问题的结构仍然属于A类。\n\n最后，确认是否有其他可能的解释。例如，如果用户的问题涉及政策如何影响中标数量，可能会是F类，但这里没有这样的暗示。因此，正确分类应为A类。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2052年哪些公司中标了医疗设备类采购且金额超过100万元？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是：“2052年哪些公司中标了医疗设备类采购且金额超过100万元？”首先，问题涉及具体的数据，比如中标公司名称和金额，这通常需要查询数据库来获取准确信息。虽然年份是2052年，这可能是一个未来的时间点，但分类标准并不考虑时间的合理性，而是看问题是否需要数据查询。因此，这应该归类为A类。另外，用户没有提到政策、法规或操作规范，所以不是F类。因此，正确分类是A。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2044年中标金额在100万以上且采购方式为竞争性谈判的项目有哪些？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。首先看问题内容：“2044年中标金额在100万以上且采购方式为竞争性谈判的项目有哪些？”用户询问的是具体项目的列表，涉及中标金额和采购方式这两个具体的数据条件。这类问题需要从数据库中查询符合条件的项目信息，因此属于库表查询，即A类。而政策咨询类的问题通常涉及法律法规或政策规定，比如采购流程、资格要求等，这里并没有提到政策或法规相关内容。所以正确分类应该是A。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "国务院办公厅转发国务院国有资产监督管理委员会关于规范国有企业改制工作意见的通知对合同签订、履行或变更有何要点？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "<think>\n好的，我需要分析用户的问题，判断属于A类还是F类。用户的问题是关于国务院办公厅转发的国资委通知中，对合同签订、履行或变更有何要点。首先，问题涉及的是政策规定，具体来说是关于国有企业改制的合同管理要点。这显然不是在询问具体的数据，比如金额、数量或公司名称，而是要求解释政策内容。因此，应该归类为F类，即政策咨询。需要检索相关知识库或政策文件来提供解释性回答。\n</think>\n\nF",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2041年按代理机构统计各机构代理项目数并排序？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是：“2041年按代理机构统计各机构代理项目数并排序？”首先，问题涉及的是具体的数据统计，即按年份和代理机构统计项目数量并排序。这明显需要查询数据库中的具体数据，比如项目记录，然后进行汇总和排序。因此，这属于库表查询，即A类。而F类涉及政策或法规，这里没有提到任何政策问题。所以答案应该是A。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "财政部办公厅关于印发《政府采购公告和公示信息格式规范(2020年版)》的通知对信息公开、公示或公告时限有何要求？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是关于财政部办公厅发布的《政府采购公告和公示信息格式规范(2020年版)》中对信息公开、公示或公告时限的要求。首先，问题涉及的是政策规定，具体来说是关于信息公开的时限要求。这显然不是在询问具体的数据，比如某个项目的中标金额或供应商名称，而是询问法规中的具体条款。因此，这类问题需要查阅相关的政策文件或知识库来找到答案，而不是通过数据库查询具体的数据。所以，正确的分类应该是F类，即政策咨询。\n</think>\n\nF",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2030年哪些公司中标了医疗设备类采购且金额超过500万元？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是：“2030年哪些公司中标了医疗设备类采购且金额超过500万元？”首先，问题涉及具体的数据，即中标公司和金额，这通常需要查询数据库来获取准确信息。虽然时间设定在2030年，但问题结构与示例中的A类问题类似，比如示例5询问的是“今年”哪些公司中标且金额超过100万，输出是A。因此，这里用户的问题同样属于库表查询，应归类为A类。没有涉及政策或法规，所以不是F类。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2030年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是关于2030年公示数据中中标金额排前5名的项目编号和金额。首先，问题涉及具体的数据，即项目编号和金额，这些信息通常存储在数据库中。用户要求的是排名前五的数据，这需要查询数据库中的相关表来获取。因此，这属于库表查询，即A类。另外，问题中没有提到任何政策、法规或操作规范，所以不需要考虑F类。因此，正确分类应该是A。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2043年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是关于2043年公示数据中中标金额排前5名的项目编号和金额。首先，问题涉及具体的数据，如项目编号和金额，这通常需要查询数据库来获取准确的信息。其次，用户提到的是特定年份的数据，这进一步表明需要从库表中检索具体记录。虽然问题中提到了“公示数据”，但并没有涉及政策、法规或操作规范的内容，因此不属于政策咨询。因此，这个问题应该归类为A类（库表查询）。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2068年数据范围内，哪些中标供应商在同一年内至少中标了10个项目？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是：“2068年数据范围内，哪些中标供应商在同一年内至少中标了10个项目？” \n\n首先，分析问题内容。用户询问的是特定年份（2068年）内中标项目数量达到或超过10个的供应商名单。这明显涉及到具体的数据查询，需要从数据库中提取符合条件的供应商信息。问题中的关键点包括年份、中标供应商、项目数量，这些都是可以量化和查询的具体数据。\n\n接下来，考虑分类标准。A类问题涉及具体数据，如金额、名称、数量等，而F类则涉及政策、法规或操作规范。用户的问题没有提到任何政策或法规相关内容，而是明确要求数据查询。因此，这应该归类为A类。\n\n此外，用户提到的“2068年数据范围内”可能是一个假设的年份，但无论具体年份如何，问题的核心仍然是数据检索。因此，正确的分类是A类。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2071年第1季度发布的中标公告有哪些？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是：“2071年第1季度发布的中标公告有哪些？”首先，问题涉及具体的数据，即中标公告的列表，这通常需要查询数据库或相关系统来获取。用户询问的是特定时间段内的中标公告，这属于库表查询的范畴，因此应归类为A类。不过，我需要确认是否存在可能的政策咨询成分，但问题中没有提到法律法规或政策规定，因此应确定为A类。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "中国银保监会办公厅关于做好2020年银行业保险业服务“三农”领域重点工作的通知对质疑、投诉或权利救济途径如何表述？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是关于中国银保监会办公厅的一个通知中，对质疑、投诉或权利救济途径的表述。首先，我需要分析问题内容。\n\n用户提到的是一个具体的通知文件，询问其中关于质疑、投诉或权利救济途径的表述。这明显涉及到政策规定和操作规范，属于法律法规或政策咨询的范畴。因为这类问题需要查阅具体的政策文件或相关知识库中的解释，而不是查询数据库中的具体数据，比如金额、项目数量等。因此，这类问题应该归类为F类（政策咨询）。而A类问题通常涉及具体的数据查询，例如某个项目的中标金额或供应商名称，这些可以通过数据库直接获取。用户的问题并不涉及具体数据，而是需要理解政策内容，所以正确分类是F类。\n</think>\n\nF",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2029年公开招标方式的项目占比是多少？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，用户的问题是“2029年公开招标方式的项目占比是多少？”。首先，我需要确定这个问题属于A类还是F类。\n\n问题中的关键词是“公开招标方式的项目占比”，这明显涉及到具体的数据统计，需要查询数据库中的项目数据来计算占比。用户询问的是具体的数值，而不是政策规定或法律法规。因此，这应该属于库表查询，即A类问题。虽然可能需要参考相关政策来理解公开招标的定义，但问题本身是要求数据结果，所以分类为A更合适。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "农业部、中央农村工作领导小组办公室、财政部等关于认真做好农村土地承包经营权确权登记颁证工作的意见对合同签订、履行或变更有何要点？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "<think>\n好的，我需要分析用户的问题，判断属于A类还是F类。用户的问题是关于农业部、中央农村工作领导小组办公室、财政部等发布的意见中，对农村土地承包经营权确权登记颁证工作的合同签订、履行或变更有何要点。\n\n首先，问题涉及的是政策文件中的具体规定，特别是合同签订、履行和变更的要点。这明显属于政策咨询的范畴，因为用户是在询问相关法律法规或政策规定的内容，而不是具体的数据查询。例如，用户没有提到具体的项目数量、金额或公司名称，而是关注政策中的要点。因此，这类问题需要查阅相关政策文件或知识库中的解释，而不是通过数据库查询具体数据。所以，正确分类应该是F类。\n</think>\n\nF",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2064年数据范围内，哪些中标供应商在同一年内至少中标了10个项目？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是：“2064年数据范围内，哪些中标供应商在同一年内至少中标了10个项目？” \n\n首先，分析问题内容。用户询问的是特定年份（2064年）内中标项目数量达到或超过10个的供应商名单。这明显涉及到具体的数据查询，需要从数据库中提取符合条件的供应商信息。问题中的关键词包括“中标供应商”、“同一年内”、“至少中标了10个项目”，这些都是关于具体数据的统计和检索。\n\n接下来，根据分类标准，A类问题涉及具体数据，如中标金额、供应商名称、项目数量等，可以通过查询数据库得到明确答案。而F类问题则涉及法律法规、政策规定等，需要检索知识库得到解释性回答。用户的问题并没有涉及任何政策或法律条款，而是要求从数据中筛选出符合条件的供应商，因此属于A类。\n\n需要确认是否存在可能的误解。例如，用户是否可能在询问关于政策如何影响中标数量？但问题中明确提到了具体年份和数量，没有涉及政策规定，因此应排除F类的可能性。因此，正确分类应为A类。\n</think>\n\nA",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "财政部关于印发《政务信息系统政府采购管理暂行办法》的通知对信息公开、公示或公告时限有何要求？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "<think>\n好的，我需要确定用户的问题属于A类还是F类。用户的问题是关于财政部印发的《政务信息系统政府采购管理暂行办法》中对信息公开、公示或公告时限的要求。首先，这个问题涉及的是政策规定，具体来说是关于信息公开和公示时限的要求。用户询问的是具体的政策条款，而不是具体的数据查询，比如某个项目的中标金额或供应商数量。因此，这类问题需要查阅相关的政策文件或知识库中的解释，而不是通过数据库查询具体的数据。所以，正确的分类应该是F类（政策咨询）。\n</think>\n\nF",
+              "correct_strict": true,
+              "correct_lenient": true
+            }
+          ]
+        },
+        "elapsed_s": 54.83
+      }
+    },
+    "nl2sql": {
+      "zeroshot": {
+        "metrics": {
+          "valid_sql_rate": 0.9,
+          "exact_match": 0.0,
+          "exec_accuracy": 0.25,
+          "exec_accuracy_on_both_ok": 0.8333,
+          "exec_pred_ok_rate": 0.3,
+          "exec_ref_ok_rate": 1.0,
+          "n_samples": 20,
+          "no_exec_mode": false,
+          "details": [
+            {
+              "question": "中标金额在100万以上且采购方式为询价的项目有哪些？",
+              "gold_sql": "SELECT project_no, bid_amount FROM shggzy_bid_result WHERE bid_amount > 1000000 AND bid_content LIKE '%询价%';",
+              "pred_sql": "SELECT id, title, project_no, bid_amount \nFROM shggzy_bid_result \nWHERE bid_amount > 1000000 \n  AND bid_content LIKE '%询价%' \nORDER BY bid_amount DESC;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": true,
+              "ref_exec_error": null,
+              "pred_exec_error": null
+            },
+            {
+              "question": "各采购方式的中标总金额分别是多少？（统计序号4）",
+              "gold_sql": "SELECT CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END AS purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END ORDER BY total DESC;",
+              "pred_sql": "<think>\n好的，用户的问题是“各采购方式的中标总金额分别是多少？（统计序号4）”。首先，我需要理解用户的需求。他们想要按采购方式分类，统计每个类别的中标总金额。但根据提供的表结构，发现并没有直接存储采购方式的字段，比如purchase_method。所以需要想办法从现有字段中提取采购方式的信息。\n\n查看表结构，发现bid_content字段是公告正文，其中提到“二、项目名称”部分可能包含项目信息，但用户说明中提到，如果问题涉及采购方式且表中无专列，可以对bid_content或title使用LIKE。因此，可能需要通过正则表达式或字符串匹配来从bid_content中提取采购方式。\n\n不过，用户的问题中提到“采购方式”，而表中没有对应的列，所以必须从bid_content中查找。可能的采购方式如公开招标、邀请招标、竞争性谈判等，这些关键词可能出现在公告正文中。因此，需要使用正则表达式或LIKE来匹配这些关键词。\n\n接下来，考虑如何编写SQL。由于采购方式可能以不同的形式出现，可能需要使用正则表达式来提取。例如，使用REGEXP_SUBSTR或类似函数来提取采购方式的关键词。但MySQL的正则函数可能有限，可能需要使用SUBSTRING_INDEX和LOCATE等函数组合来处理。\n\n不过，用户可能希望直接使用LIKE来匹配常见的采购方式关键词。例如，假设采购方式可能出现在bid_content中，可以使用多个LIKE条件来匹配不同的采购方式，然后进行分组统计。\n\n但这样可能会比较复杂，因为需要处理多个可能的采购方式。另一种方法是使用正则表达式来匹配所有可能的采购方式，并提取出来。例如，使用REGEXP_SUBSTR(bid_content, '公开招标|邀请招标|竞争性谈判|单一来源|询价')，然后将结果作为采购方式分类。\n\n不过，考虑到用户可能没有提供具体的采购方式列表，可能需要更通用的方法。或者，可能用户的问题中的“采购方式”是指从bid_content中提取的某个字段，比如在标题或正文中的某个部分。\n\n另外，用户提到“统计序号4”，可能是指统计的第四个部分，但不确定具体含义，可能需要忽略或按常规处理。\n\n综合来看，正确的做法是：由于表中没有采购方式字段，必须从bid_content中提取。因此，使用正则表达式或LIKE来匹配采购方式关键词",
+              "valid": false,
+              "exact_match": false,
+              "exec_acc": null,
+              "ref_exec_error": null
+            },
+            {
+              "question": "中标金额排名前3的项目信息",
+              "gold_sql": "SELECT project_no, winner, bid_amount FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 3;",
+              "pred_sql": "SELECT *可能更合适。不过有时候可能需要更具体的字段，比如标题、金额、供应商等。但根据要求，如果没有特别说明，应该选所有字段。\n\n另外，是否需要考虑NULL值？如果有的话，可能需要处理，但问题中没有提到，所以假设数据完整。因此，SQL语句应该是SELECT * FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 3;。\n\n不过，用户可能希望看到更多的信息，比如项目编号、中标供应商、金额等。但根据表结构，SELECT *是正确的，因为用户没有指定具体字段。所以最终的SQL应该是这样。\n</think>\n\nSELECT * FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 3;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '可能更合适。不过有时候可能需要更具体的字段，比如标题ã\\x80' at line 1\")\n[SQL: SELECT *可能更合适。不过有时候可能需要更具体的字段，比如标题、金额、供应商等。但根据要求，如果没有特别说明，应该选所有字段。\n\n另外，是否需要考虑NULL值？如果有的话，可能需要处理，但问题中没有提到，所以假设数据完整。因此，SQL语句应该是SELECT * FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 3;。\n\n不过，用户可能希望看到更多的信息，比如项目编号、中标供应商、金额等。但根据表结构，SELECT *是正确的，因为用户没有指定具体"
+            },
+            {
+              "question": "各采购方式的中标总金额分别是多少？（统计序号34）",
+              "gold_sql": "SELECT CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END AS purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END ORDER BY total DESC;",
+              "pred_sql": "SELECT \n    REGEXP_SUBSTR(bid_content, '公开招标|邀请招标|竞争性谈判|单一来源|询价', 1, 1) AS procurement_method,\n    SUM(bid_amount) AS total_amount\nFROM shggzy_bid_result\nGROUP BY procurement_method;\n\n但需要注意，REGEXP_SUBSTR可能返回NULL，所以需要处理这种情况。或者使用CASE语句来分类。例如：\n\nSELECT \n    CASE\n        WHEN bid_content LIKE '%公开招标;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '但需要注意，REGEXP_SUBSTR可能返回NULL，所以需要处理这种情况' at line 7\")\n[SQL: SELECT \n    REGEXP_SUBSTR(bid_content, '公开招标|邀请招标|竞争性谈判|单一来源|询价', 1, 1) AS procurement_method,\n    SUM(bid_amount) AS total_amount\nFROM shggzy_bid_result\nGROUP BY procurement_method;\n\n但需要注意，REGEXP_SUBSTR可能返回NULL，所以需要处理这种情况。或者使用CASE语句来分类。例如：\n\nSELECT \n"
+            },
+            {
+              "question": "哪些中标供应商在同一年内中标了3个及以上项目？",
+              "gold_sql": "SELECT winner, YEAR(publish_date) AS yr, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY winner, YEAR(publish_date) HAVING cnt >= 3;",
+              "pred_sql": "SELECT winner, YEAR(publish_date) AS year, COUNT(*) AS bid_count\nFROM shggzy_bid_result\nGROUP BY winner, YEAR(publish_date)\nHAVING COUNT(*) >= 3;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": true,
+              "ref_exec_error": null,
+              "pred_exec_error": null
+            },
+            {
+              "question": "2028年公示的中标记录共有多少条？",
+              "gold_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE YEAR(publish_date)=2028;",
+              "pred_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE YEAR(publish_date) = 2028;。\n</think>\n\nSELECT COUNT(*) FROM shggzy_bid_result WHERE YEAR(publish_date) = 2028;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '。\\n</think>\\n\\nSELECT COUNT(*) FROM shggzy_bid_result WHERE YEAR(publish_date) = ' at line 1\")\n[SQL: SELECT COUNT(*) FROM shggzy_bid_result WHERE YEAR(publish_date) = 2028;。\n</think>\n\nSELECT COUNT(*) FROM shggzy_bid_result WHERE YEAR(publish_date) = 2028;]\n(Background on this error at: https://sqlalche.me/e"
+            },
+            {
+              "question": "数据库中共有多少个不同的中标供应商？",
+              "gold_sql": "SELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;",
+              "pred_sql": "SELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;。\n</think>\n\nSELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '。\\n</think>\\n\\nSELECT COUNT(DISTINCT winner) FROM shggzy_bid_result' at line 1\")\n[SQL: SELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;。\n</think>\n\nSELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;]\n(Background on this error at: https://sqlalche.me/e/20/f405)"
+            },
+            {
+              "question": "各采购方式的中标总金额分别是多少？（统计序号75）",
+              "gold_sql": "SELECT CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END AS purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END ORDER BY total DESC;",
+              "pred_sql": "SELECT 采购方式, SUM(bid_amount) FROM 表 GROUP BY 采购方式。但采购方式需要从bid_content中提取，所以需要使用子查询或者在SELECT中使用CASE语句来分类。\n\n可能的解决方案是使用CASE WHEN来判断bid_content中是否包含特定采购方式的关键词，然后进行分组。例如：\n\nSELECT \n  CASE \n    WHEN bid_content LIKE '%公开招标%' THEN '公开招标'\n    WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判'\n    -- 其他采购方式...\n    ELSE '其他'\n  END AS;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '可能的解决方案是使用CASE WHEN来判断bid_content中是否包含特定' at line 3\")\n[SQL: SELECT 采购方式, SUM(bid_amount) FROM 表 GROUP BY 采购方式。但采购方式需要从bid_content中提取，所以需要使用子查询或者在SELECT中使用CASE语句来分类。\n\n可能的解决方案是使用CASE WHEN来判断bid_content中是否包含特定采购方式的关键词，然后进行分组。例如：\n\nSELECT \n  CASE \n    WHEN bid_content LIKE '%%公开招标%%' THEN '公开招标'\n    WHEN bid_con"
+            },
+            {
+              "question": "最近28天内公示的中标记录",
+              "gold_sql": "SELECT project_no, winner, publish_date FROM shggzy_bid_result WHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 28 DAY) ORDER BY publish_date DESC;",
+              "pred_sql": "SELECT * FROM shggzy_bid_result WHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 28 DAY) AND winner IS NOT NULL ORDER BY publish_date DESC;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": null
+            },
+            {
+              "question": "2026年每个月的中标项目数量统计",
+              "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2026 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+              "pred_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS count\nFROM shggzy_bid_result\nWHERE YEAR(publish_date) = 2026\nGROUP BY DATE_FORMAT(publish_date, '%Y-%m')\nORDER BY month;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": true,
+              "ref_exec_error": null,
+              "pred_exec_error": null
+            },
+            {
+              "question": "上海建实财务监理有限公司在2028年代理了多少个项目？",
+              "gold_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE agency LIKE '%上海建实财务监理有限公司%' AND YEAR(publish_date)=2028;",
+              "pred_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE agency = '上海建实财务监理有限公司' AND YEAR(publish_date) = 2028;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": true,
+              "ref_exec_error": null,
+              "pred_exec_error": null
+            },
+            {
+              "question": "中标金额排名第15的项目编号是什么？",
+              "gold_sql": "SELECT project_no FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 1 OFFSET 14;",
+              "pred_sql": "SELECT project_no FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 14,1; 但用户可能希望用排名函数，比如ROW_NUMBER()，但如果没有窗口函数的支持，可能只能用LIMIT。不过根据问题描述，用户可能只需要简单的排序后的第15个，所以使用LIMIT是正确的。\n</think>\n\nSELECT project_no FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 14,1;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '但用户可能希望用排名函数，比如ROW_NUMBER()，但如果没有窗å\\x8f' at line 1\")\n[SQL: SELECT project_no FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 14,1; 但用户可能希望用排名函数，比如ROW_NUMBER()，但如果没有窗口函数的支持，可能只能用LIMIT。不过根据问题描述，用户可能只需要简单的排序后的第15个，所以使用LIMIT是正确的。\n</think>\n\nSELECT project_no FROM shggzy_bid_result ORDER BY bid_amount DESC "
+            },
+            {
+              "question": "平均中标金额最高的前1个代理机构",
+              "gold_sql": "SELECT agency, AVG(bid_amount) AS avg_amt FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amt DESC LIMIT 1;",
+              "pred_sql": "SELECT agency, AVG(bid_amount) AS avg_amount FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amount DESC LIMIT 1; 这样的结构。\n\n可能还需要考虑别名，但用户只需要代理机构名称和平均金额，所以直接选择agency和计算后的平均值即可。然后按平均值降序排列，取第一条记录。这样就能得到平均中标金额最高的代理机构。\n</think>\n\nSELECT agency, AVG(bid_amount) AS avg_amount \nFROM shggzy_bid_result \nGROUP BY agency \nORDER BY avg_amount DESC \nLIMIT 1;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '这样的结构。\\n\\n可能还需要考虑别名，但用户只需要代理机构' at line 1\")\n[SQL: SELECT agency, AVG(bid_amount) AS avg_amount FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amount DESC LIMIT 1; 这样的结构。\n\n可能还需要考虑别名，但用户只需要代理机构名称和平均金额，所以直接选择agency和计算后的平均值即可。然后按平均值降序排列，取第一条记录。这样就能得到平均中标金额最高的代理机构。\n</think>\n\nSELECT agency, AVG(bid_amount) A"
+            },
+            {
+              "question": "中标过5个以上项目的中标供应商名单及其总中标金额",
+              "gold_sql": "SELECT winner, COUNT(*) AS cnt, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY winner HAVING cnt > 5 ORDER BY total DESC;",
+              "pred_sql": "SELECT winner, COUNT(*) AS project_count, SUM(bid_amount) AS total_amount\nFROM shggzy_bid_result\nGROUP BY winner\nHAVING COUNT(*) >= 5;\n\n这样就能得到符合条件的供应商名单及其总中标金额。需要确认是否有其他条件，比如日期范围，但用户的问题中没有提到，所以不需要添加日期过滤。此外，是否需要考虑不同的项目编号？但每个项目可能对应不同的记录，所以COUNT(*)已经统计了项目数量。因此，这个查询应该满足用户的需求。\n</think>\n\nSELECT winner, COUNT(*) AS project_count, SUM(bid_amount) AS total_amount\nFROM shggzy;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '这样就能得到符合条件的供应商名单及其总中标金额。需要ç¡' at line 6\")\n[SQL: SELECT winner, COUNT(*) AS project_count, SUM(bid_amount) AS total_amount\nFROM shggzy_bid_result\nGROUP BY winner\nHAVING COUNT(*) >= 5;\n\n这样就能得到符合条件的供应商名单及其总中标金额。需要确认是否有其他条件，比如日期范围，但用户的问题中没有提到，所以不需要添加日期过滤。此外，是否需要考虑不同的项目编号？但每个项目可能对应不同的记录，所以COUNT(*)已经统计了项目数量。因此，这个"
+            },
+            {
+              "question": "平均中标金额最高的前3个代理机构",
+              "gold_sql": "SELECT agency, AVG(bid_amount) AS avg_amt FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amt DESC LIMIT 3;",
+              "pred_sql": "SELECT agency, AVG(bid_amount) AS avg_amount\nFROM shggzy_bid_result\nGROUP BY agency\nORDER BY avg_amount DESC\nLIMIT 3;\n\n这样就能得到平均中标金额最高的前三个代理机构。需要确认是否有足够的数据，但根据;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '这样就能得到平均中标金额最高的前三个代理机构。需要确è®' at line 7\")\n[SQL: SELECT agency, AVG(bid_amount) AS avg_amount\nFROM shggzy_bid_result\nGROUP BY agency\nORDER BY avg_amount DESC\nLIMIT 3;\n\n这样就能得到平均中标金额最高的前三个代理机构。需要确认是否有足够的数据，但根据;]\n(Background on this error at: https://sqlalche.me/e/20/f405)"
+            },
+            {
+              "question": "数据库中共有多少个不同的中标供应商？",
+              "gold_sql": "SELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;",
+              "pred_sql": "SELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;。\n</think>\n\nSELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '。\\n</think>\\n\\nSELECT COUNT(DISTINCT winner) FROM shggzy_bid_result' at line 1\")\n[SQL: SELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;。\n</think>\n\nSELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;]\n(Background on this error at: https://sqlalche.me/e/20/f405)"
+            },
+            {
+              "question": "2027年每个月的中标项目数量统计",
+              "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2027 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+              "pred_sql": "SELECT DATE;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "OperationalError: (pymysql.err.OperationalError) (1054, \"Unknown column 'DATE' in 'field list'\")\n[SQL: SELECT DATE;]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)"
+            },
+            {
+              "question": "2025年每个月的中标项目数量统计",
+              "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2025 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+              "pred_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(id) AS count\nFROM shggzy_bid_result\nWHERE DATE_FORMAT(publish_date, '%Y') = '2025'\nGROUP BY DATE_FORMAT(publish_date, '%Y-%m')\nORDER BY month;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": true,
+              "ref_exec_error": null,
+              "pred_exec_error": null
+            },
+            {
+              "question": "按代理机构统计代理项目数，取前10名",
+              "gold_sql": "SELECT agency, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY agency ORDER BY cnt DESC LIMIT 10;",
+              "pred_sql": "SELECT agency, COUNT(*) as count FROM shggzy_bid_result GROUP BY agency ORDER BY count DESC LIMIT 10;。但需要确认是否要使用别名count，或者直接排序。另外，用户可能希望看到代理机构名称和对应的数量，所以SELECT部分应该包括agency和COUNT(*)，并用别名让结果更清晰。\n\n最后，检查是否有其他条件，比如时间范围，但用户没有提到，所以不需要添加日期过滤。确保使用正确的表名和字段名，没有拼写错误。这样生成的SQL应该能满足用户需求。\n</think>\n\nSELECT agency, COUNT(*) AS count FROM shggzy_bid_result GROUP BY agency ORDER BY count DESC LIMIT 10;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '。但需要确认是否要使用别名count，或者直接排序。另外，用' at line 1\")\n[SQL: SELECT agency, COUNT(*) as count FROM shggzy_bid_result GROUP BY agency ORDER BY count DESC LIMIT 10;。但需要确认是否要使用别名count，或者直接排序。另外，用户可能希望看到代理机构名称和对应的数量，所以SELECT部分应该包括agency和COUNT(*)，并用别名让结果更清晰。\n\n最后，检查是否有其他条件，比如时间范围，但用户没有提到，所以不需要添加日期过滤。确保使用正确的表名和字段名，没有拼写错误。这样生"
+            },
+            {
+              "question": "2026年第2季度发布的中标公告列表",
+              "gold_sql": "SELECT project_no, publish_date FROM shggzy_bid_result WHERE publish_date BETWEEN '2026-04-01' AND '2026-06-30';",
+              "pred_sql": "<think>\n好的，我需要处理用户的问题：“2026年第2季度发布的中标公告列表”。首先，用户想要的是2026年第二季度发布的中标公告。根据数据库表结构，相关的字段是publish_date，也就是公示日期。\n\n首先，确定时间范围。第二季度是4月、5月、6月。所以需要筛选publish_date在2026年4月1日到2026年6月30日之间的记录。这里需要注意日期的格式，表中的publish_date是DATE类型，所以可以直接比较日期值。\n\n接下来，用户提到的是“中标公告列表”，对应的表是shggzy_bid_result，所以查询的主体是这个表。需要选择哪些字段呢？用户可能需要基本的信息，比如标题、项目编号、公示日期、中标供应商、中标金额等。但用户没有明确说明，所以应该选择常用的字段，比如title、project_no、publish_date、winner、bid_amount，可能还有detail_url以便查看详细信息。不过用户可能只需要列表，所以可能不需要所有字段，但根据常规需求，选择关键字段比较合理。\n\n另外，用户的问题中没有提到其他过滤条件，比如特定的项目编号、供应商名称或金额范围，所以不需要额外的WHERE条件，除了时间范围。但需要确认是否要按时间排序，比如按publish_date降序排列，这样最新的公告在前。不过用户没有明确说明排序方式，但通常列表会按时间倒序排列，所以加上ORDER BY publish_date DESC可能更符合预期。\n\n另外，是否需要分页？用户没有提到，所以暂时不考虑LIMIT和OFFSET。此外，是否需要去重？表中有一个url_hash字段用于去重，但用户的问题没有提到重复的问题，所以可能不需要处理。\n\n现在，构建SQL语句。SELECT需要哪些字段？可能包括title、project_no、publish_date、winner、bid_amount、detail_url。但用户可能只需要标题和日期，或者更多。不过根据问题中的“列表”，可能需要足够的信息让用户识别公告，所以选择title、publish_date、winner、bid_amount，以及detail_url以便查看详细内容。但用户可能没有指定，所以可能需要选择所有相关字段，或者根据常见情况选择关键字段。\n\n另外，注意日期过滤的正确性。使用DATE_FORMAT可能不是必须的，因为publish_date已经是DATE类型，直接比较日期范围更直接。例如，publish_date >= '2026-04-",
+              "valid": false,
+              "exact_match": false,
+              "exec_acc": null,
+              "ref_exec_error": null
+            }
+          ]
+        },
+        "elapsed_s": 140.36
+      },
+      "fewshot": {
+        "metrics": {
+          "valid_sql_rate": 0.75,
+          "exact_match": 0.1,
+          "exec_accuracy": 0.15,
+          "exec_accuracy_on_both_ok": 1.0,
+          "exec_pred_ok_rate": 0.15,
+          "exec_ref_ok_rate": 1.0,
+          "n_samples": 20,
+          "no_exec_mode": false,
+          "details": [
+            {
+              "question": "中标金额在100万以上且采购方式为询价的项目有哪些？",
+              "gold_sql": "SELECT project_no, bid_amount FROM shggzy_bid_result WHERE bid_amount > 1000000 AND bid_content LIKE '%询价%';",
+              "pred_sql": "<think>\n好的，用户的问题是：“中标金额在100万以上且采购方式为询价的项目有哪些？”我需要根据提供的数据库表结构来生成对应的SQL查询语句。\n\n首先，分析用户的需求。用户提到了两个条件：中标金额超过100万，以及采购方式为询价。但根据表结构说明，表中没有专门的采购方式字段，比如purchase_method。因此，我需要查看可用的字段，看看如何判断采购方式。\n\n表中有一个bid_content字段，是公告正文，其中提到“采购方式”可能在正文中以某种形式出现。例如，可能在bid_content中包含“询价”这样的关键词。因此，需要使用LIKE来搜索bid_content中是否包含“询价”。\n\n接下来，处理金额条件。中标金额存储在bid_amount字段，类型是DECIMAL，所以可以直接比较。用户要求100万以上，即1000000元。因此，条件是bid_amount > 1000000。\n\n然后，用户问的是“项目有哪些”，通常需要返回项目编号和中标金额，可能还需要其他信息，但根据示例，用户可能只需要项目编号和金额。但根据示例中的情况，比如示例1返回的是project_no和bid_amount，所以这里可能也类似。不过用户的问题没有明确说明要哪些字段，但根据常规需求，可能需要显示项目编号、中标金额、采购方式（虽然采购方式可能需要从bid_content中提取），但根据表结构，无法直接获取采购方式，只能通过bid_content中的内容来判断。\n\n因此，SQL语句需要从shggzy_bid_result表中选择相关字段，如project_no、bid_amount，并且在WHERE子句中使用两个条件：bid_amount > 1000000，并且bid_content LIKE '%询价%'。此外，可能需要考虑是否需要对结果进行排序，但用户没有提到，所以可能不需要。另外，是否需要使用YEAR函数？用户的问题中没有涉及年份，所以不需要。\n\n需要注意的是，表中没有project_name字段，所以不能使用该字段，只能用project_no。同时，用户提到如果问题涉及采购方式且表中无专列，可以对bid_content或title使用LIKE。这里采购方式是询价，所以应该用bid_content LIKE '%询价%'。\n\n综上，生成的SQL应该是选择project_no和bid_amount，其中bid_amount",
+              "valid": false,
+              "exact_match": false,
+              "exec_acc": null,
+              "ref_exec_error": null
+            },
+            {
+              "question": "各采购方式的中标总金额分别是多少？（统计序号4）",
+              "gold_sql": "SELECT CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END AS purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END ORDER BY total DESC;",
+              "pred_sql": "<think>\n好的，用户的问题是“各采购方式的中标总金额分别是多少？（统计序号4）”。首先，我需要理解用户的需求。他们想要按采购方式统计中标总金额。但根据提供的表结构，发现表中并没有直接存储采购方式的字段，比如purchase_method。这时候需要看说明部分，说明中提到，如果问题涉及采购方式且表中无专列，可以对bid_content或title使用LIKE。\n\n所以，我需要从bid_content字段中提取采购方式的信息。但如何提取呢？可能需要通过关键字来识别采购方式。例如，采购方式可能在公告正文中以某种方式提及，比如“公开招标”、“邀请招标”等。但用户的问题中没有给出具体的关键词，所以可能需要假设采购方式的信息存在于bid_content中，并通过LIKE来匹配。\n\n不过，直接使用LIKE可能不够准确，因为无法确定具体的关键词。但根据问题要求，当表中没有专列时，只能对bid_content使用LIKE。因此，可能需要根据常见的采购方式关键词来过滤，比如“公开招标”、“竞争性谈判”等。但用户的问题并没有给出具体的采购方式名称，所以可能需要将采购方式作为字段名，但表中没有，所以可能需要使用bid_content中的内容作为采购方式的标识。\n\n或者，可能用户提到的“采购方式”在表中没有对应的列，所以需要从bid_content中提取。但如何提取呢？比如，可能采购方式出现在bid_content的某个位置，比如“采购方式：公开招标”之类的。但如果没有明确的字段，可能需要使用正则表达式或者关键字匹配，但MySQL的LIKE不支持正则，只能使用通配符。\n\n这时候可能需要假设用户希望根据bid_content中的某些关键词来分类采购方式，但如果没有明确的指示，可能无法准确提取。但根据问题要求，必须使用bid_content或title进行LIKE查询。因此，可能需要将采购方式作为LIKE的条件，但用户的问题并没有给出具体的采购方式名称，所以可能需要重新理解问题。\n\n或者，用户可能误以为表中有purchase_method字段，但实际上没有。因此，正确的做法是根据问题中的“采购方式”来判断，可能需要从bid_content中提取，但如何提取呢？例如，可能采购方式出现在bid_content的某个位置，比如“采购方式：公开招标”，所以可以使用LIKE '%公开招标%'来匹配。但用户的问题并没有给出具体的采购方式名称，",
+              "valid": false,
+              "exact_match": false,
+              "exec_acc": null,
+              "ref_exec_error": null
+            },
+            {
+              "question": "中标金额排名前3的项目信息",
+              "gold_sql": "SELECT project_no, winner, bid_amount FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 3;",
+              "pred_sql": "SELECT *。不过，有时候SELECT *可能不太高效，但根据用户的问题，可能更倾向于直接获取所有字段。\n\n所以最终的SQL应该是SELECT * FROM shggzy_bid_result ORDER BY bid_amount DESC;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '。不过，有时候SELECT *可能不太高效，但根据用户的问题，可' at line 1\")\n[SQL: SELECT *。不过，有时候SELECT *可能不太高效，但根据用户的问题，可能更倾向于直接获取所有字段。\n\n所以最终的SQL应该是SELECT * FROM shggzy_bid_result ORDER BY bid_amount DESC;]\n(Background on this error at: https://sqlalche.me/e/20/f405)"
+            },
+            {
+              "question": "各采购方式的中标总金额分别是多少？（统计序号34）",
+              "gold_sql": "SELECT CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END AS purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END ORDER BY total DESC;",
+              "pred_sql": "<think>\n好的，用户的问题是“各采购方式的中标总金额分别是多少？（统计序号34）”。首先，我需要理解用户的需求。他们想要按采购方式统计中标总金额。但根据提供的表结构，发现表中并没有直接存储采购方式的字段，比如purchase_method。这时候需要看是否有其他字段可以间接获取采购方式的信息。\n\n查看表结构，发现有一个bid_content字段，它是公告正文，其中规范的“项目名称”写在“二、项目名称”段。虽然用户提到如果问题涉及采购方式且表中无专列，可以对bid_content或title使用LIKE。但这里用户的问题是关于采购方式的，而表中没有对应的列，所以可能需要从bid_content中提取采购方式的信息。\n\n不过，用户的问题可能是指采购方式，比如公开招标、邀请招标等，这些信息可能在公告正文中提及。但如何从bid_content中提取呢？可能需要使用LIKE来查找包含特定采购方式关键词的行。但问题在于，用户并没有给出具体的采购方式名称，而是要求统计各采购方式的总金额，这可能意味着需要根据某些关键词来分类。\n\n但根据用户提供的示例，比如示例4中使用YEAR函数来处理日期，而这里可能需要类似的方法。不过，由于没有采购方式的字段，可能需要假设用户可能是指通过某些关键词来识别采购方式，比如在bid_content中查找“公开招标”、“邀请招标”等关键词。但如果没有明确的字段，这样的查询可能不够准确。\n\n或者，可能用户提到的“采购方式”是指其他字段，比如agency（代理机构）或者bidder（采购人），但根据表结构，这些字段可能不直接对应采购方式。这时候可能需要进一步确认，但根据现有信息，只能基于表结构来处理。\n\n另一个可能性是，用户可能误以为存在purchase_method字段，但实际上表中没有。因此，可能需要向用户澄清，但根据要求，必须根据现有表结构生成SQL。因此，可能需要使用bid_content中的信息来判断采购方式，例如通过LIKE来匹配某些关键词。\n\n例如，假设采购方式可能在bid_content中出现，比如“公开招标”或“邀请招标”，那么可以使用LIKE来筛选这些行，然后按不同的采购方式进行分组，计算总金额。但这样做的问题在于，如何确定不同的采购方式对应的关键词，以及如何正确分类。\n\n不过，用户的问题可能更倾向于统计所有采购",
+              "valid": false,
+              "exact_match": false,
+              "exec_acc": null,
+              "ref_exec_error": null
+            },
+            {
+              "question": "哪些中标供应商在同一年内中标了3个及以上项目？",
+              "gold_sql": "SELECT winner, YEAR(publish_date) AS yr, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY winner, YEAR(publish_date) HAVING cnt >= 3;",
+              "pred_sql": "SELECT winner, YEAR(publish_date) AS yr, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY winner, YEAR(publish_date) HAVING cnt >= 3;\n\n检查一下是否有遗漏或错误。比如，是否需要考虑NULL值？但根据问题描述，用户可能假设所有记录都有winner和publish_date，所以不需要特别处理。此外，是否需要排序？用户没有明确要求，但示例中的类似查询没有排序，所以保持原样即可。\n</think>\n\nSELECT winner, YEAR(publish_date) AS yr, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY winner, YEAR(publish_date) HAVING cnt >= 3;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '检查一下是否有遗漏或错误。比如，是否需要考虑NULL值？但æ' at line 3\")\n[SQL: SELECT winner, YEAR(publish_date) AS yr, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY winner, YEAR(publish_date) HAVING cnt >= 3;\n\n检查一下是否有遗漏或错误。比如，是否需要考虑NULL值？但根据问题描述，用户可能假设所有记录都有winner和publish_date，所以不需要特别处理。此外，是否需要排序？用户没有明确要求，但示例中的类似查询没有排序，所以保持原样即可。\n</t"
+            },
+            {
+              "question": "2028年公示的中标记录共有多少条？",
+              "gold_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE YEAR(publish_date)=2028;",
+              "pred_sql": "SELECT COUNT(*) AS cnt会更清晰，但根据示例，有时候直接COUNT(*)也可以。不过加上别名可能更规范，但示例中的SQL没有使用别名，比如示例1中的SELECT project_no, bid_amount。不过用户的问题只需要数量，所以正确的做法是使用COUNT(*)。\n\n最后，确保语句末尾加分号。检查是否有其他可能的条件，比如是否需要考虑某些字段是否存在，但根据问题描述，只要年份正确即可。\n\n综上，正确的SQL应该是SELECT COUNT(*) FROM shggzy_bid_result WHERE YEAR(publish_date) = 2028;\n</think>\n\nSELECT COUNT(*) FROM shggzy_bid_result WHERE YEAR(publish_date) = 2028;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '(*)也可以。不过加上别名可能更规范，但示例中的SQL没有使ç\\x94' at line 1\")\n[SQL: SELECT COUNT(*) AS cnt会更清晰，但根据示例，有时候直接COUNT(*)也可以。不过加上别名可能更规范，但示例中的SQL没有使用别名，比如示例1中的SELECT project_no, bid_amount。不过用户的问题只需要数量，所以正确的做法是使用COUNT(*)。\n\n最后，确保语句末尾加分号。检查是否有其他可能的条件，比如是否需要考虑某些字段是否存在，但根据问题描述，只要年份正确即可。\n\n综上，正确的SQL应该是SELECT COUNT(*) FROM shggzy_bid"
+            },
+            {
+              "question": "数据库中共有多少个不同的中标供应商？",
+              "gold_sql": "SELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;",
+              "pred_sql": "SELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;",
+              "valid": true,
+              "exact_match": true,
+              "exec_acc": true,
+              "ref_exec_error": null,
+              "pred_exec_error": null
+            },
+            {
+              "question": "各采购方式的中标总金额分别是多少？（统计序号75）",
+              "gold_sql": "SELECT CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END AS purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END ORDER BY total DESC;",
+              "pred_sql": "<think>\n好的，用户的问题是“各采购方式的中标总金额分别是多少？（统计序号75）”。首先，我需要理解用户的需求。他们想要按采购方式统计中标总金额。但根据提供的表结构，发现表中并没有直接存储采购方式的字段，比如purchase_method。这时候需要看如何获取采购方式的信息。\n\n根据表结构说明，如果问题涉及采购方式且表中无专列，可以对bid_content或title使用LIKE。所以，采购方式可能隐藏在bid_content字段中。通常，采购方式可能在公告的某个段落里提到，比如“采购方式：公开招标”或者类似的表述。因此，需要从bid_content中提取采购方式的信息。\n\n接下来，我需要确定如何从bid_content中提取采购方式。可能需要使用LIKE语句来匹配包含采购方式关键词的行。例如，采购方式可能包括“公开招标”、“邀请招标”、“竞争性谈判”等。但用户的问题中没有给出具体的采购方式名称，所以可能需要使用正则表达式或者多个LIKE条件来捕获不同的采购方式。\n\n不过，直接使用LIKE可能会比较复杂，因为需要覆盖所有可能的采购方式。但根据用户的问题，可能只需要统计不同采购方式的总金额，而不需要具体每个方式的名称。但这里可能需要先提取采购方式，再进行分组汇总。\n\n但问题在于，如何从bid_content中准确提取采购方式。例如，可能需要查找包含“采购方式”的段落，然后提取后面的文本。但MySQL的字符串函数可能不足以处理复杂的提取，所以可能需要使用正则表达式或者子字符串函数。不过，考虑到用户可能没有提供具体的采购方式名称，可能需要假设采购方式在bid_content中以某种方式出现，比如“采购方式：”后面跟着具体的名称。\n\n因此，可能需要使用LIKE '采购方式：% '来匹配采购方式的行，然后提取后面的文本。但具体如何提取，可能需要使用SUBSTRING_INDEX和SUBSTRING函数来处理。例如，假设采购方式在bid_content中以“采购方式：”开头，后面跟着具体的名称，那么可以使用SUBSTRING_INDEX来提取这部分内容。\n\n不过，这可能比较复杂，而且用户的问题可能希望直接使用现有的字段。但根据表结构，确实没有purchase_method字段，所以必须从bid_content中提取。因此，可能需要使用正则表达式来匹配采购方式的关键词，比如使用REGEXP来查找包含",
+              "valid": false,
+              "exact_match": false,
+              "exec_acc": null,
+              "ref_exec_error": null
+            },
+            {
+              "question": "最近28天内公示的中标记录",
+              "gold_sql": "SELECT project_no, winner, publish_date FROM shggzy_bid_result WHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 28 DAY) ORDER BY publish_date DESC;",
+              "pred_sql": "SELECT *可能更合适，但需要确认是否允许使用通配符。\n\n不过，根据示例中的情况，比如示例1和示例3，他们选择了具体的字段。但用户的问题没有指定具体字段，所以可能需要返回所有字段。不过，有时候可能需要根据业务需求选择必要的字段。但根据问题描述，用户可能只需要所有相关的中标记录，所以使用SELECT *可能更合适。不过，可能更规范的做法是选择必要的字段，比如title、project_no、publish_date、bid_amount等。但如果没有明确说明，可能需要使用SELECT *，或者根据示例中的情况，可能用户希望获取所有字段。\n\n不过，考虑到数据库表结构中有很多字段，可能用户需要的是所有相关信息，所以使用SELECT *。但有时候，可能更倾向于选择关键字段，比如标题、项目编号、金额、日期等。但根据示例中的情况，比如示例1选择了project_no和bid_amount，所以可能用户希望获取关键信息。但问题中没有明确说明，所以可能需要;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '可能更合适，但需要确认是否允许使用通配符。\\n\\n不过，根据' at line 1\")\n[SQL: SELECT *可能更合适，但需要确认是否允许使用通配符。\n\n不过，根据示例中的情况，比如示例1和示例3，他们选择了具体的字段。但用户的问题没有指定具体字段，所以可能需要返回所有字段。不过，有时候可能需要根据业务需求选择必要的字段。但根据问题描述，用户可能只需要所有相关的中标记录，所以使用SELECT *可能更合适。不过，可能更规范的做法是选择必要的字段，比如title、project_no、publish_date、bid_amount等。但如果没有明确说明，可能需要使用SELECT *，或者根据示例中的情况"
+            },
+            {
+              "question": "2026年每个月的中标项目数量统计",
+              "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2026 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+              "pred_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2026 GROUP BY month ORDER BY month;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": true,
+              "ref_exec_error": null,
+              "pred_exec_error": null
+            },
+            {
+              "question": "上海建实财务监理有限公司在2028年代理了多少个项目？",
+              "gold_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE agency LIKE '%上海建实财务监理有限公司%' AND YEAR(publish_date)=2028;",
+              "pred_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE agency = '上海建实财务监理有限公司' AND YEAR(publish_date) = 2028; 但是，根据示例中的情况，比如示例4，当用户问“同一年内中标了5个及以上项目”，他们使用了GROUP BY winner, YEAR(publish_date) HAVING cnt >=5。但在这个问题中，用户只是问某个机构在某一年的总数，所以不需要分组，直接统计总数即可。因此，正确的SQL应该是选择符合条件的记录数。但需要确认是否有可能存在同一项目被多次记录，但根据表结构，每个记录应该是一个独立的中标结果，所以COUNT(*);",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '但是，根据示例中的情况，比如示例4，当用户问“同一年内ä' at line 1\")\n[SQL: SELECT COUNT(*) FROM shggzy_bid_result WHERE agency = '上海建实财务监理有限公司' AND YEAR(publish_date) = 2028; 但是，根据示例中的情况，比如示例4，当用户问“同一年内中标了5个及以上项目”，他们使用了GROUP BY winner, YEAR(publish_date) HAVING cnt >=5。但在这个问题中，用户只是问某个机构在某一年的总数，所以不需要分组，直接统计总数即可。因此，正确的SQL应该是选择符合条件的记录数。"
+            },
+            {
+              "question": "中标金额排名第15的项目编号是什么？",
+              "gold_sql": "SELECT project_no FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 1 OFFSET 14;",
+              "pred_sql": "SELECT project_no FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 1,1;。不过，有时候LIMIT的参数可能需要调整，比如LIMIT 14,1，但根据MySQL的文档，LIMIT a, b是跳过a条，取b条，所以要取第15条，应该是LIMIT 14,1。但用户的问题可能希望直接用LIMIT 15，但这样会取前15条，而用户可能想要的是排名第15的，所以正确的应该是LIMIT 14,1。不过，可能用户的问题中的“排名第15”指的是按降序排列后的第15位，所以正确的做法是使用ORDER BY bid_amount DESC，然后LIMIT 14,1。但需要确认是否正确。\n\n不过，根据示例中的情况，比如示例1是LIMIT 5，所以可能用户希望的是直接取前15条中的第15条，所以使用LIMIT 15,1？或者LIMIT 14,1？这里可能需要更仔细的分析。例如，LIMIT 0,1是第一条，LIMIT 1,1是第二条，;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '。不过，有时候LIMIT的参数可能需要调整，比如LIMIT 14,1，但æ\\xa0' at line 1\")\n[SQL: SELECT project_no FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 1,1;。不过，有时候LIMIT的参数可能需要调整，比如LIMIT 14,1，但根据MySQL的文档，LIMIT a, b是跳过a条，取b条，所以要取第15条，应该是LIMIT 14,1。但用户的问题可能希望直接用LIMIT 15，但这样会取前15条，而用户可能想要的是排名第15的，所以正确的应该是LIMIT 14,1。不过，可能用户的问题中的“排"
+            },
+            {
+              "question": "平均中标金额最高的前1个代理机构",
+              "gold_sql": "SELECT agency, AVG(bid_amount) AS avg_amt FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amt DESC LIMIT 1;",
+              "pred_sql": "SELECT agency, AVG(bid_amount) AS avg_amount FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amount DESC LIMIT 1;\n\n需要检查是否符合所有要求，比如是否使用了正确的字段，有没有使用YEAR函数，但这里不需要日期过滤。另外，用户没有提到时间范围，所以不需要考虑日期条件。确保没有使用project_name或其他不存在的字段，这里只用了agency和bid_amount，都是存在的。\n\n确认示例中的类似情况，比如示例4用了GROUP BY和HAVING，但这里不需要HAVING，而是用ORDER BY和LIMIT。所以这个查询应该是正确的。\n</think>\n\nSELECT agency, AVG(bid_amount) AS avg_amount FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amount DESC LIMIT 1;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '需要检查是否符合所有要求，比如是否使用了正确的字段，æ\\x9c' at line 3\")\n[SQL: SELECT agency, AVG(bid_amount) AS avg_amount FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amount DESC LIMIT 1;\n\n需要检查是否符合所有要求，比如是否使用了正确的字段，有没有使用YEAR函数，但这里不需要日期过滤。另外，用户没有提到时间范围，所以不需要考虑日期条件。确保没有使用project_name或其他不存在的字段，这里只用了agency和bid_amount，都是存在的。\n\n确认示例"
+            },
+            {
+              "question": "中标过5个以上项目的中标供应商名单及其总中标金额",
+              "gold_sql": "SELECT winner, COUNT(*) AS cnt, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY winner HAVING cnt > 5 ORDER BY total DESC;",
+              "pred_sql": "SELECT winner, SUM(bid_amount) AS total_amount FROM shggzy_bid_result GROUP BY winner HAVING COUNT(*) > 5;\n</think>\n\nSELECT winner, SUM(bid_amount) AS total_amount FROM shggzy_bid_result GROUP BY winner HAVING COUNT(*) > 5;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '</think>\\n\\nSELECT winner, SUM(bid_amount) AS total_amount FROM shggzy_bid_result ' at line 2\")\n[SQL: SELECT winner, SUM(bid_amount) AS total_amount FROM shggzy_bid_result GROUP BY winner HAVING COUNT(*) > 5;\n</think>\n\nSELECT winner, SUM(bid_amount) AS total_amount FROM shggzy_bid_result GROUP BY winner HAV"
+            },
+            {
+              "question": "平均中标金额最高的前3个代理机构",
+              "gold_sql": "SELECT agency, AVG(bid_amount) AS avg_amt FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amt DESC LIMIT 3;",
+              "pred_sql": "SELECT agency, AVG(bid_amount) AS avg_amount FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amount DESC LIMIT 3; 这个语句应该能正确实现需求。需要确认是否有代理机构名称为空的情况，但通常这类统计会排除空值，所以可能不需要额外处理。不过，如果存在空值，可能需要加WHERE agency IS NOT NULL，但用户的问题中没有提到，所以暂时不加。\n\n总结，最终的SQL应该是按代理机构分组，计算平均中标金额，降序排列，取前三名。\n</think>\n\nSELECT agency, AVG(bid_amount) AS avg_amount FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amount DESC LIMIT 3;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '这个语句应该能正确实现需求。需要确认是否有代理机构名ç§' at line 1\")\n[SQL: SELECT agency, AVG(bid_amount) AS avg_amount FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amount DESC LIMIT 3; 这个语句应该能正确实现需求。需要确认是否有代理机构名称为空的情况，但通常这类统计会排除空值，所以可能不需要额外处理。不过，如果存在空值，可能需要加WHERE agency IS NOT NULL，但用户的问题中没有提到，所以暂时不加。\n\n总结，最终的SQL应该是按代理机构分组，计算平"
+            },
+            {
+              "question": "数据库中共有多少个不同的中标供应商？",
+              "gold_sql": "SELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;",
+              "pred_sql": "SELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;。这样就能得到不同中标供应商的数量了。\n</think>\n\nSELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '。这样就能得到不同中标供应商的数量了。\\n</think>\\n\\nSELECT COUNT' at line 1\")\n[SQL: SELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;。这样就能得到不同中标供应商的数量了。\n</think>\n\nSELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;]\n(Background on this error at: https://sqlalche.me/e/20/f405)"
+            },
+            {
+              "question": "2027年每个月的中标项目数量统计",
+              "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2027 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+              "pred_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt \nFROM shggzy_bid_result \nWHERE YEAR(publish_date) = 2027 \nGROUP BY DATE_FORMAT(publish_date, '%Y-%m') \nORDER BY month;\n\n但需要确认是否需要使用别名以及是否正确分组。另外，确保使用正确的函数和语法，符合MySQL的标准。\n</think>\n\nSELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2027 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '但需要确认是否需要使用别名以及是否正确分组。另外，确ä¿' at line 7\")\n[SQL: SELECT DATE_FORMAT(publish_date, '%%Y-%%m') AS month, COUNT(*) AS cnt \nFROM shggzy_bid_result \nWHERE YEAR(publish_date) = 2027 \nGROUP BY DATE_FORMAT(publish_date, '%%Y-%%m') \nORDER BY month;\n\n但需要确认是否需要使用别名以及是否正确分组。另外，确保使用正确的函数和语法，符合MySQL的标准。\n</think>\n\nSELECT D"
+            },
+            {
+              "question": "2025年每个月的中标项目数量统计",
+              "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2025 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+              "pred_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS count。然后，WHERE YEAR(publish_date) = 2025，GROUP BY DATE_FORMAT(publish_date, '%Y-%m')，并ORDER BY month。这样就能得到每个月的统计结果。\n\n需要检查是否有其他条件，但用户的问题中没有提到其他过滤条件，所以直接按上述方式处理。另外，注意表名是shggzy_bid_result，所以FROM子句正确。\n\n最后，确保SQL语句符合要求，使用正确的语法，比如分号结尾，没有多余的解释。同时，按照示例中的格式，可能不需要使用别名，但示例中使用了，所以保持一致。\n</think>\n\nSELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false,
+              "ref_exec_error": null,
+              "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'YEAR(publish_date) = 2025，GROUP BY DATE_FORMAT(publish_date, '%Y-%m')，并ORD' at line 1\")\n[SQL: SELECT DATE_FORMAT(publish_date, '%%Y-%%m') AS month, COUNT(*) AS count。然后，WHERE YEAR(publish_date) = 2025，GROUP BY DATE_FORMAT(publish_date, '%%Y-%%m')，并ORDER BY month。这样就能得到每个月的统计结果。\n\n需要检查是否有其他条件，但用户的问题中没有提到其他过滤条"
+            },
+            {
+              "question": "按代理机构统计代理项目数，取前10名",
+              "gold_sql": "SELECT agency, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY agency ORDER BY cnt DESC LIMIT 10;",
+              "pred_sql": "SELECT agency, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY agency ORDER BY cnt DESC LIMIT 10;",
+              "valid": true,
+              "exact_match": true,
+              "exec_acc": true,
+              "ref_exec_error": null,
+              "pred_exec_error": null
+            },
+            {
+              "question": "2026年第2季度发布的中标公告列表",
+              "gold_sql": "SELECT project_no, publish_date FROM shggzy_bid_result WHERE publish_date BETWEEN '2026-04-01' AND '2026-06-30';",
+              "pred_sql": "<think>\n好的，用户的问题是“2026年第2季度发布的中标公告列表”。我需要将这个问题转换成标准的MySQL查询语句。首先，我需要理解用户的需求。用户想要的是2026年第二季度发布的所有中标公告的列表。这里的关键词是“2026年第2季度”和“中标公告列表”。\n\n首先，确定时间范围。第二季度通常指的是4月、5月、6月。所以需要过滤publish_date字段在这些月份内的记录。根据数据库表结构，publish_date是DATE类型，所以可以使用DATE_FORMAT函数来提取年份和季度，或者直接比较月份。\n\n不过，用户可能希望更精确地匹配季度。MySQL中没有直接的季度函数，但可以通过比较月份来实现。例如，第二季度包括4月、5月、6月。因此，可以使用WHERE子句来筛选publish_date在'2026-04-01'到'2026-06-30'之间的记录。\n\n另外，用户提到“中标公告列表”，所以需要选择相关的字段。通常，可能需要标题、项目编号、发布日期、中标金额等信息。但用户没有明确指定字段，所以可能需要选择所有相关字段，或者根据示例中的情况，可能选择标题、项目编号、金额等。但根据示例，比如示例1中选择了project_no和bid_amount，而示例3选择了project_no和bid_amount。但用户的问题只是要列表，可能需要更全面的信息，比如标题、日期、中标供应商等。\n\n不过，根据示例中的情况，可能用户希望得到所有相关字段，或者至少包括标题和日期。但需要确认。例如，示例1中的查询选择了project_no和bid_amount，而示例2是统计，所以可能用户需要的是所有字段，或者至少标题和日期。但问题中没有明确说明，所以可能需要选择所有字段，或者根据常见情况选择标题、项目编号、发布日期等。\n\n另外，用户可能希望结果按时间排序，比如按发布日期升序排列，这样列表会更有序。例如，示例1中按bid_amount排序，而示例3可能按时间排序。但用户的问题中没有提到排序，但可能隐含按时间顺序排列。\n\n现在，考虑如何构造SQL语句。首先，选择需要的字段，比如title、project_no、publish_date、winner、bid_amount等。",
+              "valid": false,
+              "exact_match": false,
+              "exec_acc": null,
+              "ref_exec_error": null
+            }
+          ]
+        },
+        "elapsed_s": 154.33
+      }
+    },
+    "rag": {
+      "zeroshot": {
+        "metrics": {
+          "faithfulness_avg": 0.4909,
+          "relevance_avg": 0.8168,
+          "rouge_l_avg": 0.1043,
+          "n_samples": 20,
+          "details": [
+            {
+              "question": "篮球比赛第四节最后两分钟暂停规则与 FIBA 有何不同？",
+              "answer": "<think>\n好的，用户问的是篮球比赛第四节最后两分钟暂停规则与FIBA有何不同。首先，我需要确认问题是否在提供的参考文档中有相关信息。\n\n查看文档1到5，发现所有文档都是关于政府采购、事业单位资产管理、拍卖管理、区域性股权市场和交通运输执法的，没有涉及篮球规则或FIBA的内容。用户的问题是关于篮球比赛规则的，而参考文档中没有相关资料。因此，根据指示，如果文档中没有信息，需要说明这一点，并且不要猜测。\n\n接下来，确保没有遗漏任何可能相关的文档。例如，文档3是拍卖管理办法，和体育无关；文档5是交通运输执法，也不相关。所以可以确定，所有提供的文档都不涉及篮球规则或FIBA的差异。\n\n因此，正确的回答应该是告知用户参考文档中没有相关信息，并建议咨询篮球规则官方资料或FIBA官网。\n</think>\n\n参考文档中未包含相关信息。",
+              "ref_answer": "",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 444,
+                  "score": 0.48774489760398865,
+                  "policy_id": 52,
+                  "chunk_index": 8
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 626,
+                  "score": 0.48072245717048645,
+                  "policy_id": 65,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 662,
+                  "score": 0.4805879294872284,
+                  "policy_id": 68,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 848,
+                  "score": 0.47910863161087036,
+                  "policy_id": 81,
+                  "chunk_index": 11
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 561,
+                  "score": 0.47870081663131714,
+                  "policy_id": 62,
+                  "chunk_index": 1
+                }
+              ],
+              "faithfulness": 0.1667,
+              "relevance": 0.7736,
+              "rouge_l": null,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《关于调整网络安全专用产品安全管理有关事项的公告》主要适用于哪些活动、主体或事项？",
+              "answer": "<think>\n好的，用户的问题是询问《关于调整网络安全专用产品安全管理有关事项的公告》主要适用于哪些活动、主体或事项。我需要根据提供的参考文档来回答，特别是文档1。\n\n首先，我需要仔细阅读文档1的内容。文档1的标题就是这个公告，里面提到调整网络安全专用产品安全管理的事项。根据内容，公告中提到自2023年7月1日起，列入《网络关键设备和网络安全专用产品目录》的网络安全专用产品需要按照国家标准的强制性要求，由具备资格的机构进行安全认证或检测，合格后才能销售或提供。\n\n接下来，我需要确定适用的主体和事项。这里的主体应该是那些销售或提供网络安全专用产品的企业或机构。而适用的活动包括销售和提供这些产品。此外，涉及的事项包括安全认证和检测，以及这些产品必须符合国家标准的强制性要求。另外，具备资格的机构是指那些被列入《承担网络关键设备和网络安全专用产品安全认证和安全检测任务机构名录》的机构，所以这些机构也是适用主体之一。\n\n需要确认是否有其他适用范围，但根据文档1的内容，主要涉及的是产品销售和提供时的认证检测要求，以及相关机构的资格。因此，回答应涵盖这些方面，并引用文档1作为来源。\n</think>\n\n《关于调整网络安全专用产品安全管理有关事项的公告》主要适用于以下活动、主体或事项：  \n1. **活动**：网络安全专用产品的销售或提供；  \n2. **主体**：列入《网络关键设备和网络安全专用产品目录》的网络安全专用产品生产者、销售者及服务提供者；  \n3. **事项**：产品需通过具备资格的机构（列入《承担网络关键设备和网络安全专用产品安全认证和安全检测任务机构名录》的机构）的安全认证或检测，且符合《信息安全技术网络安全专用产品安全技术要求》等国家标准的强制性要求。  \n\n（依据文档1）",
+              "ref_answer": "键设备和网络安全专用产品目录》、《承担网络关键设备和网络安全专用产品安全认证和安全检测任务机构名录》。二、自2023年7月1日起，停止颁发《计算机信息系统安全专用产品销售许可证》（简称销售许可证），产品生产者无需申领。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 55,
+                  "score": 0.7927160859107971,
+                  "policy_id": 6,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 1276,
+                  "score": 0.6575409173965454,
+                  "policy_id": 119,
+                  "chunk_index": 3
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 847,
+                  "score": 0.6550902128219604,
+                  "policy_id": 81,
+                  "chunk_index": 10
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 549,
+                  "score": 0.6547665596008301,
+                  "policy_id": 61,
+                  "chunk_index": 8
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 111,
+                  "score": 0.6536107063293457,
+                  "policy_id": 11,
+                  "chunk_index": 7
+                }
+              ],
+              "faithfulness": 0.6316,
+              "relevance": 0.974,
+              "rouge_l": 0.1626,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《关于推进本市轨道交通场站及周边土地综合开发利用的实施意见》对当事人有哪些程序性或行为上的要求（含「应当」「不得」等）？",
+              "answer": "<think>\n好的，我现在需要回答用户关于《关于推进本市轨道交通场站及周边土地综合开发利用的实施意见》中对当事人程序性或行为上的要求的问题。用户特别提到要包含“应当”和“不得”等条款，并且要严格根据提供的参考文档内容，如果没有信息就说明文档中没有相关内容。\n\n首先，我需要仔细查看提供的五个文档，尤其是文档1、2、4，因为它们的标题与用户的问题直接相关。文档3和5可能涉及土地管理法和房地产用地调控政策，但用户的问题是关于轨道交通场站及周边土地综合开发利用的，所以可能主要关注前三个文档。\n\n接下来，我需要逐一检查每个文档中的内容，寻找“应当”和“不得”的表述。例如，在文档2中提到：“综合开发主体以协议方式取得的建设用地使用权，以自主开发为主，土地使用权不得转让，不得以改变土地使用权人的出资比例、股权结构等方式，变更土地使用权。”这里明确提到了“不得转让”和“不得变更土地使用权”，这属于行为上的禁止性要求。\n\n另外，文档4中提到：“轨道交通场站及周边土地实行统一规划，形成集多种功能为一体的综合性区域。”这可能属于应当遵循的规划要求，但没有明确的“应当”或“不得”表述。需要确认是否有其他条款。\n\n文档1中提到：“市各相关部门在轨道交通场站及周边土地综合开发利用项目的规划、审批、建设、运营过程中，要积极给予支持，明确各自的责任分工，确保上盖开发各项工作得到有效落实。”这里的“要积极给予支持”可能属于应当履行的职责，但可能不够具体。\n\n文档2还提到：“轨道交通场站综合建设用地开发，涉及地下经营性部分，地价按照本市相关规定收取。”这可能属于应当遵守的规定，但同样没有明确的“应当”或“不得”结构。\n\n另外，文档2中的“开发收益用于支持轨道交通可持续发展”可能属于应当遵循的收益使用要求，但同样需要看是否有明确的条款。\n\n需要确认是否有其他条款，例如关于规划、审批、建设、运营过程中的具体要求。例如，文档4提到“加强规划先导”，可能涉及应当进行的规划步骤，但可能没有具体的禁止性条款。\n\n总结可能的要点：\n1. 不得转让土地使用权，不得变更土地使用权人的出资比例、股权结构（文档2）。\n2. 应当确保轨道交通建设进度的前提下，同步规划、同步实施（文档1）",
+              "ref_answer": "在完成土地储备形成“净地”后，可以协议方式，将轨道交通场站综合用地使用权出让给综合开发主体。轨道交通场站综合用地使用权，可以协议方式出让给综合开发主体。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 492,
+                  "score": 0.7157270908355713,
+                  "policy_id": 57,
+                  "chunk_index": 5
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 491,
+                  "score": 0.708346962928772,
+                  "policy_id": 57,
+                  "chunk_index": 4
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 1050,
+                  "score": 0.686423659324646,
+                  "policy_id": 99,
+                  "chunk_index": 13
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 488,
+                  "score": 0.6842407584190369,
+                  "policy_id": 57,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 232,
+                  "score": 0.6827046871185303,
+                  "policy_id": 27,
+                  "chunk_index": 3
+                }
+              ],
+              "faithfulness": 0.5238,
+              "relevance": 0.6923,
+              "rouge_l": 0.0894,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《财政部关于做好政府采购信息公开工作的通知》主要适用于哪些活动、主体或事项？",
+              "answer": "<think>\n好的，用户问的是《财政部关于做好政府采购信息公开工作的通知》主要适用于哪些活动、主体或事项。我需要先找到对应的文档。根据用户提供的参考文档，文档4的标题就是“财政部关于做好政府采购信息公开工作的通知”，所以应该以文档4的内容为准。\n\n接下来，我需要仔细阅读文档4的内容，找出其中提到的适用范围。文档4中提到采购项目信息、监管处罚信息以及其他依法应公开的信息，并说明由不同主体负责公开。此外，还提到了公开的渠道，包括中央和地方预算单位的信息发布媒体。\n\n用户的问题是关于适用的活动、主体或事项，所以需要从文档4中提取这些信息。文档4的第一部分提到采购项目信息由采购人或其委托的代理机构公开，监管处罚信息由财政部门公开，其他信息由相关主体依法公开。因此，适用的活动包括采购项目信息、监管处罚信息等，主体包括采购人、采购代理机构、财政部门等，事项则涉及采购项目公告、预算金额、采购结果、监管处罚信息等。\n\n需要确认是否有其他部分提到更多细节，但文档4的其他部分主要讲公开渠道和执行要求，没有扩展适用范围。因此，答案应涵盖这些点，并引用文档4作为来源。同时，要确保回答简洁准确，不添加文档外的信息。\n</think>\n\n《财政部关于做好政府采购信息公开工作的通知》主要适用于以下活动、主体或事项：  \n1. **活动**：采购项目信息（如公告、采购文件、预算金额、采购结果等）及监管处罚信息（如投诉处理决定、违法失信行为记录等）的公开。  \n2. **主体**：采购人或其委托的采购代理机构负责公开采购项目信息；财政部门负责公开监管处罚信息；其他依法需公开的信息由相关主体依规公开。  \n3. **事项**：包括政府采购项目全流程信息、财政部门监管处罚信息，以及法律法规规定的其他政府采购信息。  \n\n（依据文档4：财政部关于做好政府采购信息公开工作的通知）",
+              "ref_answer": "1．采购项目信息，包括采购项目公告、采购文件、采购项目预算金额、采购结果等信息，由采购人或者其委托的采购代理机构负责公开； 2．监管处罚信息，包括财政部门作出的投诉、监督检查等处理决定，对集中采购机构的考核结果，以及违法失信行为记录等信息，由财政部门负责公开； 3．法律、法规和规章规定应当公开的其他政府采购信息，由相关主体依法公开。中央预算单位的政府采购信息应当在财政部指定的媒体上公开，地方预算单位的政府采购信息应当在省级（含计划单列市，下同）财政部门指定的媒体上公开。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 213,
+                  "score": 0.7851893901824951,
+                  "policy_id": 22,
+                  "chunk_index": 4
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 211,
+                  "score": 0.7502318620681763,
+                  "policy_id": 22,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 219,
+                  "score": 0.746585488319397,
+                  "policy_id": 25,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 427,
+                  "score": 0.7410260438919067,
+                  "policy_id": 51,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 436,
+                  "score": 0.7294493913650513,
+                  "policy_id": 52,
+                  "chunk_index": 0
+                }
+              ],
+              "faithfulness": 0.6316,
+              "relevance": 0.9726,
+              "rouge_l": 0.2294,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《最高人民法院关于审理建设工程施工合同纠纷案件适用法律问题的解释(一)》对违法违规、法律责任或追责有何表述？",
+              "answer": "<think>\n好的，用户问的是《最高人民法院关于审理建设工程施工合同纠纷案件适用法律问题的解释(一)》中关于违法违规、法律责任或追责的表述。我需要先查看提供的参考文档，特别是文档1和文档2，因为它们直接涉及建设工程施工合同的解释。\n\n首先，文档1提到，如果承包人没有资质或者借用资质，导致建设工程质量不合格，发包人可以要求出借方和借用方承担连带赔偿责任。这应该属于法律责任的部分，特别是第七条的内容。另外，第六条提到合同无效时，当事人需要就过错和损失承担举证责任，这可能涉及追责的问题。\n\n文档2中的第一条列出了合同无效的情形，比如承包人未取得资质或超越资质，以及借用资质的情况，这些都是违法违规的行为。同时，文档1的第七条明确说明了在资质借用情况下，发包人可以要求连带责任，这属于法律责任的追责。\n\n需要确认是否有其他条款涉及责任或追责。例如，第八条关于开工日期的认定可能不直接相关，但第六条的举证责任可能涉及责任分配。不过用户主要关注的是违法违规后的法律责任，所以重点应放在第七条和第一条。\n\n总结起来，回答应包括合同无效的情形（文档2第一条）、资质借用的连带责任（文档1第七条），以及损失赔偿的举证责任（文档1第六条）。需要确保引用正确的文档编号，并且不添加文档中没有的信息。\n</think>\n\n根据《最高人民法院关于审理建设工程施工合同纠纷案件适用法律问题的解释(一)》：  \n1. **违法违规情形**：  \n   - 承包人未取得建筑业企业资质或超越资质等级签订合同的，合同无效（文档2第一条）。  \n   - 没有资质的实际施工人借用有资质企业名义签订合同的，合同无效（文档2第一条）。  \n   - 建设工程必须招标而未招标或中标无效的，合同无效（文档2第一条）。  \n\n2. **法律责任与追责**：  \n   - **连带责任**：缺乏资质的单位或个人借用有资质企业名义签订合同，导致工程质量不合格的，发包人可要求出借方与借用方承担连带赔偿责任（文档1第七条）。  \n   - **损失赔偿**：合同无效后，过错方需就损失承担举证责任，损失大小无法确定的，可参照合同约定的质量标准、工期",
+              "ref_answer": "第二十一条 当事人约定，发包人收到竣工结算文件后，在约定期限内不予答复，视为认可竣工结算文件的，按照约定处理。承包人请求按照竣工结算文件结算工程价款的，人民法院应予支持。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 397,
+                  "score": 0.7206767797470093,
+                  "policy_id": 46,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 395,
+                  "score": 0.7184217572212219,
+                  "policy_id": 46,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 955,
+                  "score": 0.7087138891220093,
+                  "policy_id": 91,
+                  "chunk_index": 3
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 952,
+                  "score": 0.7028294205665588,
+                  "policy_id": 91,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 946,
+                  "score": 0.6939884424209595,
+                  "policy_id": 90,
+                  "chunk_index": 1
+                }
+              ],
+              "faithfulness": 0.5909,
+              "relevance": 0.8654,
+              "rouge_l": 0.0606,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "请根据《网络拍卖规程》说明一项带列举（如「（一）（二）」）的制度要求。",
+              "answer": "<think>\n好的，用户让我根据《网络拍卖规程》说明一项带列举的制度要求。首先，我需要回顾一下提供的参考文档，特别是文档1，因为标题就是网络拍卖规程。\n\n文档1中提到网络拍卖应有完善的规章制度，包括但不限于几个方面。我需要找到具体的条目，然后用（一）（二）这样的格式列举出来。比如，文档1的5.3制度部分列出了多个制度，比如拍卖主体资格审核制度、公告发布制度、网络拍卖规则、保密制度、数据安全管理制度、信息披露制度、信用评价制度。这些应该就是用户需要的列举项。\n\n接下来要确认这些内容是否在文档中明确提到。是的，文档1的5.3节明确列出了这些制度，所以可以直接引用。需要确保每个制度都用数字编号，并且正确无误。同时，要注明来源文档1。用户可能是在准备相关材料或需要遵守这些规定，所以准确引用很重要。另外，用户可能希望了解网络拍卖需要哪些制度保障，所以列举这些制度能够满足他们的需求。不需要涉及其他文档，因为问题明确指向网络拍卖规程。确认没有遗漏其他可能的制度要求，比如系统安全管理制度在5.4.1中提到，但用户要求的是制度要求，可能属于更广泛的制度范畴，所以可能不需要包括。因此，主要依据文档1的5.3节内容进行回答。\n</think>\n\n根据《网络拍卖规程》5.3制度要求，网络拍卖应建立以下制度：  \n（一）拍卖主体资格审核制度；  \n（二）公告发布制度；  \n（三）网络拍卖规则；  \n（四）保密制度；  \n（五）数据安全管理制度；  \n（六）信息披露制度；  \n（七）信用评价制度。  \n\n以上内容来源于文档1：https://www.shggzy.com/gjzcfg/8063380",
+              "ref_answer": "8网络拍卖档案 8.1形式 网络拍卖档案可以电子数据形式保存。拍卖人应妥善保管网络拍卖档案，保管期限自委托拍卖合同终止之日起计算，不得少于五年。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 245,
+                  "score": 0.7588764429092407,
+                  "policy_id": 29,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 236,
+                  "score": 0.7434622645378113,
+                  "policy_id": 28,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 889,
+                  "score": 0.7365720272064209,
+                  "policy_id": 84,
+                  "chunk_index": 10
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 241,
+                  "score": 0.7336752414703369,
+                  "policy_id": 28,
+                  "chunk_index": 6
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 884,
+                  "score": 0.7249861359596252,
+                  "policy_id": 84,
+                  "chunk_index": 5
+                }
+              ],
+              "faithfulness": 0.5385,
+              "relevance": 0.7313,
+              "rouge_l": 0.0779,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "结合《财政部关于印发《政府采购评审专家管理办法》的通知》全文要点，实施或执行时宜关注哪些合规事项？",
+              "answer": "<think>\n好的，用户的问题是关于《财政部关于印发《政府采购评审专家管理办法》的通知》的合规事项，但提供的参考文档中并没有这个文件。我需要仔细检查所有提供的文档，确认是否有相关内容。\n\n首先，用户提到的文档有五个，分别是关于政府采购内部控制、信息公开、招标投标公证、企业国有产权转让检查等。其中，文档1、3是关于政府采购内部控制的指导意见，文档2是信息公开的通知，文档4是招标投标公证细则，文档5是企业国有产权转让的检查通知。这些文档中没有提到《政府采购评审专家管理办法》的具体内容。\n\n接下来，我需要确认用户的问题是否在参考文档中有间接相关的信息。例如，文档1和3提到了采购活动的内部控制、审核制度、利益冲突管理、档案管理等，这些可能与评审专家的管理有关联。例如，文档3提到“强化利益冲突管理”，这可能涉及评审专家的回避制度，但具体办法可能不在这些文档中。\n\n用户的问题要求结合该通知的全文要点，但参考文档中没有该文件，因此无法直接引用。根据规则，如果参考文档中没有相关信息，必须说明这一点，并且不能猜测。因此，正确的做法是告知用户参考文档中未包含相关信息，并建议查阅该文件的具体内容。\n</think>\n\n参考文档中未包含《财政部关于印发〈政府采购评审专家管理办法〉的通知》的相关内容，因此无法提供具体合规事项。建议直接查阅该文件原文以获取详细要求。",
+              "ref_answer": "采购，以及异地评审的项目外，采购人或者采购代理机构抽取评审专家的开始时间原则上不得早于评审活动开始前 2个工作日。第十五条 采购人或者采购代理机构应当在评审活动开始前宣布评审工作纪律，并将记载评审工作纪律的书面文件作为采购文件一并存档。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 191,
+                  "score": 0.7710801362991333,
+                  "policy_id": 19,
+                  "chunk_index": 6
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 427,
+                  "score": 0.758325457572937,
+                  "policy_id": 51,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 192,
+                  "score": 0.7526345252990723,
+                  "policy_id": 19,
+                  "chunk_index": 7
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 410,
+                  "score": 0.7493241429328918,
+                  "policy_id": 48,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 312,
+                  "score": 0.7446882724761963,
+                  "policy_id": 35,
+                  "chunk_index": 2
+                }
+              ],
+              "faithfulness": 0.4667,
+              "relevance": 0.6526,
+              "rouge_l": 0.1004,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《住房和城乡建设部等部门关于加快推进房屋建筑和市政基础设施工程实行工程担保制度的指导意见》何时起施行？文本中还载明了哪些生效或修订信息？",
+              "answer": "<think>\n好的，用户的问题是询问《住房和城乡建设部等部门关于加快推进房屋建筑和市政基础设施工程实行工程担保制度的指导意见》的施行日期以及文本中提到的其他生效或修订信息。我需要仔细查看提供的参考文档来找到答案。\n\n首先，我需要确定用户提到的文件是哪个文档。根据问题中的标题，这应该是文档2和文档1，因为它们的标题都涉及指导意见。不过文档1和文档2的内容看起来都是同一份文件的不同部分，可能来自同一来源。不过文档2的链接和文档1的链接都是相同的，可能用户提供的文档1和文档2实际上是同一份文件的两个部分，或者可能有重复。不过根据内容，文档2提到了工作目标，包括到2020年的目标，而文档1则涉及具体措施，如黑名单管理、风险控制等。\n\n接下来，用户的问题是关于施行日期和生效或修订信息。我需要检查文档中是否有提到施行日期。在文档2中，标题是“指导意见”，但内容中并没有明确提到施行日期。文档2的正文部分提到“到2020年，各类保证金的保函替代率明显提升；工程担保保证人的风险识别、风险控制能力显著增强；银行信用额度约束力、建设单位及建筑业企业履约能力全面提升。” 这里提到的是到2020年的目标，但并没有说明文件本身的施行日期。\n\n文档1的正文中也没有提到施行日期。文档3、4、5与问题无关，可以忽略。因此，根据提供的参考文档，可能没有明确说明该指导意见的施行日期。此外，用户还问到文本中是否载明了其他生效或修订信息，但文档中也没有提到修订或生效的具体日期。\n\n因此，正确的回答应该是参考文档中未包含相关信息。需要确认是否在文档中有遗漏，但根据提供的文本，确实没有提到施行日期或其他生效信息。因此，必须如实回答，说明文档中没有相关信息。\n</think>\n\n参考文档中未包含相关信息。",
+              "ref_answer": "当前建筑市场存在着工程防风险能力不强，履约纠纷频发，工程欠款、欠薪屡禁不止等问题，亟需通过完善工程担保应用机制加以解决。加快推行银行保函制度，在有条件的地区推行工程担保公司保函和工程保证保险。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 1214,
+                  "score": 0.7498029470443726,
+                  "policy_id": 112,
+                  "chunk_index": 3
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 1212,
+                  "score": 0.7227692008018494,
+                  "policy_id": 112,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 460,
+                  "score": 0.7106153964996338,
+                  "policy_id": 54,
+                  "chunk_index": 4
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 394,
+                  "score": 0.7076185941696167,
+                  "policy_id": 45,
+                  "chunk_index": 3
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 1017,
+                  "score": 0.704986572265625,
+                  "policy_id": 98,
+                  "chunk_index": 6
+                }
+              ],
+              "faithfulness": 0.1364,
+              "relevance": 0.7879,
+              "rouge_l": 0.0692,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "篮球比赛第四节最后两分钟暂停规则与 FIBA 有何不同？",
+              "answer": "<think>\n好的，用户问的是篮球比赛第四节最后两分钟暂停规则与FIBA有何不同。首先，我需要确认问题是否在提供的参考文档中有相关信息。\n\n查看文档1到5，发现所有文档都是关于政府采购、事业单位资产管理、拍卖管理、区域性股权市场和交通运输执法的，没有涉及篮球规则或FIBA的内容。用户的问题是关于篮球比赛规则的，而参考文档中没有相关资料。因此，根据指示，应该说明参考文档中没有相关信息，不能提供答案。需要确保不凭空猜测，直接引用文档内容。所以正确回应是告知用户文档未包含相关信息。\n</think>\n\n参考文档中未包含相关信息。",
+              "ref_answer": "",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 444,
+                  "score": 0.48774489760398865,
+                  "policy_id": 52,
+                  "chunk_index": 8
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 626,
+                  "score": 0.48072245717048645,
+                  "policy_id": 65,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 662,
+                  "score": 0.4805879294872284,
+                  "policy_id": 68,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 848,
+                  "score": 0.47910863161087036,
+                  "policy_id": 81,
+                  "chunk_index": 11
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 561,
+                  "score": 0.47870081663131714,
+                  "policy_id": 62,
+                  "chunk_index": 1
+                }
+              ],
+              "faithfulness": 0.1,
+              "relevance": 0.7736,
+              "rouge_l": null,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《电子招标投标办法》对期限、时间或期间有哪些规定？",
+              "answer": "<think>\n好的，用户问的是《电子招标投标办法》对期限、时间或期间有哪些规定。我需要先查看提供的参考文档，特别是文档3，因为标题是《电子招标投标办法》。\n\n首先，文档3的原文中提到的条款可能涉及时间规定。比如，第四十二条提到各级人民政府有关部门应当在本部门网站及时公布信息，但这里可能更多是关于信息公开的时间，而不是招标过程中的期限。不过用户的问题可能更关注招标流程中的时间规定，比如投标有效期、开标时间、评标时间等。\n\n接下来，我需要仔细检查文档3的内容。文档3的标题是《电子招标投标办法》，但提供的原文内容似乎没有直接提到具体的期限、时间或期间的规定。例如，文档3的第四十二条主要涉及信息公开的要求，而其他部分可能涉及招标文件的内容要求，如招标人名称、项目信息、中标人信息等，但并没有明确的时间规定。\n\n再查看其他文档是否有相关内容。例如，文档1《评标委员会和评标方法暂行规定》提到投标有效期从提交投标文件截止日起计算，但这是关于投标有效期的规定，可能属于时间范围，但用户的问题是否包括投标有效期呢？用户的问题明确问的是《电子招标投标办法》中的规定，所以需要确认文档3是否有相关内容。\n\n文档3的原文中没有提到投标有效期、开标时间、评标时间等具体的时间规定。因此，根据提供的参考文档，文档3中并没有明确关于期限、时间或期间的规定。因此，正确的回答应该是参考文档中未包含相关信息。\n</think>\n\n参考文档中未包含《电子招标投标办法》对期限、时间或期间的具体规定。文档3主要涉及电子招标投标的信息公开要求及材料提交内容，未明确提及时间期限相关条款。",
+              "ref_answer": "第四十二条 各级人民政府有关部门应当按照《中华人民共和国政府信息公开条例》等规定，在本部门网站及时公布并允许下载下列信息： （一）有关法律法规规章及规范性文件； （二）取得相关工程、服务资质证书或货物生产、经营许可证的单位名称、营业范围及年检情况； （三）取得有关职称、职业资格的从业人员的姓名、电子证书编号； （四）对有关违法行为作出的行政处理决定和招标投标活动的投诉处理情况； （五）依法公开的工商、税务、海关、金融等相关信息。第四十四条 电子招标投标公共服务平台应当按照本办法和技术规范规定，具备下列主要功能： （一）链接各级人民政府及其部门网站，收集、整合和发布有关法律法规规章及规范性文件、行政许可、行政处理决定、市场监管和服务的相关信息； （二）连接电子招标投标交易平台、国家规定的公告媒介，交换、整合和发布本办法第四十一条规定的信息； （三）连接依法设立的评标专家库，实现专家资源共享； （四）支持不同电子认证服务机构数字证书…",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 20,
+                  "score": 0.6971404552459717,
+                  "policy_id": 2,
+                  "chunk_index": 9
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 154,
+                  "score": 0.6912559270858765,
+                  "policy_id": 14,
+                  "chunk_index": 16
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 912,
+                  "score": 0.6874369978904724,
+                  "policy_id": 87,
+                  "chunk_index": 10
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 409,
+                  "score": 0.6857415437698364,
+                  "policy_id": 48,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 615,
+                  "score": 0.6850903034210205,
+                  "policy_id": 64,
+                  "chunk_index": 8
+                }
+              ],
+              "faithfulness": 0.5556,
+              "relevance": 0.9574,
+              "rouge_l": 0.1655,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "请根据《农村土地承包合同管理办法》说明一项带列举（如「（一）（二）」）的制度要求。",
+              "answer": "<think>\n好的，用户让我根据《农村土地承包合同管理办法》说明一项带列举的制度要求。首先，我需要确定用户指的是哪个文档，因为参考文档中有两个文档标题都是《农村土地承包合同管理办法》，但内容不同。文档1和文档4都是这个标题，但内容不同。文档1主要讲的是土地承包经营权调查的流程和管理，而文档4则详细说明了承包合同的具体要求。\n\n用户的问题是关于承包合同的制度要求，所以应该看文档4。文档4的第十一条提到承包合同应当包括的条款，用（一）（二）（三）等列举。我需要确认这些条款是否符合用户的要求。用户需要的是制度要求，而文档4中的条款属于合同应包含的内容，属于制度性规定。因此，正确的答案应该来自文档4的第十一条，列举合同应包含的条款。\n\n需要确保回答中包含具体的条款，并且正确引用文档来源。同时，用户可能希望了解合同的具体内容，所以需要准确列出每个条款，并注明文档编号。另外，要检查是否有其他相关条款，比如文档4的第十二条关于合同成立的条件，但用户要求的是制度要求，可能更侧重于合同内容的结构，因此第十一条更合适。\n\n最后，确认回答是否简洁准确，是否引用了正确的文档，并且没有超出参考文档的信息。确保没有遗漏关键点，比如合同的书面形式、双方签名盖章等，但用户只需要列举条款，所以重点放在第十一条的条款上。\n</think>\n\n根据《农村土地承包合同管理办法》（文档4）第十一条，承包合同应当包含以下条款：  \n（一）发包方、承包方的名称，发包方负责人和承包方代表的姓名、住所；  \n（二）承包土地的名称、坐落、面积、质量等级；  \n（三）承包方家庭成员信息；  \n（四）承包期限和起止日期；  \n（五）承包土地的用途；  \n（六）发包方和承包方的权利和义务；  \n（七）违约责任。  \n\n该条款明确了承包合同应包含的核心内容，确保合同的规范性和可执行性。  \n（来源：文档4）",
+              "ref_answer": "承包方自愿交回承包地的，应当提前半年以书面形式通知发包方。第十 九 条 为了方便耕种或者各自需要，承包方之间可以互换属于同一集体经济组织的不同承包地块的土地承包经营权。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 65,
+                  "score": 0.7460392713546753,
+                  "policy_id": 7,
+                  "chunk_index": 8
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 676,
+                  "score": 0.7449357509613037,
+                  "policy_id": 69,
+                  "chunk_index": 3
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 717,
+                  "score": 0.7381645441055298,
+                  "policy_id": 73,
+                  "chunk_index": 7
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 59,
+                  "score": 0.7364786267280579,
+                  "policy_id": 7,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 690,
+                  "score": 0.7353994846343994,
+                  "policy_id": 70,
+                  "chunk_index": 8
+                }
+              ],
+              "faithfulness": 0.5,
+              "relevance": 0.7722,
+              "rouge_l": 0.0826,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《农村土地承包合同管理办法》主要适用于哪些活动、主体或事项？",
+              "answer": "<think>\n好的，用户问的是《农村土地承包合同管理办法》主要适用于哪些活动、主体或事项。我需要先看看提供的参考文档中有没有相关的信息。\n\n首先看文档1，标题就是《农村土地承包合同管理办法》。里面提到承包方承包土地后享有经营权，可以自己经营或流转经营权。第六条提到农业农村部和各级政府农业农村部门负责指导和管理合同。第七条到第九条讲的是承包方案的制定和实施，需要村民会议同意，以及政府部门的监督。第三章讲合同的订立、变更和终止。这些内容应该涉及适用的主体和事项。\n\n文档2是关于承包合同示范文本的通知，里面提到根据农村土地承包法等法律订立合同，涉及承包土地的情况、期限、用途，以及发包方和承包方的权利义务。这可能说明适用的活动包括合同订立、土地用途等。\n\n文档3是农业法，提到农村土地承包经营制度，适用土地管理法和农村土地承包法，涉及承包方式、期限、权利义务等，但可能不是直接回答管理办法的适用范围。\n\n文档4和5是农业农村部的通知，强调合同管理、流转、备案等，适用主体包括农业农村部门，活动包括合同管理、流转等。\n\n综合来看，文档1中的第六条明确提到农业农村部和各级政府农业农村部门负责管理，所以适用主体包括这些部门。活动方面，承包合同的订立、变更、终止，以及承包方案的制定和实施。主体包括承包方、发包方（农村集体经济组织）、村民会议等。事项可能涉及土地承包经营权的流转、合同管理、纠纷调处等。\n\n需要确认文档1是否明确提到适用范围。文档1的标题和内容主要围绕合同管理，所以适用的活动应该是农村土地承包合同的管理，包括订立、变更、终止，以及承包方案的制定。主体包括承包方、发包方（农村集体经济组织）、政府部门（农业农村部门）。事项可能包括土地承包经营权的流转、合同纠纷处理等。\n\n所以答案应涵盖这些方面，并引用文档1和其他相关文档。\n</think>\n\n《农村土地承包合同管理办法》主要适用于以下活动、主体或事项：  \n1. **活动**：农村土地承包合同的订立、变更、终止；承包方案的制定与实施；土地经营权流转的管理；承包合同纠纷的调处等。  \n2. **主体**：  \n   - 承包",
+              "ref_answer": "承包方承包土地后，享有土地承包经营权，可以自己经营，也可以保留土地承包权，流转其承包地的土地经营权，由他人经营。第六条 农业农村部负责全国农村土地承包合同管理的指导。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 58,
+                  "score": 0.8051286935806274,
+                  "policy_id": 7,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 720,
+                  "score": 0.7965744733810425,
+                  "policy_id": 74,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 1097,
+                  "score": 0.7959024906158447,
+                  "policy_id": 102,
+                  "chunk_index": 3
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 707,
+                  "score": 0.7857723236083984,
+                  "policy_id": 72,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 709,
+                  "score": 0.7841008901596069,
+                  "policy_id": 72,
+                  "chunk_index": 3
+                }
+              ],
+              "faithfulness": 0.7692,
+              "relevance": 0.9649,
+              "rouge_l": 0.1226,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《财政部关于印发《政务信息系统政府采购管理暂行办法》的通知》主要适用于哪些活动、主体或事项？",
+              "answer": "<think>\n好的，用户问的是《财政部关于印发《政务信息系统政府采购管理暂行办法》的通知》主要适用于哪些活动、主体或事项。首先，我需要仔细查看提供的参考文档，看看是否有提到这个通知的内容。\n\n先看一下各个文档的标题和内容。文档1到文档5中，文档3提到了《政府采购竞争性磋商采购方式管理暂行办法》，而文档5是《中华人民共和国政府采购法》。其他文档涉及信用记录、信息公开和公告格式规范。但用户提到的《政务信息系统政府采购管理暂行办法》在参考文档中并没有出现。 \n\n接下来，我需要确认是否有任何文档间接相关。例如，文档4提到政府采购信息公开的职责和渠道，但并没有涉及政务信息系统的具体管理办法。文档3虽然涉及采购方式，但也是竞争性磋商办法，不是政务信息系统相关的。文档1和2主要关于信用信息和公告格式，也不相关。\n\n因此，根据提供的参考文档，没有关于《政务信息系统政府采购管理暂行办法》的具体内容或适用范围的描述。用户的问题可能基于一个不在参考文档中的文件，因此需要按照指示，说明参考文档中没有相关信息。\n</think>\n\n参考文档中未包含相关信息。",
+              "ref_answer": "第三条 政务信息系统政府采购工作由各相关政务部门（以下简称采购人）负责统一规划和具体实施，各级财政部门依法履行政府采购监管职责。第四条 采购人应当按照可行性研究报告、初步设计报告、预算审批时核准的内容和实际工作需要确定政务信息系统采购需求（以下简称采购需求）并组织采购。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 213,
+                  "score": 0.7754323482513428,
+                  "policy_id": 22,
+                  "chunk_index": 4
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 219,
+                  "score": 0.7691527605056763,
+                  "policy_id": 25,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 436,
+                  "score": 0.7670315504074097,
+                  "policy_id": 52,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 427,
+                  "score": 0.7504541873931885,
+                  "policy_id": 51,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 983,
+                  "score": 0.7496647834777832,
+                  "policy_id": 96,
+                  "chunk_index": 7
+                }
+              ],
+              "faithfulness": 0.5333,
+              "relevance": 0.9775,
+              "rouge_l": 0.1379,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《财政部关于印发《国有资产评估项目备案管理办法》的通知》对违法违规、法律责任或追责有何表述？",
+              "answer": "<think>\n好的，用户问的是《财政部关于印发〈国有资产评估项目备案管理办法〉的通知》中是否有关于违法违规、法律责任或追责的表述。我需要仔细查看提供的参考文档，特别是文档1、2、5，因为这些是关于备案管理办法的通知。\n\n首先看文档1，里面提到的是备案管理办法的条款，比如第四条分级管理，第五条报送材料，但没看到直接的法律责任部分。文档2提到各级财政部门要监督检查，确保合法性，但也没有具体的追责条款。文档5的第六条到第九条讲的是备案程序和统计报告，同样没有提到法律责任。\n\n不过，文档3是《事业单位国有资产管理暂行办法》，里面第五十三条和五十四条提到了如果违反规定，财政部门可以责令改正，逾期不改的警告，还有涉及违法违纪行为的，要依照相关法律追责。虽然文档3不是备案管理办法，但用户的问题可能涉及更广泛的国有资产管理办法，而备案管理办法可能引用了这些规定。但根据用户提供的参考文档，只有文档3提到了具体的法律责任和追责措施。需要确认用户的问题是否允许引用其他相关文件，但根据用户指示，只能根据提供的参考文档回答。因此，文档1、2、5中没有明确的追责内容，而文档3虽然相关，但属于另一个文件。因此，正确的回答应该是参考文档中未包含相关信息，因为备案管理办法本身可能没有详细说明法律责任，而其他文档如事业单位管理办法有相关条款，但用户的问题限定在备案管理办法的通知中。所以最终回答应指出在提供的文档中没有明确的追责内容。\n</think>\n\n参考文档中未包含相关信息。  \n\n《财政部关于印发〈国有资产评估项目备案管理办法〉的通知》（文档1、2、5）主要规定了备案管理的程序、职责分工及材料要求，但未直接提及违法违规行为的法律责任或追责条款。相关责任追究内容在《事业单位国有资产管理暂行办法》（文档3）中有所涉及，但该文件属于事业单位国有资产管理的专项规定，非备案管理办法本身。",
+              "ref_answer": "第十一条 省级财政部门、集团公司或有关部门可以根据本办法制定补充规定。第十二条 本办法自发布之日起施行。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 392,
+                  "score": 0.7778753042221069,
+                  "policy_id": 45,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 394,
+                  "score": 0.7688020467758179,
+                  "policy_id": 45,
+                  "chunk_index": 3
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 639,
+                  "score": 0.756382405757904,
+                  "policy_id": 65,
+                  "chunk_index": 13
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 343,
+                  "score": 0.7329089641571045,
+                  "policy_id": 39,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 393,
+                  "score": 0.7283338308334351,
+                  "policy_id": 45,
+                  "chunk_index": 2
+                }
+              ],
+              "faithfulness": 0.4706,
+              "relevance": 0.7528,
+              "rouge_l": 0.0571,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《司法部关于印发《招标投标公证程序细则》的通知》何时起施行？文本中还载明了哪些生效或修订信息？",
+              "answer": "<think>\n好的，用户问的是《司法部关于印发〈招标投标公证程序细则〉的通知》何时起施行，以及文本中还载明了哪些生效或修订信息。我需要先查看提供的参考文档，看看有没有相关的信息。\n\n首先，用户提到的文档1和文档2都是关于《招标投标公证程序细则》的通知。文档1的标题是司法部关于印发该细则的通知，日期是1992年10月19日，文号司发通[1992]101号。文档2的内容看起来是同一份通知的另一部分，可能包含更多细节，但需要仔细检查是否有施行日期或修订信息。\n\n在文档1中，开头提到“现将《招标投标公证程序细则》印发你们，请遵照执行。”但并没有明确提到施行日期。通常，这类通知的施行日期可能在文件发布时生效，即1992年10月19日。不过需要确认是否有其他部分说明。\n\n接下来，检查文档2是否有相关信息。文档2的内容主要涉及公证的审查内容和拒绝公证的情况，没有提到施行日期或修订信息。其他文档如文档3到5是关于铁路工程招标、标准招标文件和拍卖管理办法，可能不相关。\n\n因此，根据现有文档，没有明确提到该细则的施行日期或修订信息。用户的问题可能需要回答该通知发布日期为1992年10月19日，但文档中未明确说明施行日期。此外，文档中没有提到后续的修订或生效信息。需要确认是否在文档中有遗漏，但根据提供的资料，只能依据现有内容回答。\n</think>\n\n参考文档中未包含《招标投标公证程序细则》的具体施行日期及修订信息。该通知发布于1992年10月19日（司发通[1992]101号），但文档未明确说明细则的生效时间或后续修订情况。其他文档（如《标准设备采购招标文件》）提及了实施时间（如2018年1月1日起施行），但与本案无关。 \n\n（依据：文档1、文档2）",
+              "ref_answer": "第二十六条 公证处应在公证员宣读公证词后的七日内出具公证书。第二十七条 其他招标投标公证，参照本细则办理。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 408,
+                  "score": 0.7372003793716431,
+                  "policy_id": 48,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 410,
+                  "score": 0.7245462536811829,
+                  "policy_id": 48,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 613,
+                  "score": 0.7172636985778809,
+                  "policy_id": 64,
+                  "chunk_index": 6
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 900,
+                  "score": 0.7165781259536743,
+                  "policy_id": 86,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 662,
+                  "score": 0.7142601013183594,
+                  "policy_id": 68,
+                  "chunk_index": 0
+                }
+              ],
+              "faithfulness": 0.5,
+              "relevance": 0.8901,
+              "rouge_l": 0.0615,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《中华人民共和国农村土地承包法》对期限、时间或期间有哪些规定？",
+              "answer": "<think>\n好的，用户问的是《中华人民共和国农村土地承包法》对期限、时间或期间有哪些规定。我需要仔细查看提供的参考文档，特别是文档4和文档3，因为它们直接提到了承包期限和相关条款。\n\n首先，文档4是《中华人民共和国农村土地承包法》的原文，里面提到承包合同的条款包括承包期限和起止日期，也就是第（三）项。此外，第二十五条指出承包合同生效后，发包方不得因承办人或负责人的变动，以及集体经济组织的分立或合并而变更或解除合同，这可能涉及到合同的持续时间。还有第二十七条提到承包期内发包方不得收回承包地，这应该和期限有关。\n\n然后看文档3，里面第六条提到农业农村部和地方部门负责合同管理，但可能没有直接关于期限的规定。不过文档3的第十条可能涉及合同的变更和终止，但用户的问题主要是关于期限的规定，所以可能需要更关注文档4。\n\n另外，文档2中的承包期限部分提到具体的起止日期，但这是合同示范文本中的内容，可能属于具体操作层面，而用户问的是法律规定的期限。因此，主要依据应该是文档4中的条款。\n\n需要确认是否有其他文档提到期限。例如，文档1提到农村土地承包经营的期限适用《农村土地承包法》和《土地管理法》，但具体期限可能在文档4中。文档4的第二十三条提到承包合同生效后取得经营权，但没有具体年限。可能需要结合其他条款，比如承包期限的长度是否在法律中有规定。\n\n不过根据《农村土地承包法》的一般知识，比如耕地的承包期为三十年，草地为三十年到五十年，林地为三十年到七十年，但用户的问题是关于法律条文中的规定，所以需要看文档4是否有明确说明。文档4中可能没有具体年限，而是由承包合同约定，但根据其他法律如《农村土地承包法》的其他条款，可能有默认的期限。不过根据提供的文档，文档4的第（三）项只提到承包期限和起止日期，但没有具体年限。因此，可能需要回答文档中提到的条款，如第二十五条和第二十七条，涉及合同的持续时间和不得随意变更的规定。\n\n总结，用户的问题需要引用文档4中的条款，特别是第二十五条和第二十七条，以及第二十三条关于合同生效后取得经营权的规定。同时，文档4的第（",
+              "ref_answer": "员会第七次会议《关于修改〈中华人民共和国农村土地承包法〉的决定》第二次修正） 中华人民共和国农村土地承包法(2018修正) 目 录 第一章 总 则 第二章 家庭承包 第一节 发包方和承包方的权利和义务 第二节 承包的原则和程序 第三节 承包期限和承包合同 第四节 土地承包经营权的保护和互换、转让 第五节 土地经营权 第三章 其他方式的承包 第四章 争议的解决和法律责任 第五章 附 则 第一章 总 则 第一条 为了巩固和完善以家庭承包经营为基础、统分结合的双层经营体制，保持农村土地承包关系稳定并长久不变，维护农村土地承包经营当事人的合法权益，促进农业、农村经济发展和农村社会和谐稳定，根据宪法，制定本法。第二条 本法所称农村土地，是指农民集体所有和国家所有依法由农民集体使用的耕地、林地、草地，以及其他依法用于农业的土地。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 1097,
+                  "score": 0.8094274401664734,
+                  "policy_id": 102,
+                  "chunk_index": 3
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 720,
+                  "score": 0.7698712348937988,
+                  "policy_id": 74,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 58,
+                  "score": 0.7625522017478943,
+                  "policy_id": 7,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 1139,
+                  "score": 0.7417005300521851,
+                  "policy_id": 104,
+                  "chunk_index": 5
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 1148,
+                  "score": 0.7373069524765015,
+                  "policy_id": 104,
+                  "chunk_index": 14
+                }
+              ],
+              "faithfulness": 0.65,
+              "relevance": 0.9661,
+              "rouge_l": 0.1773,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《关于调整网络安全专用产品安全管理有关事项的公告》对期限、时间或期间有哪些规定？",
+              "answer": "<think>\n好的，用户的问题是询问《关于调整网络安全专用产品安全管理有关事项的公告》中关于期限、时间或期间的规定。我需要仔细查看提供的参考文档，特别是文档1和文档3，因为它们标题与该公告相关。\n\n首先看文档1，里面提到自2023年7月1日起，网络安全专用产品需要经过安全认证或检测，才能销售或提供。这里有一个明确的日期，即2023年7月1日开始实施。此外，文档3中也提到从2023年7月1日起停止颁发销售许可证，之前的有效许可证仍可使用。这说明7月1日是一个关键的时间点，可能涉及过渡期或实施期限。\n\n接下来，文档3还提到停止执行两个公告，即2009年的第33号和2010年的财库48号文件，同样是从2023年7月1日起。这可能意味着之前的政策在这一天之后不再适用，但用户的问题是关于期限和时间的规定，所以需要确认是否有其他时间相关的内容。\n\n另外，文档3中提到国家互联网信息办公室等机构会统一公布和更新符合要求的产品清单，但这里没有具体的时间段。文档1中提到的“具备资格的机构”需要按照国家标准进行认证或检测，但没有提到具体的期限，比如认证需要多长时间。\n\n用户的问题可能关注的是政策实施的时间点，比如何时开始执行，以及是否有过渡期。根据文档1和3，2023年7月1日是实施的起始日期，而之前获得的销售许可证在有效期内仍可使用，这可能意味着有一个过渡期，但文档中没有明确说明过渡期的长度。因此，需要确认是否有其他关于期限的规定。\n\n检查其他文档，文档2和4、5涉及产权登记和交易操作规则，与网络安全产品无关，所以可以排除。因此，答案应基于文档1和3中的日期信息，即2023年7月1日的实施日期，以及销售许可证的有效期延续。但用户的问题是否还包括其他时间规定？比如认证或检测的期限？但文档中没有提到这些，所以只能回答已知的日期。\n</think>\n\n根据《关于调整网络安全专用产品安全管理有关事项的公告》（文档1和文档3）：  \n1. **实施时间**：自**2023年7月1日起**，列入《网络关键设备",
+              "ref_answer": "委员会统一公布和更新符合要求的网络关键设备和网络安全专用产品清单，供社会查询和使用。国家互联网信息办公室 工业和信息化部 公安部 财政部 国家认证认可监督管理委员会 2023年4月12日。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 55,
+                  "score": 0.7811855673789978,
+                  "policy_id": 6,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 351,
+                  "score": 0.6944805383682251,
+                  "policy_id": 41,
+                  "chunk_index": 3
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 56,
+                  "score": 0.6894994974136353,
+                  "policy_id": 6,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 338,
+                  "score": 0.6824668645858765,
+                  "policy_id": 38,
+                  "chunk_index": 6
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 337,
+                  "score": 0.6791292428970337,
+                  "policy_id": 38,
+                  "chunk_index": 5
+                }
+              ],
+              "faithfulness": 0.5909,
+              "relevance": 0.8158,
+              "rouge_l": 0.097,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "结合《民航局机场司关于印发《民航专业工程建设项目招标投标管理办法》的通知》全文要点，实施或执行时宜关注哪些合规事项？",
+              "answer": "<think>\n好的，用户的问题是关于《民航局机场司关于印发《民航专业工程建设项目招标投标管理办法》的通知》的合规事项，需要结合全文要点来回答。首先，我需要回顾提供的参考文档，找出其中的关键点。\n\n首先，文档中多次提到必须遵守国家发改委的有关规定，特别是关于招标范围和规模标准。这可能涉及到项目是否必须招标，以及如何划分规模。另外，文档强调不得化整为零规避招标，这点很重要，需要提醒用户注意。\n\n然后，关于监管职责，民航局机场司和民航地区管理局的职责分工需要明确。比如，机场司负责全国监督，而地区管理局负责辖区内的监督管理，包括备案审核和投诉处理。这些职责划分是合规执行中的关键点。\n\n还有，招标文件的编制需要按照特定的标准文件，比如《民航专业工程标准施工招标资格预审文件》等，这可能涉及到文件编制的合规性。同时，招标活动必须在民航地区管理局认定的地方交易市场进行，这些市场需要满足一定的条件，如管理制度、保密性等，这也是需要注意的事项。\n\n另外，招标方案备案材料的要求，包括项目批准文件和备案表，这也是执行时必须完成的步骤。还有评标专家的抽取和管理，以及信用体系建设，这些都是合规的一部分。\n\n用户可能还关心电子招标投标的鼓励措施，这可能涉及到技术合规性。同时，保密原则和禁止非法干涉也是必须遵守的。\n\n需要确保回答覆盖这些要点，并且每个点都引用对应的文档。同时，要避免添加文档中没有的信息，保持准确。可能用户是从事相关工作的人员，需要确保他们的操作符合规定，避免法律风险。因此，回答需要结构清晰，分点列出，每个点都有对应的文档支持。\n</think>\n\n根据《民航局机场司关于印发〈民航专业工程建设项目招标投标管理办法〉的通知》全文要点，实施或执行时宜关注以下合规事项：\n\n1. **招标范围与规模标准**  \n   依法必须招标的项目范围和规模标准需严格遵循国家发改委规定，不得将必须招标的项目化整为零或以其他形式规避招标（**文档2**）。\n\n2. **监管职责分工**  \n   - 民航局机场司负责全国民航专业工程招标投标活动的监督管理，依法查处违法违规行为（**文档2**）。  \n   - 民航地区管理局负责辖区内的监督管理，包括招标方案备案、评标报告审核、",
+              "ref_answer": "不得与评标无关的人员进行接触。第四十五条 评标委员会成员应当遵守地方交易市场的有关规定。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 1230,
+                  "score": 0.8465924263000488,
+                  "policy_id": 115,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 1233,
+                  "score": 0.8073500394821167,
+                  "policy_id": 115,
+                  "chunk_index": 3
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 1231,
+                  "score": 0.7970626950263977,
+                  "policy_id": 115,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 1236,
+                  "score": 0.7844902276992798,
+                  "policy_id": 115,
+                  "chunk_index": 6
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 1234,
+                  "score": 0.7494795322418213,
+                  "policy_id": 115,
+                  "chunk_index": 4
+                }
+              ],
+              "faithfulness": 0.5385,
+              "relevance": 0.8909,
+              "rouge_l": 0.0408,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《国务院国有资产监督管理委员会关于印发《国家出资企业产权登记管理工作指引》的通知》对违法违规、法律责任或追责有何表述？",
+              "answer": "<think>\n好的，用户的问题是询问《国务院国有资产监督管理委员会关于印发〈国家出资企业产权登记管理工作指引〉的通知》中是否有关于违法违规、法律责任或追责的表述。我需要仔细查看提供的参考文档，特别是文档2，因为这是该通知的原文链接。\n\n首先，我需要快速浏览文档2的内容。文档2的标题是《国家出资企业产权登记管理工作指引》，由国资委于2012年7月24日发布。在文档中，总则部分提到了根据《国家出资企业产权登记管理暂行办法》（国资委令第29号）制定本指引。但用户的问题是关于违法违规和法律责任的部分，所以需要查找是否有相关条款。\n\n接下来，我需要检查文档2的各个章节。文档2的结构包括总则、产权登记的范围和内容、产权登记的程序、监督管理、附则等部分。在总则中，第三条提到了“授权管理”，但并没有直接涉及法律责任。接下来的章节中，第四条解释了各类出资人的简称，但同样没有提到法律责任。\n\n继续查看后续部分，文档2中是否有提到违规处理或法律责任的内容？在“监督管理”部分，可能涉及相关要求，但根据提供的文档内容，可能没有明确的法律责任条款。文档2的主要内容集中在产权登记的管理流程、系统使用、授权管理等方面，而没有具体说明违法违规的后果或追责机制。\n\n此外，用户提到的其他文档，如文档1、3、4、5，可能涉及产权管理的其他方面，但文档2本身是否包含法律责任的信息呢？根据现有文档内容，文档2中没有明确提到违法违规的法律责任或追责措施。因此，正确的回答应该是参考文档中未包含相关信息。\n\n需要确认是否在文档2的其他部分有遗漏。例如，附则部分通常可能包含一些条款，但根据提供的文档内容，附则可能没有涉及法律责任。因此，最终结论是文档2中没有关于违法违规、法律责任或追责的表述。\n</think>\n\n参考文档中未包含相关信息。",
+              "ref_answer": "溯改正的，应当分析原因、明确责任、完善制度、加强管理。第十三条 国有资产监督管理机构向国家出资企业下发限期整改通知书应当以书面形式，内容应当包括整改事项、要求和期限等。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 289,
+                  "score": 0.8108597993850708,
+                  "policy_id": 32,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 348,
+                  "score": 0.8062310218811035,
+                  "policy_id": 41,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 372,
+                  "score": 0.8039621710777283,
+                  "policy_id": 43,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 345,
+                  "score": 0.783370316028595,
+                  "policy_id": 40,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 392,
+                  "score": 0.7781654596328735,
+                  "policy_id": 45,
+                  "chunk_index": 1
+                }
+              ],
+              "faithfulness": 0.2273,
+              "relevance": 0.823,
+              "rouge_l": 0.0665,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "结合《国家发展改革委、工业和信息化部、住房城乡建设部、交通运输部、水利部、商务部、国家新闻出版广电总局、国家铁路局、中国民用航空局关于印发《标准设备采购招标文件》等五个标准招标文件的通知》全文要点，实施或执行时宜关注哪些合规事项？",
+              "answer": "<think>\n好的，用户的问题是关于执行《标准设备采购招标文件》等五个标准招标文件时需要注意的合规事项。首先，我需要回顾提供的参考文档，看看是否有直接相关的信息。\n\n用户提到的文件是国家发展改革委等多部门联合印发的五个标准招标文件，但提供的参考文档中并没有直接提到这个具体的文件。不过，文档1到5涉及招标投标的法律法规和管理办法，可能包含相关要点。\n\n首先，文档1《招标投标法实施条例》提到财政部门监督政府采购工程项目的政策执行，监察机关监察相关活动，以及电子招标投标的鼓励。这可能涉及合规事项中的监督和电子招标的使用。\n\n文档2《电子招标投标办法》强调规范电子招标活动，促进健康发展，适用范围是中华人民共和国境内。这可能涉及电子招标的合规要求，比如交易平台的使用、数据安全等。\n\n文档3是民航局的管理办法，提到必须依照该办法执行，不得规避监管，这可能说明在特定行业（如民航）中，必须遵守特定的招标规定，不能以国际招标或其他形式规避。\n\n文档4和5是铁路工程的招标投标管理办法，提到资格预审公告的内容、电子招标的推行、行政监管部门的职责等。这可能涉及公告内容的合规性、电子招标的实施、以及监管部门的监督。\n\n用户的问题需要结合五个标准招标文件的要点，但参考文档中没有直接提到这些文件。因此，可能需要从相关法规中推断合规事项。例如，电子招标的使用（文档1、2）、资格预审公告的内容（文档4）、监管部门的职责（文档5）、以及不得规避监管（文档3）等。\n\n需要注意的是，用户提到的五个标准招标文件可能包括设备采购，因此需要参考文档中关于设备采购的相关规定。例如，文档4和5提到的标准施工、设备采购招标文件，可能涉及资格要求、招标公告内容、电子招标等。\n\n综合来看，合规事项可能包括：遵守相关法律法规、电子招标的实施、资格预审和招标公告的详细内容、监管部门的监督、不得规避监管、以及对失信行为的限制等。需要确保这些方面在执行时符合规定，同时引用相关文档作为依据。\n</think>\n\n根据参考文档内容，执行《标准设备采购招标文件》等标准招标文件时，需重点关注以下合规事项：\n\n1. **电子招标投标要求**  \n   - 必须按照《电子招标投标办法》（文档",
+              "ref_answer": "一、适用范围 本《标准文件》适用于依法必须招标的与工程建设有关的设备、材料等货物项目和勘察、设计、监理等服务项目。机电产品国际招标项目，应当使用商务部编制的机电产品国际招标标准文本（中英文）。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 139,
+                  "score": 0.8060769438743591,
+                  "policy_id": 14,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 902,
+                  "score": 0.805368185043335,
+                  "policy_id": 87,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 1230,
+                  "score": 0.8030208349227905,
+                  "policy_id": 115,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 609,
+                  "score": 0.8021606206893921,
+                  "policy_id": 64,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 608,
+                  "score": 0.7833221554756165,
+                  "policy_id": 64,
+                  "chunk_index": 1
+                }
+              ],
+              "faithfulness": 0.6957,
+              "relevance": 0.3019,
+              "rouge_l": 0.0784,
+              "refusal_markers_present": true
+            }
+          ]
+        },
+        "elapsed_s": 199.1
+      },
+      "fewshot": {
+        "metrics": {
+          "faithfulness_avg": 0.5043,
+          "relevance_avg": 0.8075,
+          "rouge_l_avg": 0.1015,
+          "n_samples": 20,
+          "details": [
+            {
+              "question": "篮球比赛第四节最后两分钟暂停规则与 FIBA 有何不同？",
+              "answer": "<think>\n好的，用户问的是篮球比赛第四节最后两分钟暂停规则与FIBA有何不同。首先，我需要确认参考文档中是否有相关信息。\n\n查看提供的文档列表，文档1到5分别涉及政府采购、事业单位资产管理、拍卖管理、区域性股权市场和交通运输执法程序。这些内容看起来都与篮球规则无关，尤其是FIBA（国际篮联）的规则。用户的问题是关于篮球比赛的暂停规则，而参考文档中没有提到任何与体育竞赛规则相关的内容，特别是FIBA的规定。\n\n接下来，我需要确认每个文档的标题和内容摘要是否可能涉及体育规则。例如，文档3是拍卖管理办法，文档4是关于股权市场的，文档5是交通运输执法程序。显然，这些都不涉及篮球或FIBA规则。因此，根据提供的参考文档，无法找到相关答案。\n\n用户可能误以为这些文档中有相关的内容，或者可能文档链接有误。但根据现有信息，必须严格按照提供的文档回答。因此，正确的回应是说明参考文档中没有相关信息。\n</think>\n\n参考文档中未包含有关篮球比赛暂停规则或FIBA相关规定的具体内容。",
+              "ref_answer": "",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 444,
+                  "score": 0.48774489760398865,
+                  "policy_id": 52,
+                  "chunk_index": 8
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 626,
+                  "score": 0.48072245717048645,
+                  "policy_id": 65,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 662,
+                  "score": 0.4805879294872284,
+                  "policy_id": 68,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 848,
+                  "score": 0.47910863161087036,
+                  "policy_id": 81,
+                  "chunk_index": 11
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 561,
+                  "score": 0.47870081663131714,
+                  "policy_id": 62,
+                  "chunk_index": 1
+                }
+              ],
+              "faithfulness": 0.1333,
+              "relevance": 0.7736,
+              "rouge_l": null,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《关于调整网络安全专用产品安全管理有关事项的公告》主要适用于哪些活动、主体或事项？",
+              "answer": "<think>\n好的，用户的问题是询问《关于调整网络安全专用产品安全管理有关事项的公告》主要适用于哪些活动、主体或事项。我需要根据提供的参考文档来回答，特别是文档1。\n\n首先，我需要仔细阅读文档1的内容。文档1的标题就是这个公告，里面提到调整网络安全专用产品安全管理的事项。根据内容，公告中提到自2023年7月1日起，列入《网络关键设备和网络安全专用产品目录》的网络安全专用产品需要按照国家标准的强制性要求，由具备资格的机构进行安全认证或检测，合格后才能销售或提供。\n\n接下来，我需要确定适用的主体和事项。这里的主体应该是那些涉及销售或提供网络安全专用产品的企业或机构。活动方面，主要是产品的销售和提供。另外，具备资格的机构是指那些被列入《承担网络关键设备和网络安全专用产品安全认证和安全检测任务机构名录》的机构，所以这些机构的活动也适用，即进行安全认证和检测。\n\n还要注意，适用的事项包括产品的销售和提供，以及相关的认证和检测过程。可能还需要考虑目录中的产品类型，即《网络关键设备和网络安全专用产品目录》中的产品。\n\n需要确认是否有其他主体或活动被提及。例如，是否涉及采购方或使用方？根据文档内容，主要提到的是销售或提供产品时需要认证或检测，因此适用主体主要是销售商、供应商，以及进行认证检测的机构。活动是销售、提供产品，以及认证检测过程。事项则是符合国家标准的强制性要求，通过认证或检测。\n\n总结起来，适用的主体是销售或提供网络安全专用产品的主体，以及具备资格的认证检测机构。活动是销售、提供产品，以及进行安全认证和检测。事项是符合国家标准的强制性要求，通过认证或检测后才能进行销售或提供。\n\n需要确保回答准确，引用文档1，并且不添加其他文档的信息。用户的问题明确指向文档1，所以不需要参考其他文档。确认文档1中没有提到其他主体或活动，因此回答应基于此。\n</think>\n\n根据【文档1】，《关于调整网络安全专用产品安全管理有关事项的公告》主要适用于以下活动、主体或事项：  \n1. **主体**：列入《网络关键设备和网络安全专用产品目录》的网络安全专用产品的**销售或提供者**，以及具备资格的认证/检测机构（即《承担网络关键设备和网络安全专用产品安全认证和安全检测",
+              "ref_answer": "键设备和网络安全专用产品目录》、《承担网络关键设备和网络安全专用产品安全认证和安全检测任务机构名录》。二、自2023年7月1日起，停止颁发《计算机信息系统安全专用产品销售许可证》（简称销售许可证），产品生产者无需申领。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 55,
+                  "score": 0.7927160859107971,
+                  "policy_id": 6,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 1276,
+                  "score": 0.6575409173965454,
+                  "policy_id": 119,
+                  "chunk_index": 3
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 847,
+                  "score": 0.6550902128219604,
+                  "policy_id": 81,
+                  "chunk_index": 10
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 549,
+                  "score": 0.6547665596008301,
+                  "policy_id": 61,
+                  "chunk_index": 8
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 111,
+                  "score": 0.6536107063293457,
+                  "policy_id": 11,
+                  "chunk_index": 7
+                }
+              ],
+              "faithfulness": 0.5769,
+              "relevance": 0.974,
+              "rouge_l": 0.1338,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《关于推进本市轨道交通场站及周边土地综合开发利用的实施意见》对当事人有哪些程序性或行为上的要求（含「应当」「不得」等）？",
+              "answer": "<think>\n好的，我现在需要回答用户的问题，关于《关于推进本市轨道交通场站及周边土地综合开发利用的实施意见》对当事人有哪些程序性或行为上的要求，特别是包含“应当”和“不得”的内容。首先，我需要仔细查看提供的参考文档，尤其是文档1、2、4，因为这些文档标题与用户的问题相关。\n\n首先，文档1提到，综合开发主体以协议方式取得的建设用地使用权，以自主开发为主，土地使用权不得转让，不得以改变土地使用权人的出资比例、股权结构等方式变更土地使用权。这里明确提到了“不得转让”和“不得变更土地使用权人的方式”，这属于行为上的禁止性规定。\n\n接着，文档2中提到，轨道交通场站综合建设用地开发涉及地下经营性部分，地价按相关规定收取。同时，开发收益用于支持轨道交通可持续发展，优先用于建设和运营维护。这里可能涉及程序性要求，比如收益的使用方式，但需要确认是否有“应当”或“不得”的表述。此外，文档2还提到加强组织领导，设立领导小组，这可能属于程序性要求，但具体到当事人的行为要求可能不直接相关。\n\n文档4中提到，开发规划应按照市场化、集约化思路，加强规划统筹和政策配套。基本原则包括公交优先、统筹规划、市区联手等。这里可能涉及应当遵循的原则，比如“应当优先安排配建人才公寓等”，但需要具体查找是否有明确的“应当”或“不得”条款。\n\n另外，文档2中的“开发收益用于支持轨道交通可持续发展”可能属于应当履行的义务，即开发收益的用途有明确规定。同时，文档2提到“不得转让”和“不得变更土地使用权人的方式”，这些是明确的禁止性规定。\n\n需要确认是否有其他部分提到程序性要求，比如审批流程、证照办理等。文档1提到场站预留结构的证照办理可参照重大工程管理模式，这可能涉及程序上的要求，但不确定是否属于当事人行为要求。\n\n总结可能的要点：\n1. 不得转让土地使用权（文档2）。\n2. 不得变更土地使用权人的出资比例、股权结构（文档2）。\n3. 开发收益应当优先用于轨道交通建设和运营维护（文档2）。\n4. 综合开发主体应自主开发（文档2）。\n5. 应当确保轨道交通建设进度，同步规划、同步实施（文档1）。\n6. 应当加强规划统筹和政策",
+              "ref_answer": "在完成土地储备形成“净地”后，可以协议方式，将轨道交通场站综合用地使用权出让给综合开发主体。轨道交通场站综合用地使用权，可以协议方式出让给综合开发主体。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 492,
+                  "score": 0.7157270908355713,
+                  "policy_id": 57,
+                  "chunk_index": 5
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 491,
+                  "score": 0.708346962928772,
+                  "policy_id": 57,
+                  "chunk_index": 4
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 1050,
+                  "score": 0.686423659324646,
+                  "policy_id": 99,
+                  "chunk_index": 13
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 488,
+                  "score": 0.6842407584190369,
+                  "policy_id": 57,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 232,
+                  "score": 0.6827046871185303,
+                  "policy_id": 27,
+                  "chunk_index": 3
+                }
+              ],
+              "faithfulness": 0.7391,
+              "relevance": 0.7949,
+              "rouge_l": 0.0981,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《财政部关于做好政府采购信息公开工作的通知》主要适用于哪些活动、主体或事项？",
+              "answer": "<think>\n好的，用户问的是《财政部关于做好政府采购信息公开工作的通知》主要适用于哪些活动、主体或事项。我需要先找到对应的文档。根据用户提供的参考文档，文档4的标题就是“财政部关于做好政府采购信息公开工作的通知”，所以应该看文档4的内容。\n\n接下来，我需要仔细阅读文档4的内容，找出适用的活动、主体或事项。文档4中提到采购项目信息、监管处罚信息以及其他依法应公开的信息，由不同主体负责公开。具体来说，采购项目信息由采购人或其委托的代理机构负责，监管处罚信息由财政部门负责，其他信息由相关主体依法公开。此外，还提到了公开的渠道，中央和地方预算单位的不同媒体要求。\n\n用户的问题是关于适用范围，所以需要明确这些信息涵盖哪些活动和主体。根据文档4的内容，适用的活动包括采购项目信息、监管处罚信息以及其他法定公开的信息。主体包括采购人、采购代理机构、财政部门等。因此，回答应涵盖这些方面，并引用文档4作为来源。\n\n需要确保回答准确，不添加文档中没有的信息。例如，文档4没有提到电子签名，所以如果用户问类似的问题，需要指出文档中没有相关信息。但当前问题明确指向文档4，所以应直接引用其中的内容。\n</think>\n\n根据【文档4】，《财政部关于做好政府采购信息公开工作的通知》主要适用于以下活动、主体或事项：  \n1. **采购项目信息**（如公告、采购文件、预算金额、采购结果等），由采购人或其委托的采购代理机构负责公开；  \n2. **监管处罚信息**（如投诉处理决定、监督检查结果、违法失信行为记录等），由财政部门负责公开；  \n3. **其他依法需公开的政府采购信息**，由相关主体依法公开。  \n\n适用主体包括采购人、采购代理机构、财政部门等，活动范围涵盖政府采购全流程信息的公开。  \n\n（来源：文档4）",
+              "ref_answer": "1．采购项目信息，包括采购项目公告、采购文件、采购项目预算金额、采购结果等信息，由采购人或者其委托的采购代理机构负责公开； 2．监管处罚信息，包括财政部门作出的投诉、监督检查等处理决定，对集中采购机构的考核结果，以及违法失信行为记录等信息，由财政部门负责公开； 3．法律、法规和规章规定应当公开的其他政府采购信息，由相关主体依法公开。中央预算单位的政府采购信息应当在财政部指定的媒体上公开，地方预算单位的政府采购信息应当在省级（含计划单列市，下同）财政部门指定的媒体上公开。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 213,
+                  "score": 0.7851893901824951,
+                  "policy_id": 22,
+                  "chunk_index": 4
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 211,
+                  "score": 0.7502318620681763,
+                  "policy_id": 22,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 219,
+                  "score": 0.746585488319397,
+                  "policy_id": 25,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 427,
+                  "score": 0.7410260438919067,
+                  "policy_id": 51,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 436,
+                  "score": 0.7294493913650513,
+                  "policy_id": 52,
+                  "chunk_index": 0
+                }
+              ],
+              "faithfulness": 0.5909,
+              "relevance": 0.9726,
+              "rouge_l": 0.2621,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《最高人民法院关于审理建设工程施工合同纠纷案件适用法律问题的解释(一)》对违法违规、法律责任或追责有何表述？",
+              "answer": "<think>\n好的，用户问的是《最高人民法院关于审理建设工程施工合同纠纷案件适用法律问题的解释(一)》中关于违法违规、法律责任或追责的表述。我需要仔细查看提供的文档内容，特别是文档1和文档2，因为它们都涉及建设工程施工合同的解释。\n\n首先，文档1提到，如果缺乏资质的单位或个人借用有资质的企业名义签订合同，导致工程质量不合格，发包人可以要求出借方和借用方承担连带赔偿责任。这应该属于法律责任的部分，特别是连带责任的规定。另外，文档1的第七条明确提到了这种情况下的连带责任，所以需要引用第七条。\n\n然后，文档2中第一条指出，如果承包人没有资质或超越资质，或者工程必须招标而未招标，合同无效。这属于违法违规的情形，因为这些情况导致合同无效，可能涉及法律责任。此外，文档1的第六条提到，合同无效时，有过错的一方需要赔偿损失，并且要举证责任，这也属于追责的内容。\n\n需要确认是否有其他条款涉及责任或追责。例如，文档1的第八条关于开工日期的争议，可能不直接涉及责任，但第六条和第七条明确提到了赔偿责任和连带责任。因此，回答应涵盖第七条的连带责任和第六条的赔偿责任，以及第一条的合同无效情形。需要确保引用正确的文档编号，即文档1和文档2中的相关条款。\n</think>\n\n根据【文档1】第七条，缺乏资质的单位或个人借用有资质企业名义签订合同，导致工程质量不合格的，发包人可要求出借方与借用方对因出借资质造成的损失承担**连带赔偿责任**。  \n根据【文档1】第六条，施工合同无效时，过错方需就损失承担赔偿责任，且损失大小可参照合同约定的工期、价款支付时间等内容确定，法院将结合双方过错程度裁判。  \n根据【文档2】第一条，承包人无资质或超越资质、未依法招标等情形导致合同无效的，属于**违法违规情形**，合同被认定为无效。  \n\n（来源：文档1、文档2）",
+              "ref_answer": "第二十一条 当事人约定，发包人收到竣工结算文件后，在约定期限内不予答复，视为认可竣工结算文件的，按照约定处理。承包人请求按照竣工结算文件结算工程价款的，人民法院应予支持。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 397,
+                  "score": 0.7206767797470093,
+                  "policy_id": 46,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 395,
+                  "score": 0.7184217572212219,
+                  "policy_id": 46,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 955,
+                  "score": 0.7087138891220093,
+                  "policy_id": 91,
+                  "chunk_index": 3
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 952,
+                  "score": 0.7028294205665588,
+                  "policy_id": 91,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 946,
+                  "score": 0.6939884424209595,
+                  "policy_id": 90,
+                  "chunk_index": 1
+                }
+              ],
+              "faithfulness": 0.6111,
+              "relevance": 0.8654,
+              "rouge_l": 0.0653,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "请根据《网络拍卖规程》说明一项带列举（如「（一）（二）」）的制度要求。",
+              "answer": "<think>\n好的，用户让我根据《网络拍卖规程》说明一项带列举的制度要求。首先，我需要回顾一下提供的参考文档，特别是文档1，因为标题是《网络拍卖规程》。\n\n文档1的5.3节提到了网络拍卖应有完善的规章制度，包括多个制度。用户需要的是带列举的制度要求，所以应该找到具体的条目。根据文档1的内容，5.3节列出了若干制度，比如拍卖主体资格审核制度、公告发布制度、网络拍卖规则、保密制度、数据安全管理制度、信息披露制度、信用评价制度。这些都可以作为列举的内容。\n\n接下来，我需要确认这些制度是否在文档中有明确的列举。是的，文档1中明确列出了这些制度，用的是“包括但不限于”来引出，所以可以确定这些是具体的制度要求。用户可能希望看到这些制度的列举，所以应该按照文档中的顺序或者用（一）（二）来编号。\n\n另外，要确保回答简洁准确，并且注明来源文档编号。所以最终的回答应该列出这些制度，并标明来源是文档1。需要检查是否有其他文档提到相关内容，但用户明确要求根据《网络拍卖规程》，所以其他文档如机动车或文物艺术品的规程可能不相关，不需要考虑。\n\n总结，正确的回答应列举文档1中提到的各个制度，并用（一）（二）等编号，同时引用文档1作为来源。\n</think>\n\n根据【文档1】，网络拍卖应有完善的规章制度，包括但不限于以下制度要求：  \n（一）拍卖主体资格审核制度；  \n（二）公告发布制度；  \n（三）网络拍卖规则；  \n（四）保密制度；  \n（五）数据安全管理制度；  \n（六）信息披露制度；  \n（七）信用评价制度。  \n\n（来源：文档1）",
+              "ref_answer": "8网络拍卖档案 8.1形式 网络拍卖档案可以电子数据形式保存。拍卖人应妥善保管网络拍卖档案，保管期限自委托拍卖合同终止之日起计算，不得少于五年。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 245,
+                  "score": 0.7588764429092407,
+                  "policy_id": 29,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 236,
+                  "score": 0.7434622645378113,
+                  "policy_id": 28,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 889,
+                  "score": 0.7365720272064209,
+                  "policy_id": 84,
+                  "chunk_index": 10
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 241,
+                  "score": 0.7336752414703369,
+                  "policy_id": 28,
+                  "chunk_index": 6
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 884,
+                  "score": 0.7249861359596252,
+                  "policy_id": 84,
+                  "chunk_index": 5
+                }
+              ],
+              "faithfulness": 0.5,
+              "relevance": 0.7313,
+              "rouge_l": 0.0813,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "结合《财政部关于印发《政府采购评审专家管理办法》的通知》全文要点，实施或执行时宜关注哪些合规事项？",
+              "answer": "<think>\n好的，用户的问题是关于《财政部关于印发《政府采购评审专家管理办法》的通知》的合规事项，但提供的参考文档中并没有这个文件。我需要仔细检查所有提供的文档，确认是否有相关内容。\n\n首先，用户提到的文档包括五个，其中文档1、3是关于政府采购内部控制管理的指导意见，文档2是关于信息公开的通知，文档4是司法部的招标投标公证细则，文档5是关于企业国有产权转让的检查通知。这些文档中没有提到《政府采购评审专家管理办法》的具体内容。\n\n接下来，我需要确认用户的问题是否在参考文档中有间接相关的信息。例如，文档1和3提到了采购活动的内部控制、审核制度、流程控制、利益冲突管理等，这些可能与评审专家的管理有关，但并没有直接提到评审专家的具体管理办法。文档4涉及招标投标的公证程序，可能与评审过程有关，但同样没有直接提到评审专家的管理。\n\n因此，根据提供的参考文档，没有关于《政府采购评审专家管理办法》的具体内容，所以无法直接回答用户的问题。需要告知用户参考文档中没有相关信息，并建议他们查阅该文件或相关法规。\n</think>\n\n参考文档中未包含《财政部关于印发〈政府采购评审专家管理办法〉的通知》的具体内容，因此无法提供相关合规事项的详细要点。建议查阅该文件原文或财政部发布的正式通知获取准确信息。  \n\n（来源：根据提供的参考文档内容判断）",
+              "ref_answer": "采购，以及异地评审的项目外，采购人或者采购代理机构抽取评审专家的开始时间原则上不得早于评审活动开始前 2个工作日。第十五条 采购人或者采购代理机构应当在评审活动开始前宣布评审工作纪律，并将记载评审工作纪律的书面文件作为采购文件一并存档。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 191,
+                  "score": 0.7710801362991333,
+                  "policy_id": 19,
+                  "chunk_index": 6
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 427,
+                  "score": 0.758325457572937,
+                  "policy_id": 51,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 192,
+                  "score": 0.7526345252990723,
+                  "policy_id": 19,
+                  "chunk_index": 7
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 410,
+                  "score": 0.7493241429328918,
+                  "policy_id": 48,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 312,
+                  "score": 0.7446882724761963,
+                  "policy_id": 35,
+                  "chunk_index": 2
+                }
+              ],
+              "faithfulness": 0.5714,
+              "relevance": 0.5789,
+              "rouge_l": 0.1047,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《住房和城乡建设部等部门关于加快推进房屋建筑和市政基础设施工程实行工程担保制度的指导意见》何时起施行？文本中还载明了哪些生效或修订信息？",
+              "answer": "<think>\n好的，用户的问题是询问《住房和城乡建设部等部门关于加快推进房屋建筑和市政基础设施工程实行工程担保制度的指导意见》的施行日期以及文本中提到的其他生效或修订信息。我需要仔细查看提供的参考文档来找到答案。\n\n首先，我需要确定文档中是否有提到施行日期。用户提供的文档1和文档2都是同一个指导意见的不同部分，可能来自同一份文件。文档2的标题和内容看起来是同一份文件，所以可能需要合并查看。\n\n在文档2的正文部分，开头提到“以习近平新时代中国特色社会主义思想为指导...”，但并没有直接提到施行日期。接着在“工作目标”部分，提到“到2020年，各类保证金的保函替代率明显提升；...”，这里可能暗示该指导意见的目标是在2020年之前实施，但不确定是否就是施行日期。\n\n文档1中提到“修订保函示范文本，修改完善工程招标文件和合同示范文本...”，这可能涉及修订信息，但同样没有明确的日期。需要检查是否有其他部分提到施行日期或修订信息。\n\n文档1和文档2的原文链接相同，可能都是同一份文件的不同部分。根据常见的政府文件结构，施行日期通常会在文件的开头或结尾部分明确说明。但用户提供的文档内容中没有直接提到具体的施行日期，也没有其他关于生效或修订的日期信息。\n\n因此，可能需要确认是否有遗漏的信息。例如，文档2中提到“到2020年，各类保证金的保函替代率明显提升”，这可能是指该指导意见的目标实施时间，但并非文件本身的施行日期。而文档1和文档2中均未明确说明文件的发布日期或施行日期。\n\n因此，根据提供的参考文档，无法找到具体的施行日期或其他生效或修订信息。需要如实回答用户，指出文档中未包含相关信息。\n</think>\n\n参考文档中未包含《指导意见》的具体施行日期及文本中载明的其他生效或修订信息。文档内容主要涉及工程担保制度的推行目标、分类实施措施、风险控制要求等，但未提及文件的施行时间或修订历史。  \n\n（来源：文档1、文档2）",
+              "ref_answer": "当前建筑市场存在着工程防风险能力不强，履约纠纷频发，工程欠款、欠薪屡禁不止等问题，亟需通过完善工程担保应用机制加以解决。加快推行银行保函制度，在有条件的地区推行工程担保公司保函和工程保证保险。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 1214,
+                  "score": 0.7498029470443726,
+                  "policy_id": 112,
+                  "chunk_index": 3
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 1212,
+                  "score": 0.7227692008018494,
+                  "policy_id": 112,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 460,
+                  "score": 0.7106153964996338,
+                  "policy_id": 54,
+                  "chunk_index": 4
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 394,
+                  "score": 0.7076185941696167,
+                  "policy_id": 45,
+                  "chunk_index": 3
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 1017,
+                  "score": 0.704986572265625,
+                  "policy_id": 98,
+                  "chunk_index": 6
+                }
+              ],
+              "faithfulness": 0.2727,
+              "relevance": 0.7727,
+              "rouge_l": 0.0679,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "篮球比赛第四节最后两分钟暂停规则与 FIBA 有何不同？",
+              "answer": "<think>\n好的，用户问的是篮球比赛第四节最后两分钟暂停规则与FIBA有何不同。首先，我需要确认参考文档中是否有相关信息。\n\n查看提供的文档列表，文档1到5分别涉及政府采购、事业单位资产管理、拍卖管理、区域性股权市场和交通运输执法程序。这些内容看起来都与篮球规则无关，尤其是FIBA（国际篮联）的规则。用户的问题是关于篮球比赛的暂停规则，而参考文档中没有提到任何与体育竞赛规则相关的内容，特别是FIBA的规定。\n\n接下来，我需要确认每个文档的标题和内容摘要是否可能涉及体育规则。例如，文档3是拍卖管理办法，文档4是关于股权市场的，文档5是交通运输执法程序。显然，这些都不涉及篮球或FIBA规则。因此，根据提供的参考文档，无法找到相关答案。\n\n用户可能误以为这些文档中有相关的内容，或者可能文档链接有误。但根据现有信息，必须严格按照提供的文档回答。因此，正确的回应是说明参考文档中没有相关信息。\n</think>\n\n参考文档中未包含有关篮球比赛暂停规则或FIBA相关规定的具体内容。",
+              "ref_answer": "",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 444,
+                  "score": 0.48774489760398865,
+                  "policy_id": 52,
+                  "chunk_index": 8
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 626,
+                  "score": 0.48072245717048645,
+                  "policy_id": 65,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 662,
+                  "score": 0.4805879294872284,
+                  "policy_id": 68,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 848,
+                  "score": 0.47910863161087036,
+                  "policy_id": 81,
+                  "chunk_index": 11
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 561,
+                  "score": 0.47870081663131714,
+                  "policy_id": 62,
+                  "chunk_index": 1
+                }
+              ],
+              "faithfulness": 0.1333,
+              "relevance": 0.7736,
+              "rouge_l": null,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《电子招标投标办法》对期限、时间或期间有哪些规定？",
+              "answer": "<think>\n好的，用户问的是《电子招标投标办法》对期限、时间或期间有哪些规定。我需要仔细查看提供的参考文档，特别是文档3，因为标题就是《电子招标投标办法》。\n\n首先，文档3的第四十二条规定了各级政府有关部门需要及时公布信息，但这里提到的主要是信息公开的内容，并没有直接提到期限或时间的规定。接着看第四十三条，但原文被截断了，可能没有具体内容。再检查其他部分，比如第三条可能涉及公告、公示的时间要求，但用户的问题是关于期限、时间或期间的规定，需要更明确的条款。\n\n文档3的第三条提到“招标人应当记录关于开标过程的下列内容并存档备查”，但这里没有提到时间或期限。文档5中的第二十八条提到开标时间和地点的记录，但同样没有关于期限的规定。其他文档如文档1和文档2涉及投标有效期、合同签订后的退款时间等，但这些属于其他法规，不是《电子招标投标办法》的内容。\n\n因此，在文档3中没有找到明确关于期限、时间或期间的具体规定。用户的问题可能需要参考其他法规，但根据提供的文档，只能回答文档中未包含相关信息。\n</think>\n\n参考文档中未包含《电子招标投标办法》对期限、时间或期间的具体规定。",
+              "ref_answer": "第四十二条 各级人民政府有关部门应当按照《中华人民共和国政府信息公开条例》等规定，在本部门网站及时公布并允许下载下列信息： （一）有关法律法规规章及规范性文件； （二）取得相关工程、服务资质证书或货物生产、经营许可证的单位名称、营业范围及年检情况； （三）取得有关职称、职业资格的从业人员的姓名、电子证书编号； （四）对有关违法行为作出的行政处理决定和招标投标活动的投诉处理情况； （五）依法公开的工商、税务、海关、金融等相关信息。第四十四条 电子招标投标公共服务平台应当按照本办法和技术规范规定，具备下列主要功能： （一）链接各级人民政府及其部门网站，收集、整合和发布有关法律法规规章及规范性文件、行政许可、行政处理决定、市场监管和服务的相关信息； （二）连接电子招标投标交易平台、国家规定的公告媒介，交换、整合和发布本办法第四十一条规定的信息； （三）连接依法设立的评标专家库，实现专家资源共享； （四）支持不同电子认证服务机构数字证书…",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 20,
+                  "score": 0.6971404552459717,
+                  "policy_id": 2,
+                  "chunk_index": 9
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 154,
+                  "score": 0.6912559270858765,
+                  "policy_id": 14,
+                  "chunk_index": 16
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 912,
+                  "score": 0.6874369978904724,
+                  "policy_id": 87,
+                  "chunk_index": 10
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 409,
+                  "score": 0.6857415437698364,
+                  "policy_id": 48,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 615,
+                  "score": 0.6850903034210205,
+                  "policy_id": 64,
+                  "chunk_index": 8
+                }
+              ],
+              "faithfulness": 0.6154,
+              "relevance": 0.9574,
+              "rouge_l": 0.1535,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "请根据《农村土地承包合同管理办法》说明一项带列举（如「（一）（二）」）的制度要求。",
+              "answer": "<think>\n好的，用户的问题是要求根据《农村土地承包合同管理办法》说明一项带有列举的制度要求，比如用（一）（二）这样的格式。首先，我需要确定用户指的是哪个文档，因为参考文档中有两个文档标题都是《农村土地承包合同管理办法》，分别是文档1和文档4。不过，文档1和文档4的内容看起来都是关于同一主题的，可能用户指的是其中的某一个。\n\n接下来，我需要仔细查看这两个文档的内容，找到相关的制度要求。用户提到要带列举，所以需要找到有条目列表的部分。文档4的第十二条提到承包合同的成立条件，包括双方签名、盖章或按指印，这可能是一个制度要求。而文档4的第十一条详细列出了承包合同应包含的条款，比如发包方和承包方的名称、承包土地的详细信息、承包期限等，这些条款都是以（一）（二）的形式列举的。\n\n用户的问题可能希望得到具体的条款列举，所以文档4的第十一条是一个很好的候选。需要确认文档4是否确实包含这样的列举。根据文档4的内容，第十二条提到承包合同的成立条件，而第十三条则列举了承包合同变更的情形，但用户需要的是制度要求，可能更倾向于合同条款的列举。因此，文档4的第十一条中的条款列表符合用户的要求。\n\n另外，需要确保引用的文档编号正确，文档4的标题是《农村土地承包合同管理办法》，而文档1的标题虽然相同，但内容更多涉及调查规程和法律责任，可能不包含合同条款的列举。因此，正确的文档应该是文档4，引用第11条的内容。需要检查是否有其他可能的条目，但根据提供的文档内容，文档4的第11条确实有详细的条款列举，符合用户的要求。\n</think>\n\n根据【文档4】，承包合同应当符合以下要求：  \n（一）文本规范；  \n（二）内容合法；  \n（三）双方当事人签名、盖章或者按指印；  \n（四）法律、法规和规章规定的其他要求。  \n\n（来源：文档4）",
+              "ref_answer": "承包方自愿交回承包地的，应当提前半年以书面形式通知发包方。第十 九 条 为了方便耕种或者各自需要，承包方之间可以互换属于同一集体经济组织的不同承包地块的土地承包经营权。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 65,
+                  "score": 0.7460392713546753,
+                  "policy_id": 7,
+                  "chunk_index": 8
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 676,
+                  "score": 0.7449357509613037,
+                  "policy_id": 69,
+                  "chunk_index": 3
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 717,
+                  "score": 0.7381645441055298,
+                  "policy_id": 73,
+                  "chunk_index": 7
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 59,
+                  "score": 0.7364786267280579,
+                  "policy_id": 7,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 690,
+                  "score": 0.7353994846343994,
+                  "policy_id": 70,
+                  "chunk_index": 8
+                }
+              ],
+              "faithfulness": 0.4091,
+              "relevance": 0.7722,
+              "rouge_l": 0.0755,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《农村土地承包合同管理办法》主要适用于哪些活动、主体或事项？",
+              "answer": "<think>\n好的，用户问的是《农村土地承包合同管理办法》主要适用于哪些活动、主体或事项。我需要先看看提供的参考文档中有没有相关的信息。\n\n首先，用户提到的文档1标题就是《农村土地承包合同管理办法》，所以应该在这里找答案。文档1的第六条提到农业农村部负责全国的指导，县级以上地方人民政府农业农村部门和乡（镇）政府负责本行政区域内的管理。这说明适用的主体包括这些政府部门。\n\n然后，第二章第七条提到承包工作小组由村民会议选举产生，制定承包方案，需要村民会议的同意。这说明适用的主体还包括本集体经济组织成员的村民会议和承包工作小组。活动方面，制定承包方案是其中的一部分。\n\n第三章第十条虽然没有具体内容，但前面的条款已经涉及承包合同的订立、变更和终止，所以这些合同管理活动应该也是适用范围。另外，文档4和文档5提到农村土地承包经营合同管理，包括流转、备案等，可能也属于适用事项。但用户的问题主要是针对《农村土地承包合同管理办法》，即文档1，所以需要集中在文档1的内容。\n\n综合来看，适用的主体应该是各级农业农村部门、乡（镇）政府，以及本集体经济组织的村民会议和承包工作小组。适用的活动包括承包方案的制定、合同的管理、变更和终止等。需要确认文档1中是否有明确提到这些内容。文档1的第六条明确说明了负责管理的部门，第七条涉及承包方案的制定，所以这些应该都是适用范围。因此，回答应涵盖这些主体和活动，并引用文档1。\n</think>\n\n《农村土地承包合同管理办法》主要适用于农村土地承包合同的管理活动，包括承包方案的制定、承包合同的订立、变更和终止等事项。适用主体包括：  \n1. **农业农村主管部门**（县级以上地方人民政府农业农村主管（农村经营管理）部门）；  \n2. **乡（镇）人民政府**；  \n3. **本集体经济组织成员的村民会议**及依法选举产生的**承包工作小组**。  \n\n（来源：文档1）",
+              "ref_answer": "承包方承包土地后，享有土地承包经营权，可以自己经营，也可以保留土地承包权，流转其承包地的土地经营权，由他人经营。第六条 农业农村部负责全国农村土地承包合同管理的指导。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 58,
+                  "score": 0.8051286935806274,
+                  "policy_id": 7,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 720,
+                  "score": 0.7965744733810425,
+                  "policy_id": 74,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 1097,
+                  "score": 0.7959024906158447,
+                  "policy_id": 102,
+                  "chunk_index": 3
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 707,
+                  "score": 0.7857723236083984,
+                  "policy_id": 72,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 709,
+                  "score": 0.7841008901596069,
+                  "policy_id": 72,
+                  "chunk_index": 3
+                }
+              ],
+              "faithfulness": 0.7083,
+              "relevance": 0.9649,
+              "rouge_l": 0.1017,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《财政部关于印发《政务信息系统政府采购管理暂行办法》的通知》主要适用于哪些活动、主体或事项？",
+              "answer": "<think>\n好的，用户问的是《财政部关于印发《政务信息系统政府采购管理暂行办法》的通知》主要适用于哪些活动、主体或事项。首先，我需要检查提供的参考文档中是否有提到这个文件的内容。\n\n看一下用户提供的参考文档，共有五个文档。文档1到文档5的标题分别是关于信用记录查询、公告格式规范、竞争性磋商办法、信息公开通知和政府采购法。用户提到的文件标题是《政务信息系统政府采购管理暂行办法》，但在我提供的参考文档中，并没有这个标题的文档。文档3提到了竞争性磋商采购方式管理暂行办法，但和政务信息系统无关。其他文档也都是关于政府采购的不同方面，如信息公开、信用记录、预算编制等，但没有涉及政务信息系统的具体管理办法。\n\n因此，根据现有的参考文档，没有关于《政务信息系统政府采购管理暂行办法》的具体内容或适用范围的说明。用户的问题需要的信息在提供的文档中不存在，所以应该按照指示回复参考文档中未包含相关信息。\n</think>\n\n参考文档中未包含有关《政务信息系统政府采购管理暂行办法》的具体内容或适用范围的信息。",
+              "ref_answer": "第三条 政务信息系统政府采购工作由各相关政务部门（以下简称采购人）负责统一规划和具体实施，各级财政部门依法履行政府采购监管职责。第四条 采购人应当按照可行性研究报告、初步设计报告、预算审批时核准的内容和实际工作需要确定政务信息系统采购需求（以下简称采购需求）并组织采购。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 213,
+                  "score": 0.7754323482513428,
+                  "policy_id": 22,
+                  "chunk_index": 4
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 219,
+                  "score": 0.7691527605056763,
+                  "policy_id": 25,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 436,
+                  "score": 0.7670315504074097,
+                  "policy_id": 52,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 427,
+                  "score": 0.7504541873931885,
+                  "policy_id": 51,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 983,
+                  "score": 0.7496647834777832,
+                  "policy_id": 96,
+                  "chunk_index": 7
+                }
+              ],
+              "faithfulness": 0.5833,
+              "relevance": 0.9775,
+              "rouge_l": 0.1433,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《财政部关于印发《国有资产评估项目备案管理办法》的通知》对违法违规、法律责任或追责有何表述？",
+              "answer": "<think>\n好的，用户的问题是询问《财政部关于印发〈国有资产评估项目备案管理办法〉的通知》中关于违法违规、法律责任或追责的表述。我需要仔细查看提供的参考文档，特别是文档1、2、5，因为这些文档都涉及备案管理办法。\n\n首先，文档1主要讲备案的管理办法，包括备案的程序、分级管理等，但没有提到法律责任。文档2提到各级财政部门应加强监督检查，确保合法性，但同样没有具体说明违法责任。文档5中提到了备案的程序和统计报告制度，也没有直接涉及法律责任。\n\n接下来，查看文档3，虽然标题是《事业单位国有资产管理暂行办法》，但里面提到了如果存在违法违纪行为，会依照相关法律追究责任，比如《公务员法》《监察法》和《财政违法行为处罚处分条例》。不过文档3是否属于用户提到的财政部通知呢？用户的问题是关于财政部的通知，而文档3的标题是另一个文件，可能属于不同法规，但内容涉及法律责任。\n\n文档4是国资委的通知，关于评估报告审核，没有提到法律责任。因此，可能用户的问题答案在文档3中，但需要确认是否属于同一通知。不过用户明确问的是财政部的通知，而文档3是事业单位的管理办法，可能不属于同一文件。这时候需要判断是否在提供的文档中存在相关答案。\n\n根据用户提供的参考文档，文档1、2、5都是财政部的通知，但都没有提到具体的法律责任。文档3虽然涉及法律责任，但属于另一个文件，可能不在用户提供的财政部通知范围内。因此，正确的回答应该是参考文档中未包含相关信息，或者需要指出文档3中的内容，但需要确认是否属于用户所指的财政部通知。\n\n但用户的问题明确指向财政部的通知，所以可能文档3不属于该通知的内容。因此，正确的回答应为参考文档中未包含相关信息。\n</think>\n\n参考文档中未包含有关《财政部关于印发〈国有资产评估项目备案管理办法〉的通知》中具体违法违规法律责任或追责条款的内容。文档3虽涉及事业单位国有资产管理的追责条款，但属于另一独立文件（《事业单位国有资产管理暂行办法》），非用户所指的备案管理办法。",
+              "ref_answer": "第十一条 省级财政部门、集团公司或有关部门可以根据本办法制定补充规定。第十二条 本办法自发布之日起施行。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 392,
+                  "score": 0.7778753042221069,
+                  "policy_id": 45,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 394,
+                  "score": 0.7688020467758179,
+                  "policy_id": 45,
+                  "chunk_index": 3
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 639,
+                  "score": 0.756382405757904,
+                  "policy_id": 65,
+                  "chunk_index": 13
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 343,
+                  "score": 0.7329089641571045,
+                  "policy_id": 39,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 393,
+                  "score": 0.7283338308334351,
+                  "policy_id": 45,
+                  "chunk_index": 2
+                }
+              ],
+              "faithfulness": 0.4762,
+              "relevance": 0.7528,
+              "rouge_l": 0.0425,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《司法部关于印发《招标投标公证程序细则》的通知》何时起施行？文本中还载明了哪些生效或修订信息？",
+              "answer": "<think>\n好的，用户问的是《司法部关于印发〈招标投标公证程序细则〉的通知》何时起施行，以及文本中还载明了哪些生效或修订信息。我需要仔细查看提供的参考文档来找到答案。\n\n首先，我需要确定文档中是否有提到施行日期。用户提供的文档1和文档2都是关于这个通知的内容，但文档1的标题和开头部分提到的是1992年10月19日发布的司发通[1992]101号文件。不过，在文档1的内容里，可能没有明确提到施行日期，因为通常这类通知的发布日期就是施行日期，除非另有说明。\n\n接下来，用户还问到了其他生效或修订信息。在文档4中，提到了《标准设备采购招标文件》等五个标准招标文件的通知，实施时间是2018年1月1日，并且提到如果需要修改，由国家发改委等会同国务院有关部门作出，具有同等效力。但文档4是关于标准招标文件的，可能和用户的问题无关，因为用户的问题是关于司法部的通知，而不是发改委的标准文件。\n\n再检查文档2，里面提到的是公证程序细则的审查内容，但没有看到施行日期或修订信息。文档3和文档5也与问题无关。因此，可能参考文档中没有明确提到该通知的施行日期或修订信息。文档1的发布日期是1992年10月19日，但不确定是否就是施行日期，因为有些文件可能有延迟施行的情况。不过，根据通常的行政文件惯例，发布日期即为施行日期，除非另有规定。但用户的问题需要严格根据文档内容，如果文档中没有明确说明施行日期，就不能假设。\n\n另外，用户提到的“文本中还载明了哪些生效或修订信息”可能需要看是否有其他条款涉及修订或生效日期。但根据提供的文档内容，文档1和文档2中没有提到修订或后续的生效日期。文档4中的实施时间是关于标准招标文件的，不是司法部的通知。因此，参考文档中没有包含该通知的施行日期或修订信息，只能根据发布日期推断，但根据用户的要求，必须严格依据文档内容，所以应该回答文档中未包含相关信息。\n</think>\n\n参考文档中未包含《司法部关于印发〈招标投标公证程序细则〉的通知》的具体施行日期及修订信息。文档仅提及该通知的发布日期为19",
+              "ref_answer": "第二十六条 公证处应在公证员宣读公证词后的七日内出具公证书。第二十七条 其他招标投标公证，参照本细则办理。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 408,
+                  "score": 0.7372003793716431,
+                  "policy_id": 48,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 410,
+                  "score": 0.7245462536811829,
+                  "policy_id": 48,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 613,
+                  "score": 0.7172636985778809,
+                  "policy_id": 64,
+                  "chunk_index": 6
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 900,
+                  "score": 0.7165781259536743,
+                  "policy_id": 86,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 662,
+                  "score": 0.7142601013183594,
+                  "policy_id": 68,
+                  "chunk_index": 0
+                }
+              ],
+              "faithfulness": 0.3182,
+              "relevance": 0.8242,
+              "rouge_l": 0.046,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《中华人民共和国农村土地承包法》对期限、时间或期间有哪些规定？",
+              "answer": "<think>\n好的，用户问的是《中华人民共和国农村土地承包法》对期限、时间或期间有哪些规定。我需要仔细查看提供的参考文档，特别是文档4和文档5，因为它们直接引用了该法律的内容。\n\n首先，文档4是《中华人民共和国农村土地承包法》的条文，里面提到了承包期限和起止日期，这应该属于期限的规定。比如第二十三条提到承包合同生效后，承包方取得土地承包经营权，这里可能涉及时间点。另外，第二十五条提到承包合同生效后，发包方不得因承办人或负责人的变动而变更或解除合同，这可能涉及合同的有效期间。\n\n然后，文档3是《农村土地承包合同管理办法》，第六条提到农业农村部和地方部门负责合同管理，可能涉及管理期间，但用户的问题主要是针对法律本身的规定，所以可能需要集中在文档4上。\n\n文档2是关于承包合同示范文本，里面提到了承包期限的具体填写方式，比如从某年某月某日至某年某月某日，这属于具体的时间规定，但可能属于合同示范文本的内容，而不是法律本身的条款。\n\n文档1和文档5虽然涉及农村土地承包，但文档5主要是关于实施办法和生效日期，可能没有具体的时间规定。文档1提到承包期限适用《农村土地承包法》和《土地管理法》，但具体条款可能在文档4中。\n\n需要确认文档4中的具体条款。例如，第二十三条提到承包合同生效后，承包方取得经营权，这可能涉及时间点。第二十四条提到登记机构颁发证书，可能涉及办理时间，但不确定是否有具体期限。第二十七条提到承包期内发包方不得收回承包地，这里“承包期”是期限的规定。\n\n另外，文档3的第七条提到承包方案公示不少于十五日，这可能属于期间的规定，但属于管理办法，不是法律本身。用户的问题是关于《农村土地承包法》的规定，所以可能需要排除文档3的内容，除非法律中有相关条款。\n\n总结，文档4中的第二十三条、第二十五条、第二十七条可能涉及期限和时间的规定。例如，承包期限和起止日期（条款四）、承包合同生效后取得经营权（条款二十三）、承包期内不得收回承包地（条款二十七）。此外，第二十四条可能涉及登记的时间要求，但需要确认是否有具体时间。\n\n需要确保回答仅基于文档中的内容，不添加其他信息。例如，文档4的第二十三条提到承包",
+              "ref_answer": "员会第七次会议《关于修改〈中华人民共和国农村土地承包法〉的决定》第二次修正） 中华人民共和国农村土地承包法(2018修正) 目 录 第一章 总 则 第二章 家庭承包 第一节 发包方和承包方的权利和义务 第二节 承包的原则和程序 第三节 承包期限和承包合同 第四节 土地承包经营权的保护和互换、转让 第五节 土地经营权 第三章 其他方式的承包 第四章 争议的解决和法律责任 第五章 附 则 第一章 总 则 第一条 为了巩固和完善以家庭承包经营为基础、统分结合的双层经营体制，保持农村土地承包关系稳定并长久不变，维护农村土地承包经营当事人的合法权益，促进农业、农村经济发展和农村社会和谐稳定，根据宪法，制定本法。第二条 本法所称农村土地，是指农民集体所有和国家所有依法由农民集体使用的耕地、林地、草地，以及其他依法用于农业的土地。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 1097,
+                  "score": 0.8094274401664734,
+                  "policy_id": 102,
+                  "chunk_index": 3
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 720,
+                  "score": 0.7698712348937988,
+                  "policy_id": 74,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 58,
+                  "score": 0.7625522017478943,
+                  "policy_id": 7,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 1139,
+                  "score": 0.7417005300521851,
+                  "policy_id": 104,
+                  "chunk_index": 5
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 1148,
+                  "score": 0.7373069524765015,
+                  "policy_id": 104,
+                  "chunk_index": 14
+                }
+              ],
+              "faithfulness": 0.6667,
+              "relevance": 0.9661,
+              "rouge_l": 0.1718,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《关于调整网络安全专用产品安全管理有关事项的公告》对期限、时间或期间有哪些规定？",
+              "answer": "<think>\n好的，用户问的是《关于调整网络安全专用产品安全管理有关事项的公告》中关于期限、时间或期间的规定。我需要仔细查看相关文档，特别是文档1和文档3，因为这两个文档标题都涉及这个公告。\n\n首先看文档1，里面提到自2023年7月1日起，网络安全专用产品需要经过安全认证或检测。这里的时间点是2023年7月1日，可能是一个关键日期。另外，文档3中提到停止颁发销售许可证的时间也是2023年7月1日，之前的许可证在有效期内继续有效。这可能涉及到过渡期的规定，但用户问的是期限或时间规定，所以需要确认是否有其他时间相关的条款。\n\n文档3还提到，停止执行之前的两个公告，即2009年第33号和2010年48号文件。这可能涉及到旧政策的终止时间，但具体的时间点可能只是2023年7月1日，而没有其他具体的期限规定。此外，文档中提到统一公布符合要求的产品清单，但没有提到具体的期限。\n\n需要检查是否有其他时间相关的条款，比如认证或检测的期限，或者整改期限。但文档1和3中主要提到的是生效日期，即2023年7月1日，以及之前的销售许可证的有效期。没有提到其他具体的期限或时间要求，比如处理时间、整改时间等。因此，可能该公告主要规定了实施的时间点，而没有其他具体的期限规定。因此，用户的问题可能需要回答该公告中规定的期限主要是2023年7月1日开始实施，而其他时间可能未明确提及。\n</think>\n\n根据【文档1】和【文档3】，《关于调整网络安全专用产品安全管理有关事项的公告》主要规定了以下时间相关事项：  \n1. **实施时间**：自2023年7月1日起，列入目录的网络安全专用产品需通过安全认证或检测后方可销售或提供。  \n2. **过渡期**：此前已获得《计算机信息系统安全专用产品销售许可证》的产品在有效期内可继续销售或提供。  \n3. **停止执行时间**：自2023年7月1日起，停止执行原《关于调整信息安全产品强制性认证实施要求的公告》（2009年第33号）和《财政部工业和信息化部 质检总局 认监",
+              "ref_answer": "委员会统一公布和更新符合要求的网络关键设备和网络安全专用产品清单，供社会查询和使用。国家互联网信息办公室 工业和信息化部 公安部 财政部 国家认证认可监督管理委员会 2023年4月12日。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 55,
+                  "score": 0.7811855673789978,
+                  "policy_id": 6,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 351,
+                  "score": 0.6944805383682251,
+                  "policy_id": 41,
+                  "chunk_index": 3
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 56,
+                  "score": 0.6894994974136353,
+                  "policy_id": 6,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 338,
+                  "score": 0.6824668645858765,
+                  "policy_id": 38,
+                  "chunk_index": 6
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 337,
+                  "score": 0.6791292428970337,
+                  "policy_id": 38,
+                  "chunk_index": 5
+                }
+              ],
+              "faithfulness": 0.65,
+              "relevance": 0.7895,
+              "rouge_l": 0.0803,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "结合《民航局机场司关于印发《民航专业工程建设项目招标投标管理办法》的通知》全文要点，实施或执行时宜关注哪些合规事项？",
+              "answer": "<think>\n好的，用户的问题是关于《民航局机场司关于印发《民航专业工程建设项目招标投标管理办法》的通知》实施或执行时需要关注的合规事项。我需要结合文档中的要点来回答。\n\n首先，我需要回顾所有提供的文档内容，找出其中提到的合规事项。文档1到5都是同一通知的不同部分，可能包含多个要点。比如，文档2提到依法必须招标的范围和规模标准按国家发改委规定执行，不得规避招标。这可能是一个合规点，即遵守国家发改委的规定，不能化整为零规避招标。\n\n文档4提到招标文件和资格预审文件的编制要按照标准文件要求，这可能涉及合规事项中的文件编制规范。另外，招标人需要在民航地区管理局认定的交易市场进行资格审查、开标、评标，这也是一个合规点，需要确保使用认可的交易市场。\n\n文档5提到投诉受理和查处违法违规行为，这可能涉及投诉处理机制和违法行为的查处。还有，文档3提到民航专业工程的定义，可能需要确保项目属于规定的范围，否则可能不适用该办法。\n\n另外，文档5提到公平、公正、公开原则，以及保密原则，禁止非法干涉，这也是合规事项。还有电子招标投标的鼓励，可能涉及电子化流程的合规性。\n\n需要确保回答覆盖这些要点，并正确引用文档编号。同时，用户要求如果文档中没有信息就说明，但这里应该都有相关的内容。需要简洁准确，每个合规事项对应文档中的具体条款。\n</think>\n\n根据【文档1】至【文档5】的要点，实施或执行《民航专业工程建设项目招标投标管理办法》时需重点关注以下合规事项：  \n1. **依法招标范围**：严格遵守国家发改委规定的依法必须招标的范围和规模标准，不得化整为零或以其他方式规避招标（【文档2】）。  \n2. **文件编制规范**：施工招标文件及资格预审文件需按《民航专业工程标准施工招标资格预审文件》和《标准施工招标文件》编制；设备、材料等招标文件需参照相应标准文件（【文档4】）。  \n3. **交易市场认定**：资格审查、开标、评标须在民航地区管理局认定的省级或市级地方交易市场进行，且市场需满足管理制度、保密性及监管要求（【文档4】）。  \n4. **招标方案备案**：依法必须招标的项目在发布公告",
+              "ref_answer": "不得与评标无关的人员进行接触。第四十五条 评标委员会成员应当遵守地方交易市场的有关规定。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 1230,
+                  "score": 0.8465924263000488,
+                  "policy_id": 115,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 1233,
+                  "score": 0.8073500394821167,
+                  "policy_id": 115,
+                  "chunk_index": 3
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 1231,
+                  "score": 0.7970626950263977,
+                  "policy_id": 115,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 1236,
+                  "score": 0.7844902276992798,
+                  "policy_id": 115,
+                  "chunk_index": 6
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 1234,
+                  "score": 0.7494795322418213,
+                  "policy_id": 115,
+                  "chunk_index": 4
+                }
+              ],
+              "faithfulness": 0.6364,
+              "relevance": 0.7818,
+              "rouge_l": 0.0424,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《国务院国有资产监督管理委员会关于印发《国家出资企业产权登记管理工作指引》的通知》对违法违规、法律责任或追责有何表述？",
+              "answer": "<think>\n好的，用户的问题是询问《国务院国有资产监督管理委员会关于印发〈国家出资企业产权登记管理工作指引〉的通知》中是否有关于违法违规、法律责任或追责的表述。我需要仔细查看提供的参考文档，特别是文档2，因为标题与用户的问题相关。\n\n首先，文档2的标题确实是关于国家出资企业产权登记管理的指引，由国资委发布。我需要快速浏览文档2的内容，寻找是否有提到法律责任或追责的内容。根据用户提供的文档内容，文档2的正文部分主要讲的是产权登记管理系统的使用、授权管理的定义以及各类出资人的简称等。在第四条中提到了授权管理的情形，但并没有直接涉及违法违规的法律责任或追责措施。\n\n接下来，我需要确认是否有其他部分可能涉及法律责任。例如，文档的总则部分通常会提到违反规定的后果，但根据提供的文本，文档2的总则部分（第一章）主要说明制定指引的目的和依据，以及产权登记系统的角色，没有提到具体的法律责任。其他条款如第三条解释了授权管理，但同样没有涉及处罚或追责的内容。\n\n此外，用户提供的其他文档（如文档1、3、4、5）可能不相关，因为它们涉及无偿划转、产权置换、评估备案等不同主题。文档3提到国资委需建立监督检查机制，但未具体说明法律责任。文档5关于评估备案的管理办法，可能涉及违规处理，但用户的问题明确指向文档2。\n\n因此，综合所有信息，文档2中没有明确提到违法违规的法律责任或追责条款。用户的问题需要准确回答，不能凭空猜测，所以应指出参考文档中未包含相关信息。\n</think>\n\n参考文档中未包含有关违法违规、法律责任或追责的具体表述。【文档2】内容主要涉及产权登记管理系统的操作要求、授权管理定义及产权登记工作规范，未提及法律责任相关条款。",
+              "ref_answer": "溯改正的，应当分析原因、明确责任、完善制度、加强管理。第十三条 国有资产监督管理机构向国家出资企业下发限期整改通知书应当以书面形式，内容应当包括整改事项、要求和期限等。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 289,
+                  "score": 0.8108597993850708,
+                  "policy_id": 32,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 348,
+                  "score": 0.8062310218811035,
+                  "policy_id": 41,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 372,
+                  "score": 0.8039621710777283,
+                  "policy_id": 43,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 345,
+                  "score": 0.783370316028595,
+                  "policy_id": 40,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 392,
+                  "score": 0.7781654596328735,
+                  "policy_id": 45,
+                  "chunk_index": 1
+                }
+              ],
+              "faithfulness": 0.3333,
+              "relevance": 0.7965,
+              "rouge_l": 0.0724,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "结合《国家发展改革委、工业和信息化部、住房城乡建设部、交通运输部、水利部、商务部、国家新闻出版广电总局、国家铁路局、中国民用航空局关于印发《标准设备采购招标文件》等五个标准招标文件的通知》全文要点，实施或执行时宜关注哪些合规事项？",
+              "answer": "<think>\n好的，用户的问题是关于《标准设备采购招标文件》等五个标准招标文件的通知，询问在实施或执行时应关注哪些合规事项。首先，我需要确认用户提到的文档是否在提供的参考文档中。根据用户提供的参考文档，文档4和文档5是关于铁路工程建设项目招标投标管理办法，而文档3是民航局的相关办法。文档1和2涉及招标投标法实施条例和电子招标投标办法。用户提到的通知可能涉及多个部门，但参考文档中没有直接提到该通知的全文，因此需要检查是否有相关内容。\n\n接下来，我需要回顾所有参考文档，寻找与标准招标文件相关的合规事项。文档1提到国务院各部门的职责分工，特别是财政部门对政府采购的监督，这可能涉及合规事项。文档2的电子招标投标办法中提到规范电子招标活动，促进健康发展，这可能涉及电子招标的合规要求。文档4和5提到铁路工程项目的招标需遵循标准文本，并且要推行电子招标投标，这可能包括使用标准文件和电子化流程。文档3的民航专业工程建设项目招标投标管理办法也提到必须遵循相关法律法规，不得规避监管。\n\n用户的问题可能需要综合多个文档的信息。例如，合规事项可能包括遵循标准招标文件、电子招标的规范、各部门的监督职责、禁止非法干预、资格预审和招标公告的必要内容等。需要确认这些内容是否在参考文档中有明确提及。例如，文档4提到铁路项目需使用标准文本，并且要推行电子招标，这属于合规事项。文档1提到财政部门对政府采购的监督，这可能涉及政府采购政策的执行。文档2的电子招标投标办法要求规范电子招标活动，这属于合规事项。此外，文档5提到铁路工程招标需符合招标投标法及其实施条例，这也是合规要求。\n\n需要确保回答基于参考文档中的内容，不添加额外信息。如果某个要点在文档中没有明确提到，就不能包括在内。例如，用户提到的通知可能涉及多个部门，但参考文档中没有该通知的全文，因此需要根据现有文档中的相关部分来回答。可能的合规事项包括：使用标准招标文件、电子招标的实施、各部门的监督职责、禁止非法干预、资格预审和招标公告的内容要求、以及遵守相关法律法规等。需要将这些点与对应的文档编号关联起来，确保准确引用。\n</think>\n\n根据参考文档内容，实施或执行《标准设备采购招标文件》等标准",
+              "ref_answer": "一、适用范围 本《标准文件》适用于依法必须招标的与工程建设有关的设备、材料等货物项目和勘察、设计、监理等服务项目。机电产品国际招标项目，应当使用商务部编制的机电产品国际招标标准文本（中英文）。",
+              "context_source": "faiss",
+              "retrieval_meta": [
+                {
+                  "rank": 0,
+                  "faiss_index": 139,
+                  "score": 0.8060769438743591,
+                  "policy_id": 14,
+                  "chunk_index": 1
+                },
+                {
+                  "rank": 1,
+                  "faiss_index": 902,
+                  "score": 0.805368185043335,
+                  "policy_id": 87,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 2,
+                  "faiss_index": 1230,
+                  "score": 0.8030208349227905,
+                  "policy_id": 115,
+                  "chunk_index": 0
+                },
+                {
+                  "rank": 3,
+                  "faiss_index": 609,
+                  "score": 0.8021606206893921,
+                  "policy_id": 64,
+                  "chunk_index": 2
+                },
+                {
+                  "rank": 4,
+                  "faiss_index": 608,
+                  "score": 0.7833221554756165,
+                  "policy_id": 64,
+                  "chunk_index": 1
+                }
+              ],
+              "faithfulness": 0.56,
+              "relevance": 0.3302,
+              "rouge_l": 0.0844,
+              "refusal_markers_present": true
+            }
+          ]
+        },
+        "elapsed_s": 192.64
+      }
+    }
+  }
+}

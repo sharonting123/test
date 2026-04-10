@@ -1,0 +1,12 @@
+{
+  "_comment": "复制字段到 rag_retrieval.json 或 rag_retrieval.local.json，与 faiss/qdrant/weaviate/pgvector 多选一。先 docker compose -f docker-compose.milvus.yml up -d，再 ingest_policy_chunks_to_milvus.py。policy_chunks.json 若不在模型目录下，可从 agents/.../policy_chunks.json 复制到本路径。Milvus 默认 gRPC 端口 19530。",
+  "mode": "milvus",
+  "top_k": 5,
+  "chunks_json": "../../agents/vector_index_policy_unzipped/vector_index_policy/policy_chunks.json",
+  "embedding_model": "../../models/embedding/qwen3-embedding-0.6B",
+  "milvus_host": "127.0.0.1",
+  "milvus_port": "19530",
+  "milvus_collection": "policy_chunks",
+  "milvus_user": "",
+  "milvus_password": ""
+}

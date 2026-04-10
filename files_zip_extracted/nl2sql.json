@@ -1,0 +1,122 @@
+[
+  {
+    "id": "sql_01",
+    "type": "simple_count",
+    "question": "2026年公示的中标记录共有多少条？",
+    "gold_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE YEAR(publish_date)=2026;",
+    "gold_rows": null,
+    "note": "COUNT + DATE filter"
+  },
+  {
+    "id": "sql_02",
+    "type": "simple_query",
+    "question": "中标金额最高的项目编号和项目名称是什么？",
+    "gold_sql": "SELECT project_no, project_name FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 1;",
+    "gold_rows": null,
+    "note": "ORDER BY + LIMIT"
+  },
+  {
+    "id": "sql_03",
+    "type": "aggregation",
+    "question": "按代理机构统计各机构代理项目数，取前5名",
+    "gold_sql": "SELECT agency, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY agency ORDER BY cnt DESC LIMIT 5;",
+    "gold_rows": null,
+    "note": "GROUP BY + ORDER BY + LIMIT"
+  },
+  {
+    "id": "sql_04",
+    "type": "filter",
+    "question": "中标金额在500万以上且采购方式为公开招标的项目有哪些？",
+    "gold_sql": "SELECT project_no, project_name, bid_amount FROM shggzy_bid_result WHERE bid_amount > 5000000 AND purchase_method='公开招标';",
+    "gold_rows": null,
+    "note": "多条件 WHERE"
+  },
+  {
+    "id": "sql_05",
+    "type": "date_range",
+    "question": "2025年第四季度发布的中标公告列表",
+    "gold_sql": "SELECT project_no, project_name, publish_date FROM shggzy_bid_result WHERE publish_date BETWEEN '2025-10-01' AND '2025-12-31';",
+    "gold_rows": null,
+    "note": "BETWEEN 日期范围"
+  },
+  {
+    "id": "sql_06",
+    "type": "simple_query",
+    "question": "上海建实财务监理有限公司在2026年代理了多少个项目？",
+    "gold_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE agency LIKE '%上海建实财务监理有限公司%' AND YEAR(publish_date)=2026;",
+    "gold_rows": null,
+    "note": "LIKE + YEAR filter"
+  },
+  {
+    "id": "sql_07",
+    "type": "aggregation",
+    "question": "各采购方式的中标总金额分别是多少？",
+    "gold_sql": "SELECT purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY purchase_method ORDER BY total DESC;",
+    "gold_rows": null,
+    "note": "SUM + GROUP BY"
+  },
+  {
+    "id": "sql_08",
+    "type": "subquery",
+    "question": "哪些供应商在同一年内中标了5个及以上项目？",
+    "gold_sql": "SELECT supplier, YEAR(publish_date) AS yr, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY supplier, YEAR(publish_date) HAVING cnt >= 5;",
+    "gold_rows": null,
+    "note": "GROUP BY + HAVING"
+  },
+  {
+    "id": "sql_09",
+    "type": "simple_query",
+    "question": "中标金额排名前10的项目信息",
+    "gold_sql": "SELECT project_no, project_name, supplier, bid_amount FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 10;",
+    "gold_rows": null,
+    "note": "ORDER BY + LIMIT"
+  },
+  {
+    "id": "sql_10",
+    "type": "aggregation",
+    "question": "2026年每个月的中标项目数量统计",
+    "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2026 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+    "gold_rows": null,
+    "note": "DATE_FORMAT + GROUP BY"
+  },
+  {
+    "id": "sql_11",
+    "type": "filter",
+    "question": "采购方式为竞争性谈判且中标金额超过200万的项目",
+    "gold_sql": "SELECT project_no, project_name, supplier, bid_amount FROM shggzy_bid_result WHERE purchase_method='竞争性谈判' AND bid_amount > 2000000;",
+    "gold_rows": null,
+    "note": "多条件 WHERE"
+  },
+  {
+    "id": "sql_12",
+    "type": "aggregation",
+    "question": "平均中标金额最高的前3个代理机构",
+    "gold_sql": "SELECT agency, AVG(bid_amount) AS avg_amt FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amt DESC LIMIT 3;",
+    "gold_rows": null,
+    "note": "AVG + GROUP BY + LIMIT"
+  },
+  {
+    "id": "sql_13",
+    "type": "subquery",
+    "question": "中标过5个以上项目的供应商名单及其总中标金额",
+    "gold_sql": "SELECT supplier, COUNT(*) AS cnt, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY supplier HAVING cnt > 5 ORDER BY total DESC;",
+    "gold_rows": null,
+    "note": "HAVING + SUM"
+  },
+  {
+    "id": "sql_14",
+    "type": "date_range",
+    "question": "最近30天内公示的中标记录",
+    "gold_sql": "SELECT project_no, project_name, supplier, publish_date FROM shggzy_bid_result WHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 30 DAY) ORDER BY publish_date DESC;",
+    "gold_rows": null,
+    "note": "DATE_SUB + CURDATE"
+  },
+  {
+    "id": "sql_15",
+    "type": "simple_count",
+    "question": "数据库中共有多少个不同的供应商？",
+    "gold_sql": "SELECT COUNT(DISTINCT supplier) FROM shggzy_bid_result;",
+    "gold_rows": null,
+    "note": "COUNT DISTINCT"
+  }
+]

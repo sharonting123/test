@@ -1,0 +1,54 @@
+    [Qwen3-8B] 使用本地模型目录: /mnt/workspace/AIprojects/models/Qwen/Qwen3-8B
+
+============================================================
+  甄甄大模型选型评测  run_id=20260404_072734
+  模型: ['qwen3-8b-instruct']
+  场景: ['classification', 'nl2sql', 'rag']
+  模式: ['zeroshot', 'fewshot']
+  数据目录: /mnt/workspace/AIprojects/codes/eval/data
+  MySQL: 已解析连接串
+  USE_EAS=0 USE_API=0
+============================================================
+
+
+▶ 加载模型: qwen3-8b-instruct
+  ├─ [classification] mode=zeroshot ... /usr/local/lib/python3.10/dist-packages/scipy/__init__.py:132: UserWarning: A NumPy version >=1.21.6 and <1.28.0 is required for this version of SciPy (detected version 2.2.6)
+  warnings.warn(f"A NumPy version >={np_minversion} and <{np_maxversion}"
+Traceback (most recent call last):
+  File "/mnt/workspace/AIprojects/codes/eval/run_eval.py", line 237, in <module>
+    main()
+  File "/mnt/workspace/AIprojects/codes/eval/run_eval.py", line 186, in main
+    metrics = evaluator.run(model=model, mode=mode)
+  File "/mnt/workspace/AIprojects/codes/eval/evaluators/classification_eval.py", line 104, in run
+    raw = model.generate(prompt=question, system=system)
+  File "/mnt/workspace/AIprojects/codes/eval/models/model_registry.py", line 143, in generate
+    self._load()
+  File "/mnt/workspace/AIprojects/codes/eval/models/model_registry.py", line 121, in _load
+    from transformers import pipeline
+  File "/usr/local/lib/python3.10/dist-packages/transformers/utils/import_utils.py", line 2169, in __getattr__
+    module = self._get_module(self._class_to_module[name])
+  File "/usr/local/lib/python3.10/dist-packages/transformers/utils/import_utils.py", line 2403, in _get_module
+    raise e
+  File "/usr/local/lib/python3.10/dist-packages/transformers/utils/import_utils.py", line 2401, in _get_module
+    return importlib.import_module("." + module_name, self.__name__)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/usr/local/lib/python3.10/dist-packages/transformers/pipelines/__init__.py", line 27, in <module>
+    from ..image_processing_utils import BaseImageProcessor
+  File "/usr/local/lib/python3.10/dist-packages/transformers/image_processing_utils.py", line 34, in <module>
+    from .processing_utils import ImagesKwargs, Unpack
+  File "/usr/local/lib/python3.10/dist-packages/transformers/processing_utils.py", line 79, in <module>
+    from .modeling_utils import PreTrainedAudioTokenizerBase
+  File "/usr/local/lib/python3.10/dist-packages/transformers/modeling_utils.py", line 84, in <module>
+    from .loss.loss_utils import LOSS_MAPPING
+  File "/usr/local/lib/python3.10/dist-packages/transformers/loss/loss_utils.py", line 20, in <module>
+    from .loss_d_fine import DFineForObjectDetectionLoss
+  File "/usr/local/lib/python3.10/dist-packages/transformers/loss/loss_d_fine.py", line 21, in <module>
+    from .loss_for_object_detection import box_iou
+  File "/usr/local/lib/python3.10/dist-packages/transformers/loss/loss_for_object_detection.py", line 27, in <module>
+    from scipy.optimize import linear_sum_assignment
+  File "/usr/local/lib/python3.10/dist-packages/scipy/optimize/__init__.py", line 409, in <module>
+    from ._optimize import *
+  File "/usr/local/lib/python3.10/dist-packages/scipy/optimize/_optimize.py", line 31, in <module>
+    from numpy import (atleast_1d, eye, argmin, zeros, shape, squeeze,
+ImportError: cannot import name 'Inf' from 'numpy' (/usr/local/lib/python3.10/dist-packages/numpy/__init__.py)

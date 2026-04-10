@@ -1,0 +1,25 @@
+{
+  "sample_seed": 42,
+  "max_samples": 20,
+  "source_data_dir": "/mnt/workspace/AIprojects/codes/eval/data",
+  "files": {
+    "classification.json": {
+      "full_n": 1200,
+      "used_n": 20,
+      "subsampled": true,
+      "seed": 42
+    },
+    "nl2sql.json": {
+      "full_n": 1200,
+      "used_n": 20,
+      "subsampled": true,
+      "seed": 42
+    },
+    "rag.json": {
+      "full_n": 1200,
+      "used_n": 20,
+      "subsampled": true,
+      "seed": 42
+    }
+  }
+}

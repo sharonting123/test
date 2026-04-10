@@ -1,0 +1,12 @@
+{
+  "_comment": "复制字段到 rag_retrieval.json 或 rag_retrieval.local.json，与其它向量模式多选一（含 pgvector）。需先 docker compose -f docker-compose.weaviate.yml up -d 再 ingest_policy_chunks_to_weaviate.py。policy_chunks.json 若不在模型目录下，可从 agents/.../policy_chunks.json 复制。",
+  "mode": "weaviate",
+  "top_k": 5,
+  "chunks_json": "../../agents/vector_index_policy_unzipped/vector_index_policy/policy_chunks.json",
+  "embedding_model": "../../models/embedding/qwen3-embedding-0.6B",
+  "weaviate_host": "localhost",
+  "weaviate_http_port": 8080,
+  "weaviate_grpc_port": 50051,
+  "weaviate_class": "PolicyChunk",
+  "weaviate_api_key": ""
+}

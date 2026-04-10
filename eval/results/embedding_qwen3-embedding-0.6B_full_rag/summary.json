@@ -1,0 +1,37 @@
+{
+  "out_dir": "results/embedding_qwen3-embedding-0.6B_full_rag",
+  "chunks_json": "../../agents/vector_index_policy_unzipped/vector_index_policy/policy_chunks.json",
+  "rag_json": "data/rag.json",
+  "embedding_root": "../models/embedding",
+  "n_chunks": 1290,
+  "k_values": [
+    1,
+    5,
+    10
+  ],
+  "search_top_k": 15,
+  "device": "cuda",
+  "models": [
+    {
+      "name": "qwen3-embedding-0.6B",
+      "path": "../models/embedding/qwen3-embedding-0.6B",
+      "slug": "qwen3-embedding-0.6B",
+      "embedding_dim": 1024,
+      "encode_wall_s": 15.9159,
+      "index_reused": false,
+      "search_wall_s": 33.9528,
+      "n_queries": 1200,
+      "n_evaluated": 1200,
+      "n_skipped_no_question_or_gold": 0,
+      "metrics": {
+        "hit@1": 0.82,
+        "hit@5": 0.895,
+        "hit@10": 0.900833,
+        "precision@1": 0.82,
+        "precision@5": 0.574833,
+        "precision@10": 0.444417,
+        "mrr": 0.853983
+      }
+    }
+  ]
+}

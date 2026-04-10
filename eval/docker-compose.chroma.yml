@@ -1,0 +1,28 @@
+# Chroma Server（HTTP 8000），数据持久化挂载 /data（Chroma 1.x 镜像约定）
+#
+# 用法（在 eval 目录下）：
+#   docker compose -f docker-compose.chroma.yml up -d
+# 验收：curl -s http://localhost:8000/api/v2/heartbeat
+#
+# 与官方 Cookbook 一致：https://cookbook.chromadb.dev/running/running-chroma
+# Python：chromadb.HttpClient(host="localhost", port=8000)
+#
+# 镜像版本请与 pip 的 chromadb 大版本协调；此处固定 1.5.x 便于复现。
+
+services:
+  chroma:
+    image: chromadb/chroma:1.5.3
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      - chroma_data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://127.0.0.1:8000/api/v2/heartbeat >/dev/null"]
+      interval: 30s
+      timeout: 10s
+      retries: 4
+      start_period: 15s
+
+volumes:
+  chroma_data:

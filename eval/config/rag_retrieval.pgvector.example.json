@@ -1,0 +1,9 @@
+{
+  "_comment": "复制字段到 rag_retrieval.json 或 rag_retrieval.local.json，与其它向量模式多选一。需先 docker compose -f docker-compose.pgvector.yml up -d 再 ingest_policy_chunks_to_pgvector.py。DSN 与 docker-compose 中库名/密码一致。",
+  "mode": "pgvector",
+  "top_k": 5,
+  "chunks_json": "../../agents/vector_index_policy_unzipped/vector_index_policy/policy_chunks.json",
+  "embedding_model": "../../models/embedding/qwen3-embedding-0.6B",
+  "pgvector_dsn": "postgresql://postgres:postgres@127.0.0.1:5432/eval_rag",
+  "pgvector_table": "policy_chunks"
+}

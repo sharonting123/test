@@ -1,0 +1,10 @@
+{
+  "_comment": "复制字段到 rag_retrieval.json 或 rag_retrieval.local.json，与 faiss/milvus/weaviate/pgvector 多选一。先 docker compose -f docker-compose.qdrant.yml up -d，再 ingest_policy_chunks_to_qdrant.py；验收：scripts/smoke_qdrant_rag.py。policy_chunks.json 若不在模型目录下，可从 agents/.../policy_chunks.json 复制到本路径。",
+  "mode": "qdrant",
+  "top_k": 5,
+  "chunks_json": "../../agents/vector_index_policy_unzipped/vector_index_policy/policy_chunks.json",
+  "embedding_model": "../../models/embedding/qwen3-embedding-0.6B",
+  "qdrant_url": "http://localhost:6333",
+  "qdrant_collection": "policy_chunks",
+  "qdrant_api_key": ""
+}

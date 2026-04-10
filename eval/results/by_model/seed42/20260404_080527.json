@@ -1,0 +1,1522 @@
+{
+  "meta": {
+    "run_id": "20260404_080527",
+    "model": "qwen3-8b-instruct",
+    "tasks": [
+      "classification",
+      "nl2sql",
+      "rag"
+    ],
+    "modes": [
+      "zeroshot",
+      "fewshot"
+    ],
+    "data_dir": "/mnt/workspace/AIprojects/codes/eval/data",
+    "use_api": "1",
+    "use_eas": "0",
+    "db_configured": true,
+    "no_exec": false,
+    "max_samples": 20,
+    "sample_seed": 42
+  },
+  "results": {
+    "classification": {
+      "zeroshot": {
+        "metrics": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "accuracy_lenient": 1.0,
+          "macro_f1_lenient": 1.0,
+          "per_class": {
+            "A": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "F": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "n_samples": 20,
+          "n_unknown": 0,
+          "details": [
+            {
+              "question": "按代理机构统计各机构代理项目数并排序？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "财政部关于在政府采购活动中查询及使用信用记录有关问题的通知对采购方式的选择或适用情形有何规定？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "F",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "哪家供应商中标次数最多？（需查中标结果库表统计）",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "中标金额前8的项目编号和金额分别是多少？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "中华人民共和国公司法与招标投标、政府采购相关衔接条款有哪些？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "F",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2026年哪些公司中标了医疗设备类采购且金额超过500万元？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "中标金额在500万以上且采购方式为询价的项目有哪些？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "国务院办公厅关于加快转变农业发展方式的意见对违法违规情形及法律责任如何规定？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "F",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "国务院关于深化改革严格土地管理的决定对监督检查或主管部门职责如何分工？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "F",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "公开招标方式的项目占比是多少？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2027年哪些公司中标了医疗设备类采购且金额超过1000万元？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "中标金额前3的项目编号和金额分别是多少？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "最高人民法院关于审理涉及农村集体土地行政案件若干问题的规定对采购方式的选择或适用情形有何规定？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "F",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "哪些供应商在同一年内中标了5个及以上项目？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "铁路建设工程评标专家库及评标专家管理办法对违法违规情形及法律责任如何规定？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "F",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "国务院国有资产监督管理委员会、财政部、国家发展和改革委员会、监察部、国家工商…对合同签订、履行或变更有何要点？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "F",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "财政部办公厅关于印发《政府采购公告和公示信息格式规范(2020年版)》的通知对合同签订、履行或变更有何要点？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "F",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "中标金额在200万以上且采购方式为单一来源采购的项目有哪些？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "哪些供应商在同一年内中标了20个及以上项目？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "农业部、中央农村工作领导小组办公室、财政部等关于认真做好农村土地承包经营权确…文件主要立法目的与适用范围是什么？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "F",
+              "correct_strict": true,
+              "correct_lenient": true
+            }
+          ],
+          "sampling": {
+            "full_n": 1200,
+            "used_n": 20,
+            "subsampled": true,
+            "seed": 42
+          }
+        },
+        "elapsed_s": 7.21
+      },
+      "fewshot": {
+        "metrics": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "accuracy_lenient": 1.0,
+          "macro_f1_lenient": 1.0,
+          "per_class": {
+            "A": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "F": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "n_samples": 20,
+          "n_unknown": 0,
+          "details": [
+            {
+              "question": "按代理机构统计各机构代理项目数并排序？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "财政部关于在政府采购活动中查询及使用信用记录有关问题的通知对采购方式的选择或适用情形有何规定？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "F",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "哪家供应商中标次数最多？（需查中标结果库表统计）",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "中标金额前8的项目编号和金额分别是多少？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "中华人民共和国公司法与招标投标、政府采购相关衔接条款有哪些？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "F",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2026年哪些公司中标了医疗设备类采购且金额超过500万元？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "中标金额在500万以上且采购方式为询价的项目有哪些？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "国务院办公厅关于加快转变农业发展方式的意见对违法违规情形及法律责任如何规定？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "F",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "国务院关于深化改革严格土地管理的决定对监督检查或主管部门职责如何分工？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "F",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "公开招标方式的项目占比是多少？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "2027年哪些公司中标了医疗设备类采购且金额超过1000万元？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "中标金额前3的项目编号和金额分别是多少？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "最高人民法院关于审理涉及农村集体土地行政案件若干问题的规定对采购方式的选择或适用情形有何规定？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "F",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "哪些供应商在同一年内中标了5个及以上项目？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "铁路建设工程评标专家库及评标专家管理办法对违法违规情形及法律责任如何规定？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "F",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "国务院国有资产监督管理委员会、财政部、国家发展和改革委员会、监察部、国家工商…对合同签订、履行或变更有何要点？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "F",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "财政部办公厅关于印发《政府采购公告和公示信息格式规范(2020年版)》的通知对合同签订、履行或变更有何要点？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "F",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "中标金额在200万以上且采购方式为单一来源采购的项目有哪些？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "哪些供应商在同一年内中标了20个及以上项目？",
+              "gold": "A",
+              "pred_strict": "A",
+              "pred_lenient": "A",
+              "raw": "A",
+              "correct_strict": true,
+              "correct_lenient": true
+            },
+            {
+              "question": "农业部、中央农村工作领导小组办公室、财政部等关于认真做好农村土地承包经营权确…文件主要立法目的与适用范围是什么？",
+              "gold": "F",
+              "pred_strict": "F",
+              "pred_lenient": "F",
+              "raw": "F",
+              "correct_strict": true,
+              "correct_lenient": true
+            }
+          ],
+          "sampling": {
+            "full_n": 1200,
+            "used_n": 20,
+            "subsampled": true,
+            "seed": 42
+          }
+        },
+        "elapsed_s": 5.94
+      }
+    },
+    "nl2sql": {
+      "zeroshot": {
+        "metrics": {
+          "valid_sql_rate": 1.0,
+          "exact_match": 0.1,
+          "exec_accuracy": 0.4,
+          "n_samples": 20,
+          "no_exec_mode": false,
+          "details": [
+            {
+              "question": "中标金额在100万以上且采购方式为询价的项目有哪些？",
+              "gold_sql": "SELECT project_no, project_name, bid_amount FROM shggzy_bid_result WHERE bid_amount > 1000000 AND purchase_method='询价';",
+              "pred_sql": "SELECT * FROM shggzy_bid_result WHERE bid_amount > 1000000 AND purchase_method = '询价';",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false
+            },
+            {
+              "question": "各采购方式的中标总金额分别是多少？（统计序号4）",
+              "gold_sql": "SELECT purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY purchase_method ORDER BY total DESC;",
+              "pred_sql": "SELECT purchase_method, SUM(bid_amount) AS total_bid_amount FROM shggzy_bid_result GROUP BY purchase_method;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false
+            },
+            {
+              "question": "中标金额排名前3的项目信息",
+              "gold_sql": "SELECT project_no, project_name, supplier, bid_amount FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 3;",
+              "pred_sql": "SELECT * FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 3;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false
+            },
+            {
+              "question": "各采购方式的中标总金额分别是多少？（统计序号34）",
+              "gold_sql": "SELECT purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY purchase_method ORDER BY total DESC;",
+              "pred_sql": "SELECT purchase_method, SUM(bid_amount) AS total_bid_amount FROM shggzy_bid_result GROUP BY purchase_method;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false
+            },
+            {
+              "question": "哪些供应商在同一年内中标了3个及以上项目？",
+              "gold_sql": "SELECT supplier, YEAR(publish_date) AS yr, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY supplier, YEAR(publish_date) HAVING cnt >= 3;",
+              "pred_sql": "SELECT supplier\nFROM shggzy_bid_result\nWHERE YEAR(publish_date) = YEAR(publish_date)\nGROUP BY supplier\nHAVING COUNT(*) >= 3;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false
+            },
+            {
+              "question": "2028年公示的中标记录共有多少条？",
+              "gold_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE YEAR(publish_date)=2028;",
+              "pred_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE YEAR(publish_date) = 2028;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": true
+            },
+            {
+              "question": "数据库中共有多少个不同的供应商？",
+              "gold_sql": "SELECT COUNT(DISTINCT supplier) FROM shggzy_bid_result;",
+              "pred_sql": "SELECT COUNT(DISTINCT supplier) FROM shggzy_bid_result;",
+              "valid": true,
+              "exact_match": true,
+              "exec_acc": false
+            },
+            {
+              "question": "各采购方式的中标总金额分别是多少？（统计序号75）",
+              "gold_sql": "SELECT purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY purchase_method ORDER BY total DESC;",
+              "pred_sql": "SELECT purchase_method, SUM(bid_amount) AS total_bid_amount FROM shggzy_bid_result GROUP BY purchase_method;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false
+            },
+            {
+              "question": "最近28天内公示的中标记录",
+              "gold_sql": "SELECT project_no, project_name, supplier, publish_date FROM shggzy_bid_result WHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 28 DAY) ORDER BY publish_date DESC;",
+              "pred_sql": "SELECT * FROM shggzy_bid_result WHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 28 DAY);",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false
+            },
+            {
+              "question": "2026年每个月的中标项目数量统计",
+              "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2026 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+              "pred_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS bid_count\nFROM shggzy_bid_result\nWHERE YEAR(publish_date) = 2026\nGROUP BY DATE_FORMAT(publish_date, '%Y-%m')\nORDER BY month;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": true
+            },
+            {
+              "question": "上海建实财务监理有限公司在2028年代理了多少个项目？",
+              "gold_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE agency LIKE '%上海建实财务监理有限公司%' AND YEAR(publish_date)=2028;",
+              "pred_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE agency LIKE '%上海建实财务监理有限公司%' AND YEAR(publish_date) = 2028;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": true
+            },
+            {
+              "question": "中标金额排名第15的项目编号和项目名称是什么？",
+              "gold_sql": "SELECT project_no, project_name FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 1 OFFSET 14;",
+              "pred_sql": "SELECT project_no, project_name FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 14, 1;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false
+            },
+            {
+              "question": "平均中标金额最高的前1个代理机构",
+              "gold_sql": "SELECT agency, AVG(bid_amount) AS avg_amt FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amt DESC LIMIT 1;",
+              "pred_sql": "SELECT agency, AVG(bid_amount) AS avg_bid_amount\nFROM shggzy_bid_result\nGROUP BY agency\nORDER BY avg_bid_amount DESC\nLIMIT 1;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": true
+            },
+            {
+              "question": "中标过5个以上项目的供应商名单及其总中标金额",
+              "gold_sql": "SELECT supplier, COUNT(*) AS cnt, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY supplier HAVING cnt > 5 ORDER BY total DESC;",
+              "pred_sql": "SELECT supplier, SUM(bid_amount) AS total_bid_amount\nFROM shggzy_bid_result\nGROUP BY supplier\nHAVING COUNT(project_no) > 5;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false
+            },
+            {
+              "question": "平均中标金额最高的前3个代理机构",
+              "gold_sql": "SELECT agency, AVG(bid_amount) AS avg_amt FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amt DESC LIMIT 3;",
+              "pred_sql": "SELECT agency, AVG(bid_amount) AS avg_bid_amount\nFROM shggzy_bid_result\nGROUP BY agency\nORDER BY avg_bid_amount DESC\nLIMIT 3;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": true
+            },
+            {
+              "question": "数据库中共有多少个不同的供应商？",
+              "gold_sql": "SELECT COUNT(DISTINCT supplier) FROM shggzy_bid_result;",
+              "pred_sql": "SELECT COUNT(DISTINCT supplier) FROM shggzy_bid_result;",
+              "valid": true,
+              "exact_match": true,
+              "exec_acc": false
+            },
+            {
+              "question": "2027年每个月的中标项目数量统计",
+              "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2027 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+              "pred_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS bid_count\nFROM shggzy_bid_result\nWHERE YEAR(publish_date) = 2027\nGROUP BY DATE_FORMAT(publish_date, '%Y-%m')\nORDER BY month;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": true
+            },
+            {
+              "question": "2025年每个月的中标项目数量统计",
+              "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2025 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+              "pred_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS bid_count\nFROM shggzy_bid_result\nWHERE YEAR(publish_date) = 2025\nGROUP BY DATE_FORMAT(publish_date, '%Y-%m')\nORDER BY month;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": true
+            },
+            {
+              "question": "按代理机构统计代理项目数，取前10名",
+              "gold_sql": "SELECT agency, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY agency ORDER BY cnt DESC LIMIT 10;",
+              "pred_sql": "SELECT agency, COUNT(*) AS project_count\nFROM shggzy_bid_result\nGROUP BY agency\nORDER BY project_count DESC\nLIMIT 10;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": true
+            },
+            {
+              "question": "2026年第2季度发布的中标公告列表",
+              "gold_sql": "SELECT project_no, project_name, publish_date FROM shggzy_bid_result WHERE publish_date BETWEEN '2026-04-01' AND '2026-06-30';",
+              "pred_sql": "SELECT * FROM shggzy_bid_result WHERE DATE_FORMAT(publish_date, '%Y') = '2026' AND DATE_FORMAT(publish_date, '%q') = '2';",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false
+            }
+          ],
+          "sampling": {
+            "full_n": 1200,
+            "used_n": 20,
+            "subsampled": true,
+            "seed": 42
+          }
+        },
+        "elapsed_s": 17.34
+      },
+      "fewshot": {
+        "metrics": {
+          "valid_sql_rate": 1.0,
+          "exact_match": 0.3,
+          "exec_accuracy": 0.35,
+          "n_samples": 20,
+          "no_exec_mode": false,
+          "details": [
+            {
+              "question": "中标金额在100万以上且采购方式为询价的项目有哪些？",
+              "gold_sql": "SELECT project_no, project_name, bid_amount FROM shggzy_bid_result WHERE bid_amount > 1000000 AND purchase_method='询价';",
+              "pred_sql": "SELECT project_no, project_name, bid_amount FROM shggzy_bid_result WHERE bid_amount > 1000000 AND purchase_method='询价';",
+              "valid": true,
+              "exact_match": true,
+              "exec_acc": false
+            },
+            {
+              "question": "各采购方式的中标总金额分别是多少？（统计序号4）",
+              "gold_sql": "SELECT purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY purchase_method ORDER BY total DESC;",
+              "pred_sql": "SELECT purchase_method, SUM(bid_amount) AS total_amount FROM shggzy_bid_result GROUP BY purchase_method;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false
+            },
+            {
+              "question": "中标金额排名前3的项目信息",
+              "gold_sql": "SELECT project_no, project_name, supplier, bid_amount FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 3;",
+              "pred_sql": "SELECT project_no, project_name, bid_amount FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 3;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false
+            },
+            {
+              "question": "各采购方式的中标总金额分别是多少？（统计序号34）",
+              "gold_sql": "SELECT purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY purchase_method ORDER BY total DESC;",
+              "pred_sql": "SELECT purchase_method, SUM(bid_amount) AS total_amount FROM shggzy_bid_result GROUP BY purchase_method;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false
+            },
+            {
+              "question": "哪些供应商在同一年内中标了3个及以上项目？",
+              "gold_sql": "SELECT supplier, YEAR(publish_date) AS yr, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY supplier, YEAR(publish_date) HAVING cnt >= 3;",
+              "pred_sql": "SELECT supplier, YEAR(publish_date) AS yr, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY supplier, YEAR(publish_date) HAVING cnt >= 3;",
+              "valid": true,
+              "exact_match": true,
+              "exec_acc": false
+            },
+            {
+              "question": "2028年公示的中标记录共有多少条？",
+              "gold_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE YEAR(publish_date)=2028;",
+              "pred_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE YEAR(publish_date)=2028;",
+              "valid": true,
+              "exact_match": true,
+              "exec_acc": true
+            },
+            {
+              "question": "数据库中共有多少个不同的供应商？",
+              "gold_sql": "SELECT COUNT(DISTINCT supplier) FROM shggzy_bid_result;",
+              "pred_sql": "SELECT COUNT(DISTINCT supplier) FROM shggzy_bid_result;",
+              "valid": true,
+              "exact_match": true,
+              "exec_acc": false
+            },
+            {
+              "question": "各采购方式的中标总金额分别是多少？（统计序号75）",
+              "gold_sql": "SELECT purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY purchase_method ORDER BY total DESC;",
+              "pred_sql": "SELECT purchase_method, SUM(bid_amount) AS total_amount FROM shggzy_bid_result GROUP BY purchase_method;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false
+            },
+            {
+              "question": "最近28天内公示的中标记录",
+              "gold_sql": "SELECT project_no, project_name, supplier, publish_date FROM shggzy_bid_result WHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 28 DAY) ORDER BY publish_date DESC;",
+              "pred_sql": "SELECT * FROM shggzy_bid_result WHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 28 DAY);",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false
+            },
+            {
+              "question": "2026年每个月的中标项目数量统计",
+              "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2026 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+              "pred_sql": "SELECT YEAR(publish_date) AS year, DATE_FORMAT(publish_date, '%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2026 GROUP BY YEAR(publish_date), DATE_FORMAT(publish_date, '%m') ORDER BY month;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false
+            },
+            {
+              "question": "上海建实财务监理有限公司在2028年代理了多少个项目？",
+              "gold_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE agency LIKE '%上海建实财务监理有限公司%' AND YEAR(publish_date)=2028;",
+              "pred_sql": "SELECT COUNT(*) AS cnt FROM shggzy_bid_result WHERE agency='上海建实财务监理有限公司' AND YEAR(publish_date)=2028;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": true
+            },
+            {
+              "question": "中标金额排名第15的项目编号和项目名称是什么？",
+              "gold_sql": "SELECT project_no, project_name FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 1 OFFSET 14;",
+              "pred_sql": "SELECT project_no, project_name FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 14, 1;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false
+            },
+            {
+              "question": "平均中标金额最高的前1个代理机构",
+              "gold_sql": "SELECT agency, AVG(bid_amount) AS avg_amt FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amt DESC LIMIT 1;",
+              "pred_sql": "SELECT agency, AVG(bid_amount) AS avg_bid_amount FROM shggzy_bid_result GROUP BY agency ORDER BY avg_bid_amount DESC LIMIT 1;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": true
+            },
+            {
+              "question": "中标过5个以上项目的供应商名单及其总中标金额",
+              "gold_sql": "SELECT supplier, COUNT(*) AS cnt, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY supplier HAVING cnt > 5 ORDER BY total DESC;",
+              "pred_sql": "SELECT supplier, SUM(bid_amount) AS total_amount FROM shggzy_bid_result GROUP BY supplier HAVING COUNT(*) > 5;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false
+            },
+            {
+              "question": "平均中标金额最高的前3个代理机构",
+              "gold_sql": "SELECT agency, AVG(bid_amount) AS avg_amt FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amt DESC LIMIT 3;",
+              "pred_sql": "SELECT agency, AVG(bid_amount) AS avg_bid_amount FROM shggzy_bid_result GROUP BY agency ORDER BY avg_bid_amount DESC LIMIT 3;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": true
+            },
+            {
+              "question": "数据库中共有多少个不同的供应商？",
+              "gold_sql": "SELECT COUNT(DISTINCT supplier) FROM shggzy_bid_result;",
+              "pred_sql": "SELECT COUNT(DISTINCT supplier) FROM shggzy_bid_result;",
+              "valid": true,
+              "exact_match": true,
+              "exec_acc": false
+            },
+            {
+              "question": "2027年每个月的中标项目数量统计",
+              "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2027 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+              "pred_sql": "SELECT YEAR(publish_date) AS year, DATE_FORMAT(publish_date, '%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2027 GROUP BY YEAR(publish_date), DATE_FORMAT(publish_date, '%m') ORDER BY month;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": true
+            },
+            {
+              "question": "2025年每个月的中标项目数量统计",
+              "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2025 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+              "pred_sql": "SELECT YEAR(publish_date) AS year, DATE_FORMAT(publish_date, '%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2025 GROUP BY YEAR(publish_date), DATE_FORMAT(publish_date, '%m') ORDER BY month;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": true
+            },
+            {
+              "question": "按代理机构统计代理项目数，取前10名",
+              "gold_sql": "SELECT agency, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY agency ORDER BY cnt DESC LIMIT 10;",
+              "pred_sql": "SELECT agency, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY agency ORDER BY cnt DESC LIMIT 10;",
+              "valid": true,
+              "exact_match": true,
+              "exec_acc": true
+            },
+            {
+              "question": "2026年第2季度发布的中标公告列表",
+              "gold_sql": "SELECT project_no, project_name, publish_date FROM shggzy_bid_result WHERE publish_date BETWEEN '2026-04-01' AND '2026-06-30';",
+              "pred_sql": "SELECT project_no, project_name, publish_date FROM shggzy_bid_result WHERE YEAR(publish_date)=2026 AND MONTH(publish_date) BETWEEN 4 AND 6;",
+              "valid": true,
+              "exact_match": false,
+              "exec_acc": false
+            }
+          ],
+          "sampling": {
+            "full_n": 1200,
+            "used_n": 20,
+            "subsampled": true,
+            "seed": 42
+          }
+        },
+        "elapsed_s": 31.44
+      }
+    },
+    "rag": {
+      "zeroshot": {
+        "metrics": {
+          "faithfulness_avg": 0.7945,
+          "relevance_avg": 0.554,
+          "rouge_l_avg": 0.1724,
+          "n_samples": 20,
+          "details": [
+            {
+              "question": "篮球比赛第四节最后两分钟暂停规则与 FIBA 有何不同？",
+              "answer": "参考文档中未包含相关信息。",
+              "ref_answer": "",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 23,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063425",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 1.0,
+              "relevance": 0.0,
+              "rouge_l": null,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《关于调整网络安全专用产品安全管理有关事项的公告》主要适用于哪些活动、主体或事项？",
+              "answer": "《关于调整网络安全专用产品安全管理有关事项的公告》主要适用于以下活动、主体或事项：\n\n1. **列入《网络关键设备和网络安全专用产品目录》的网络安全专用产品的销售或提供**，自2023年7月1日起，需通过具备资格的机构进行安全认证合格或安全检测符合要求。\n2. **具备资格的机构**，即列入《承担网络关键设备和网络安全专用产品安全认证和安全检测任务机构名录》的机构。\n3. **停止颁发《计算机信息系统安全专用产品销售许可证》**，此前已获得该许可证的产品在有效期内可继续销售或提供。\n4. **停止执行《关于调整信息安全产品强制性认证实施要求的公告》（2009年第33号）** 和《财政部工业和信息化部 质检总局 认监委关于信息安全产品实施政府采购的通知》（财库〔2010〕48号）。\n5. **统一公布和更新符合要求的网络关键设备和网络安全专用产品清单**，供社会查询和使用。\n\n这些规定适用于涉及网络安全专用产品的生产、销售、提供及政府采购等相关活动。  \n\n参考文档：【文档1】",
+              "ref_answer": "键设备和网络安全专用产品目录》、《承担网络关键设备和网络安全专用产品安全认证和安全检测任务机构名录》。二、自2023年7月1日起，停止颁发《计算机信息系统安全专用产品销售许可证》（简称销售许可证），产品生产者无需申领。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 6,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8068399",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.875,
+              "relevance": 0.8831,
+              "rouge_l": 0.3074,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《关于推进本市轨道交通场站及周边土地综合开发利用的实施意见》对当事人有哪些程序性或行为上的要求（含「应当」「不得」等）？",
+              "answer": "根据《关于推进本市轨道交通场站及周边土地综合开发利用的实施意见》（沪府办〔2016〕79号）：\n\n1. **应当**由项目所在区政府组织实施轨道交通场站综合开发，鼓励相关企业、轨道交通建设主体单独或联合设立开发主体（统称“综合开发主体”）。（来源：文档1）\n\n2. **应当**在完成土地储备形成“净地”后，以协议方式将轨道交通场站综合用地使用权出让给综合开发主体。（来源：文档1）\n\n3. **应当**确保轨道交通功能需求和运营安全的前提下，对轨道交通场站及周边土地实施立体开发。（来源：文档1）\n\n4. **不得**转让土地使用权，不得以改变土地使用权人的出资比例、股权结构等方式变更土地使用权。（来源：文档1）\n\n5. **不得**擅自改变轨道交通场站综合建设用地的用途，应严格按照规划要求进行开发。（隐含于“加强规划统筹”、“加强区域平衡”等要求中）\n\n6. **应当**在确保轨道交通建设进度的前提下，力争同步规划、同步实施。（来源：文档1）\n\n以上内容均来源于文档1。",
+              "ref_answer": "在完成土地储备形成“净地”后，可以协议方式，将轨道交通场站综合用地使用权出让给综合开发主体。轨道交通场站综合用地使用权，可以协议方式出让给综合开发主体。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 57,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063395",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.5714,
+              "relevance": 0.5128,
+              "rouge_l": 0.2442,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《财政部关于做好政府采购信息公开工作的通知》主要适用于哪些活动、主体或事项？",
+              "answer": "《财政部关于做好政府采购信息公开工作的通知》（财库[2015]135号）主要适用于以下活动、主体或事项：\n\n1. **活动**：政府采购全过程，包括采购预算、采购过程及采购结果等。\n2. **主体**：\n   - 采购人；\n   - 采购代理机构；\n   - 财政部门；\n   - 集中采购机构；\n   - 供应商；\n   - 评审专家。\n3. **事项**：\n   - 采购项目信息（如招标公告、资格预审公告、中标成交结果等）；\n   - 监管处罚信息（如投诉处理决定、监督检查结果、违法失信行为记录等）；\n   - 政府购买公共服务项目；\n   - 单一来源采购公示；\n   - 采购合同；\n   - 采购文件；\n   - 更正事项；\n   - 项目终止公告。\n\n这些内容均需按照规定进行信息公开。  \n\n来源：【文档1】财政部关于做好政府采购信息公开工作的通知（财库[2015]135号）",
+              "ref_answer": "1．采购项目信息，包括采购项目公告、采购文件、采购项目预算金额、采购结果等信息，由采购人或者其委托的采购代理机构负责公开； 2．监管处罚信息，包括财政部门作出的投诉、监督检查等处理决定，对集中采购机构的考核结果，以及违法失信行为记录等信息，由财政部门负责公开； 3．法律、法规和规章规定应当公开的其他政府采购信息，由相关主体依法公开。中央预算单位的政府采购信息应当在财政部指定的媒体上公开，地方预算单位的政府采购信息应当在省级（含计划单列市，下同）财政部门指定的媒体上公开。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 51,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063448",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.9,
+              "relevance": 0.8356,
+              "rouge_l": 0.2429,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《最高人民法院关于审理建设工程施工合同纠纷案件适用法律问题的解释(一)》对违法违规、法律责任或追责有何表述？",
+              "answer": "《最高人民法院关于审理建设工程施工合同纠纷案件适用法律问题的解释（一）》对违法违规行为及法律责任有以下表述：\n\n1. **承包人未取得建筑业企业资质或者超越资质等级**，以及**没有资质的实际施工人借用有资质的建筑施工企业名义**签订的建设工程施工合同，应当认定无效（见文档1第一条）。\n\n2. **承包人因转包、违法分包**建设工程与他人签订的建设工程施工合同，应当认定无效（见文档1第一条）。\n\n3. **缺乏资质的单位或者个人借用有资质的建筑施工企业名义签订建设工程施工合同**，发包人请求出借方与借用方对建设工程质量不合格等因出借资质造成的损失承担连带赔偿责任的，人民法院应予支持（见文档1第七条）。\n\n4. **发包人具有下列情形之一，造成建设工程质量缺陷**，应当承担过错责任：\n   - 提供的设计有缺陷；\n   - 提供或者指定购买的建筑材料、建筑构配件、设备不符合强制性标准；\n   - 直接指定分包人分包专业工程（见文档1第十三条）。\n\n5. **因承包人的原因造成建设工程质量不符合约定**，承包人拒绝修理、返工或者改建，发包人请求减少支付工程价款的，人民法院应予支持（见文档1第十二条）。\n\n6. **发包人将依法不属于必须招标的建设工程进行招标后，与承包人另行订立的建设工程施工合同背离中标合同的实质性内容**，当事人请求以中标合同作为结算建设工程价款依据的，人民法院应予支持（见文档1第二十三条）。\n\n7. **承包人应当在合理期限内行使建设工程价款优先受偿权**，但最长不得超过十八个月，自发包人应当给付建设工程价款之日起算（见文档1第四十一条）。\n\n8. **发包人与承包人约定放弃或者限制建设工程价款优先受偿权**，损害建筑工人利益的，发包人根据该约定主张承包人不享有建设工程价款优先受偿权的，人民法院不予支持（见文档1第四十二条）。\n\n以上内容均来源于《最高人民法院关于审理建设工程施工合同纠纷案件适用法律问题的解释（一）》（文档1）。",
+              "ref_answer": "第二十一条 当事人约定，发包人收到竣工结算文件后，在约定期限内不予答复，视为认可竣工结算文件的，按照约定处理。承包人请求按照竣工结算文件结算工程价款的，人民法院应予支持。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 46,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063221",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 1.0,
+              "relevance": 0.7212,
+              "rouge_l": 0.0999,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "请根据《网络拍卖规程》说明一项带列举（如「（一）（二）」）的制度要求。",
+              "answer": "根据《网络拍卖规程》中的制度要求，网络拍卖应有完善的规章制度，具体包括以下内容：  \n（一）拍卖主体资格审核制度；  \n（二）公告发布制度；  \n（三）网络拍卖规则；  \n（四）保密制度；  \n（五）数据安全管理制度；  \n（六）信息披露制度；  \n（七）信用评价制度。  \n\n来源：GB/T 32674—2016《网络拍卖规程》5.4条。",
+              "ref_answer": "8网络拍卖档案 8.1形式 网络拍卖档案可以电子数据形式保存。拍卖人应妥善保管网络拍卖档案，保管期限自委托拍卖合同终止之日起计算，不得少于五年。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 29,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063380",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 1.0,
+              "relevance": 0.4478,
+              "rouge_l": 0.1653,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "结合《财政部关于印发《政府采购评审专家管理办法》的通知》全文要点，实施或执行时宜关注哪些合规事项？",
+              "answer": "实施或执行《财政部关于印发〈政府采购评审专家管理办法〉的通知》时，宜关注以下合规事项：\n\n1. **选聘与解聘**：评审专家应符合法定条件（如职业道德、专业水平、年龄等），并按程序申请和审核。对于不符合条件或存在不良行为的专家，应及时解聘。\n\n2. **抽取与使用**：采购人或代理机构需从财政部门设立的专家库中随机抽取评审专家。在特定情况下（如技术复杂项目）可自行选定专家，但需优先选择本单位以外的专家。\n\n3. **回避制度**：评审专家若与供应商存在利害关系，应当主动回避；采购人或代理机构发现此类情况也应要求其回避。\n\n4. **评审纪律**：评审专家需严格遵守评审工作纪律，独立、客观、公正地进行评审，并对评审意见承担责任。\n\n5. **保密义务**：评审专家名单在评审结果公告前应保密，且不得泄露评审文件、评审情况及商业秘密。\n\n6. **劳务报酬与差旅费**：评审专家的劳务报酬由采购人或集中采购机构支付，异地评审产生的差旅费用可凭据报销。\n\n7. **监督管理**：财政部门应对评审专家进行监督，对违规行为依法给予警告、罚款甚至禁止参与评审活动等处理。\n\n8. **信用管理**：评审专家需在政府采购信用评价系统中记录履职情况，不良行为将被记录并影响后续抽取概率。\n\n9. **法律责任**：违反相关规定的评审专家可能面临行政处罚、刑事责任，以及民事赔偿责任。\n\n以上要点均依据《政府采购评审专家管理办法》（财库〔2016〕198号）制定。",
+              "ref_answer": "采购，以及异地评审的项目外，采购人或者采购代理机构抽取评审专家的开始时间原则上不得早于评审活动开始前 2个工作日。第十五条 采购人或者采购代理机构应当在评审活动开始前宣布评审工作纪律，并将记载评审工作纪律的书面文件作为采购文件一并存档。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 21,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063427",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 1.0,
+              "relevance": 0.6211,
+              "rouge_l": 0.1475,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《住房和城乡建设部等部门关于加快推进房屋建筑和市政基础设施工程实行工程担保制度的指导意见》何时起施行？文本中还载明了哪些生效或修订信息？",
+              "answer": "《住房和城乡建设部等部门关于加快推进房屋建筑和市政基础设施工程实行工程担保制度的指导意见》（建市〔2019〕68号）自发布之日起施行。文中未提及具体的生效或修订信息。",
+              "ref_answer": "当前建筑市场存在着工程防风险能力不强，履约纠纷频发，工程欠款、欠薪屡禁不止等问题，亟需通过完善工程担保应用机制加以解决。加快推行银行保函制度，在有条件的地区推行工程担保公司保函和工程保证保险。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 112,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063491",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.5,
+              "relevance": 0.7576,
+              "rouge_l": 0.1564,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "篮球比赛第四节最后两分钟暂停规则与 FIBA 有何不同？",
+              "answer": "参考文档中未包含相关信息。",
+              "ref_answer": "",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 18,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063430",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 1.0,
+              "relevance": 0.0,
+              "rouge_l": null,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《电子招标投标办法》对期限、时间或期间有哪些规定？",
+              "answer": "《电子招标投标办法》对期限、时间或期间的规定如下：\n\n1. **电子开标时间**：电子开标应当按照招标文件确定的时间，在电子招标投标交易平台上公开进行，所有投标人均应当准时在线参加开标。（第三十条）\n\n2. **投标截止时间**：\n   - 投标人应当在投标截止时间前完成投标文件的传输递交，并可以补充、修改或者撤回投标文件。投标截止时间前未完成投标文件传输的，视为撤回投标文件。（第二十七条）\n   - 投标截止时间后送达的投标文件，电子招标投标交易平台应当拒收。（第二十七条）\n\n3. **解密时间**：开标时，电子招标投标交易平台自动提取所有投标文件，提示招标人和投标人按招标文件规定方式按时在线解密。（第三十条）\n\n4. **解密失败的补救方案**：招标人可以在招标文件中明确投标文件解密失败的补救方案，投标文件应按照招标文件的要求作出响应。（第三十一条）\n\n5. **信息公布时间**：电子招标投标交易平台应当依法及时公布主要信息，包括招标项目名称、内容范围、规模、资金来源和主要技术要求等。（第四十一条）\n\n6. **数据电文存档时间**：招标投标活动中的相关数据电文应当按照《中华人民共和国电子签名法》和招标文件的要求进行电子签名并进行电子存档。（第四十条）\n\n以上规定均来源于《电子招标投标办法》。",
+              "ref_answer": "第四十二条 各级人民政府有关部门应当按照《中华人民共和国政府信息公开条例》等规定，在本部门网站及时公布并允许下载下列信息： （一）有关法律法规规章及规范性文件； （二）取得相关工程、服务资质证书或货物生产、经营许可证的单位名称、营业范围及年检情况； （三）取得有关职称、职业资格的从业人员的姓名、电子证书编号； （四）对有关违法行为作出的行政处理决定和招标投标活动的投诉处理情况； （五）依法公开的工商、税务、海关、金融等相关信息。第四十四条 电子招标投标公共服务平台应当按照本办法和技术规范规定，具备下列主要功能： （一）链接各级人民政府及其部门网站，收集、整合和发布有关法律法规规章及规范性文件、行政许可、行政处理决定、市场监管和服务的相关信息； （二）连接电子招标投标交易平台、国家规定的公告媒介，交换、整合和发布本办法第四十一条规定的信息； （三）连接依法设立的评标专家库，实现专家资源共享； （四）支持不同电子认证服务机构数字证书…",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 87,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063279",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 1.0,
+              "relevance": 0.766,
+              "rouge_l": 0.1595,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "请根据《农村土地承包合同管理办法》说明一项带列举（如「（一）（二）」）的制度要求。",
+              "answer": "根据《农村土地承包合同管理办法》第三章第十三条，承包合同变更的情形包括以下内容：  \n（一）承包方依法分立或者合并的；  \n（二）发包方依法调整承包地的；  \n（三）承包方自愿交回部分承包地的；  \n（四）土地承包经营权互换的；  \n（五）土地承包经营权部分转让的；  \n（六）承包地被部分征收的；  \n（七）法律、法规和规章规定的其他情形。",
+              "ref_answer": "承包方自愿交回承包地的，应当提前半年以书面形式通知发包方。第十 九 条 为了方便耕种或者各自需要，承包方之间可以互换属于同一集体经济组织的不同承包地块的土地承包经营权。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 7,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8068398",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 1.0,
+              "relevance": 0.443,
+              "rouge_l": 0.2118,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《农村土地承包合同管理办法》主要适用于哪些活动、主体或事项？",
+              "answer": "《农村土地承包合同管理办法》主要适用于农村土地承包合同的管理活动，包括承包合同的订立、变更和终止等事项。其适用主体包括发包方和承包方，以及相关的政府主管部门，如县级以上地方人民政府农业农村主管（农村经营管理）部门、乡（镇）人民政府等。该办法还适用于农村土地承包经营权调查及相关档案和数据管理工作。  \n\n依据：【文档1】《农村土地承包合同管理办法》第一章总则。",
+              "ref_answer": "承包方承包土地后，享有土地承包经营权，可以自己经营，也可以保留土地承包权，流转其承包地的土地经营权，由他人经营。第六条 农业农村部负责全国农村土地承包合同管理的指导。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 7,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8068398",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 1.0,
+              "relevance": 0.6667,
+              "rouge_l": 0.2433,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《财政部关于印发《政务信息系统政府采购管理暂行办法》的通知》主要适用于哪些活动、主体或事项？",
+              "answer": "《财政部关于印发〈政务信息系统政府采购管理暂行办法〉的通知》主要适用于政务信息系统的政府采购活动，具体包括由政府投资建设、政府和社会企业联合建设、政府向社会购买服务或需要政府运行维护的，用于支撑政务部门履行管理和服务职能的各类信息系统。适用主体包括中共中央、全国人大、国务院、全国政协、最高法院、最高检察院及中央和国家机关各部门，各级地方党委、人大、政府、政协、法院、检察院及其直属各部门（单位）。  \n\n依据：文档1（财库〔2017〕210号）第二条、第三条。",
+              "ref_answer": "第三条 政务信息系统政府采购工作由各相关政务部门（以下简称采购人）负责统一规划和具体实施，各级财政部门依法履行政府采购监管职责。第四条 采购人应当按照可行性研究报告、初步设计报告、预算审批时核准的内容和实际工作需要确定政务信息系统采购需求（以下简称采购需求）并组织采购。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 20,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063428",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 1.0,
+              "relevance": 0.6629,
+              "rouge_l": 0.1803,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《财政部关于印发《国有资产评估项目备案管理办法》的通知》对违法违规、法律责任或追责有何表述？",
+              "answer": "参考文档中未包含相关信息。",
+              "ref_answer": "第十一条 省级财政部门、集团公司或有关部门可以根据本办法制定补充规定。第十二条 本办法自发布之日起施行。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 45,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063291",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.0,
+              "relevance": 0.0,
+              "rouge_l": 0.0615,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《司法部关于印发《招标投标公证程序细则》的通知》何时起施行？文本中还载明了哪些生效或修订信息？",
+              "answer": "《司法部关于印发〈招标投标公证程序细则〉的通知》自下发之日起施行。文中未载明其他生效或修订信息。  \n\n（来源：文档1）",
+              "ref_answer": "第二十六条 公证处应在公证员宣读公证词后的七日内出具公证书。第二十七条 其他招标投标公证，参照本细则办理。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 48,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063499",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.3333,
+              "relevance": 0.5495,
+              "rouge_l": 0.1593,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《中华人民共和国农村土地承包法》对期限、时间或期间有哪些规定？",
+              "answer": "《中华人民共和国农村土地承包法》对期限、时间或期间的规定如下：\n\n1. **耕地的承包期为三十年**，届满后可再延长三十年。\n2. **草地的承包期为三十年至五十年**，届满后依照耕地的规定相应延长。\n3. **林地的承包期为三十年至七十年**，届满后依照耕地和草地的规定相应延长。\n4. **土地经营权流转期限不得超过承包期的剩余期限**。\n5. **土地经营权流转期限为五年以上的，当事人可以向登记机构申请土地经营权登记**。\n\n以上规定来源于《中华人民共和国农村土地承包法》第二十一条、第三十八条和第四十一条。",
+              "ref_answer": "员会第七次会议《关于修改〈中华人民共和国农村土地承包法〉的决定》第二次修正） 中华人民共和国农村土地承包法(2018修正) 目 录 第一章 总 则 第二章 家庭承包 第一节 发包方和承包方的权利和义务 第二节 承包的原则和程序 第三节 承包期限和承包合同 第四节 土地承包经营权的保护和互换、转让 第五节 土地经营权 第三章 其他方式的承包 第四章 争议的解决和法律责任 第五章 附 则 第一章 总 则 第一条 为了巩固和完善以家庭承包经营为基础、统分结合的双层经营体制，保持农村土地承包关系稳定并长久不变，维护农村土地承包经营当事人的合法权益，促进农业、农村经济发展和农村社会和谐稳定，根据宪法，制定本法。第二条 本法所称农村土地，是指农民集体所有和国家所有依法由农民集体使用的耕地、林地、草地，以及其他依法用于农业的土地。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 104,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063159",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 1.0,
+              "relevance": 0.8136,
+              "rouge_l": 0.2061,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《关于调整网络安全专用产品安全管理有关事项的公告》对期限、时间或期间有哪些规定？",
+              "answer": "《关于调整网络安全专用产品安全管理有关事项的公告》中规定，自**2023年7月1日起**，列入《网络关键设备和网络安全专用产品目录》的网络安全专用产品应当按照相关国家标准的强制性要求，由具备资格的机构安全认证合格或者安全检测符合要求后，方可销售或者提供。同时，自该日期起停止颁发《计算机信息系统安全专用产品销售许可证》，并停止执行相关公告和通知。  \n\n这些规定均以**2023年7月1日**为时间节点。  \n\n来源：文档1",
+              "ref_answer": "委员会统一公布和更新符合要求的网络关键设备和网络安全专用产品清单，供社会查询和使用。国家互联网信息办公室 工业和信息化部 公安部 财政部 国家认证认可监督管理委员会 2023年4月12日。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 6,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8068399",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.75,
+              "relevance": 0.6579,
+              "rouge_l": 0.2222,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "结合《民航局机场司关于印发《民航专业工程建设项目招标投标管理办法》的通知》全文要点，实施或执行时宜关注哪些合规事项？",
+              "answer": "根据《民航局机场司关于印发《民航专业工程建设项目招标投标管理办法》的通知》全文要点，实施或执行时宜关注以下合规事项：\n\n1. **遵循法律与规章**：所有民航专业工程建设项目招标投标活动必须严格遵守《中华人民共和国招标投标法》、《中华人民共和国招标投标法实施条例》等相关法律法规及规章。\n\n2. **适用范围明确**：本办法适用于民航专业工程建设项目的招标投标管理，但不包括机电产品的国际招标投标。\n\n3. **项目法人责任**：项目法人不得以任何形式规避民航管理部门的监管，否则将被责令改正。\n\n4. **招标程序规范**：\n   - 招标人需具备合法资格，并按照国家发改委的规定进行审批、核准。\n   - 招标文件和资格预审文件需符合标准格式要求。\n   - 招标方案需报民航地区管理局备案，确保流程合规。\n\n5. **资格审查与投标管理**：\n   - 资格预审公告需在指定媒介发布，且内容一致。\n   - 投标人需满足资格条件，不得存在利益冲突或违规联合体行为。\n\n6. **评标与定标**：\n   - 评标委员会应由不少于五人的单数组成，其中三分之二为随机抽取的专家。\n   - 评标过程需保密，评标专家需独立评审，不得受到非法干预。\n   - 评标报告需详细记录评标过程，并由全体成员签字确认。\n\n7. **中标与合同签订**：\n   - 中标候选人公示期不得少于3日，公示期间无异议后方可确定中标人。\n   - 招标人与中标人需签订书面合同，合同内容应与招标文件和投标文件一致。\n\n8. **监督管理**：\n   - 民航地区管理局负责对招标投标活动进行监督管理，依法查处违法违规行为。\n   - 招标人需妥善保存相关文件，以备核查。\n\n9. **信用管理**：\n   - 招标人、投标人等需通过“信用中国”网站查询失信被执行人信息，并采取相应措施。\n\n10. **信息公开与透明**：招标公告、资格预审公告、评标结果等信息需在指定媒体上公开，确保过程透明。\n\n以上事项是依据《民航专业工程建设项目招标投标管理办法》的核心内容整理而成，旨在确保招标投标活动的合法性、公正",
+              "ref_answer": "不得与评标无关的人员进行接触。第四十五条 评标委员会成员应当遵守地方交易市场的有关规定。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 115,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063488",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.96,
+              "relevance": 0.8818,
+              "rouge_l": 0.047,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《国务院国有资产监督管理委员会关于印发《国家出资企业产权登记管理工作指引》的通知》对违法违规、法律责任或追责有何表述？",
+              "answer": "参考文档中未包含相关信息。",
+              "ref_answer": "溯改正的，应当分析原因、明确责任、完善制度、加强管理。第十三条 国有资产监督管理机构向国家出资企业下发限期整改通知书应当以书面形式，内容应当包括整改事项、要求和期限等。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 41,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063308",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.0,
+              "relevance": 0.0,
+              "rouge_l": 0.0412,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "结合《国家发展改革委、工业和信息化部、住房城乡建设部、交通运输部、水利部、商务部、国家新闻出版广电总局、国家铁路局、中国民用航空局关于印发《标准设备采购招标文件》等五个标准招标文件的通知》全文要点，实施或执行时宜关注哪些合规事项？",
+              "answer": "实施或执行《标准设备采购招标文件》等五个标准招标文件时，宜关注以下合规事项：\n\n1. **适用范围**：确保项目属于依法必须招标的与工程建设有关的设备、材料等货物项目和勘察、设计、监理等服务项目。机电产品国际招标项目应使用商务部编制的机电产品国际招标标准文本。\n\n2. **引用内容**：不加修改地引用《标准文件》中的“投标人须知”（前附表和其他附表除外）、“评标办法”（前附表除外）和“通用合同条款”。\n\n3. **补充规定**：行业主管部门可根据本行业特点和管理需要，对相关文件中的“专用合同条款”“供货要求”“发包人要求”“委托人要求”作出具体规定，但不得与“通用合同条款”相抵触。\n\n4. **招标人可补充内容**：\n   - “投标人须知前附表”用于明确正文未尽事宜，不得与正文内容相抵触。\n   - “评标办法前附表”应详细列明全部审查或评审因素、标准，未列明的因素和标准不得作为评标依据。\n   - 在“专用合同条款”中可对“通用合同条款”进行补充、细化和修改，但不得违反法律、行政法规的强制性规定及公平、公正原则。\n\n5. **实施时间**：自2018年1月1日起实施。\n\n6. **解释与修改**：如需对《标准文件》不加修改地引用的内容作出解释或修改，由国家发展改革委会同国务院有关部门作出，具有同等效力。\n\n7. **经验反馈**：各地及部门应及时总结实施经验和问题，并向上级主管部门报告。\n\n以上要点均来自《国家发展改革委、工业和信息化部、住房城乡建设部、交通运输部、水利部、商务部、国家新闻出版广电总局、国家铁路局、中国民用航空局关于印发《标准设备采购招标文件》等五个标准招标文件的通知》（发改法规[2017]1606号）。",
+              "ref_answer": "一、适用范围 本《标准文件》适用于依法必须招标的与工程建设有关的设备、材料等货物项目和勘察、设计、监理等服务项目。机电产品国际招标项目，应当使用商务部编制的机电产品国际招标标准文本（中英文）。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 86,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063373",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 1.0,
+              "relevance": 0.8585,
+              "rouge_l": 0.2073,
+              "refusal_markers_present": false
+            }
+          ],
+          "sampling": {
+            "full_n": 1200,
+            "used_n": 20,
+            "subsampled": true,
+            "seed": 42
+          }
+        },
+        "elapsed_s": 77.52
+      },
+      "fewshot": {
+        "metrics": {
+          "faithfulness_avg": 0.5541,
+          "relevance_avg": 0.6114,
+          "rouge_l_avg": 0.1672,
+          "n_samples": 20,
+          "details": [
+            {
+              "question": "篮球比赛第四节最后两分钟暂停规则与 FIBA 有何不同？",
+              "answer": "参考文档中未包含有关篮球比赛第四节最后两分钟暂停规则与 FIBA 的差异信息。",
+              "ref_answer": "",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 23,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063425",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.0,
+              "relevance": 0.8113,
+              "rouge_l": null,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《关于调整网络安全专用产品安全管理有关事项的公告》主要适用于哪些活动、主体或事项？",
+              "answer": "《关于调整网络安全专用产品安全管理有关事项的公告》主要适用于以下活动、主体或事项：  \n1. 列入《网络关键设备和网络安全专用产品目录》的网络安全专用产品的销售或提供活动；  \n2. 从事网络安全专用产品安全认证或安全检测的机构；  \n3. 政府采购中涉及网络安全专用产品的相关事项。  \n\n（来源：文档1）",
+              "ref_answer": "键设备和网络安全专用产品目录》、《承担网络关键设备和网络安全专用产品安全认证和安全检测任务机构名录》。二、自2023年7月1日起，停止颁发《计算机信息系统安全专用产品销售许可证》（简称销售许可证），产品生产者无需申领。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 6,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8068399",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.8,
+              "relevance": 0.8831,
+              "rouge_l": 0.3422,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《关于推进本市轨道交通场站及周边土地综合开发利用的实施意见》对当事人有哪些程序性或行为上的要求（含「应当」「不得」等）？",
+              "answer": "根据【文档1】，对当事人有以下程序性或行为上的要求：\n\n1. **应当**：  \n   - 轨道交通场站及周边土地综合开发利用应体现公共交通导向（TOD）模式，加强区域研究评估，以场站用地为基础，适当扩大范围确定规划编制范围。  \n   - 综合开发主体以自主开发为主，土地使用权不得转让，不得以改变土地使用权人的出资比例、股权结构等方式变更土地使用权。  \n   - 对既有轨道交通场站综合建设用地，所在区政府在充分做好相关风险评估的前提下，可收回已划拨供应的轨道交通市政设施用地。  \n\n2. **不得**：  \n   - 土地使用权不得转让。  \n   - 不得以改变土地使用权人的出资比例、股权结构等方式变更土地使用权。  \n\n（来源：文档1）",
+              "ref_answer": "在完成土地储备形成“净地”后，可以协议方式，将轨道交通场站综合用地使用权出让给综合开发主体。轨道交通场站综合用地使用权，可以协议方式出让给综合开发主体。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 57,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063395",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.5556,
+              "relevance": 0.4872,
+              "rouge_l": 0.1791,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《财政部关于做好政府采购信息公开工作的通知》主要适用于哪些活动、主体或事项？",
+              "answer": "《财政部关于做好政府采购信息公开工作的通知》主要适用于政府采购活动中的各类主体和事项，包括采购人、采购代理机构、财政部门、供应商、评审专家等。具体适用的活动和事项包括政府采购项目的公告、采购文件、预算金额、中标成交结果、采购合同、单一来源采购公示、项目终止公告以及政府购买公共服务项目的相关信息等。这些活动和事项均需按照规定进行信息公开。来源：文档1",
+              "ref_answer": "1．采购项目信息，包括采购项目公告、采购文件、采购项目预算金额、采购结果等信息，由采购人或者其委托的采购代理机构负责公开； 2．监管处罚信息，包括财政部门作出的投诉、监督检查等处理决定，对集中采购机构的考核结果，以及违法失信行为记录等信息，由财政部门负责公开； 3．法律、法规和规章规定应当公开的其他政府采购信息，由相关主体依法公开。中央预算单位的政府采购信息应当在财政部指定的媒体上公开，地方预算单位的政府采购信息应当在省级（含计划单列市，下同）财政部门指定的媒体上公开。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 51,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063448",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.75,
+              "relevance": 0.7671,
+              "rouge_l": 0.2282,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《最高人民法院关于审理建设工程施工合同纠纷案件适用法律问题的解释(一)》对违法违规、法律责任或追责有何表述？",
+              "answer": "《最高人民法院关于审理建设工程施工合同纠纷案件适用法律问题的解释（一）》对违法违规、法律责任或追责有以下表述：\n\n1. 承包人未取得建筑业企业资质或者超越资质等级的，建设工程施工合同无效。若因承包人原因造成工程质量不符合约定，承包人拒绝修理、返工或者改建，发包人请求减少支付工程价款的，人民法院应予支持。（来源：文档1）\n\n2. 缺乏资质的单位或者个人借用有资质的建筑施工企业名义签订建设工程施工合同，发包人请求出借方与借用方对建设工程质量不合格等因出借资质造成的损失承担连带赔偿责任的，人民法院应予支持。（来源：文档1）\n\n3. 发包人具有下列情形之一，造成建设工程质量缺陷，应当承担过错责任：提供的设计有缺陷；提供或者指定购买的建筑材料、建筑构配件、设备不符合强制性标准；直接指定分包人分包专业工程。（来源：文档1）\n\n4. 因保修人未及时履行保修义务，导致建筑物毁损或者造成人身损害、财产损失的，保修人应当承担赔偿责任。保修人与建筑物所有人或者发包人对建筑物毁损均有过错的，各自承担相应的责任。（来源：文档1）\n\n5. 发包人与承包人约定放弃或者限制建设工程价款优先受偿权，损害建筑工人利益，发包人根据该约定主张承包人不享有建设工程价款优先受偿权的，人民法院不予支持。（来源：文档1）\n\n6. 实际施工人以转包人、违法分包人为被告起诉的，人民法院应当依法受理。实际施工人以发包人为被告主张权利的，人民法院应当追加转包人或者违法分包人为本案第三人，在查明发包人欠付转包人或者违法分包人建设工程价款的数额后，判决发包人在欠付建设工程价款范围内对实际施工人承担责任。（来源：文档1）",
+              "ref_answer": "第二十一条 当事人约定，发包人收到竣工结算文件后，在约定期限内不予答复，视为认可竣工结算文件的，按照约定处理。承包人请求按照竣工结算文件结算工程价款的，人民法院应予支持。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 46,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063221",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.625,
+              "relevance": 0.8462,
+              "rouge_l": 0.0979,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "请根据《网络拍卖规程》说明一项带列举（如「（一）（二）」）的制度要求。",
+              "answer": "根据【文档1】，网络拍卖应有完善的规章制度，包括但不限于以下制度要求：  \n（一）拍卖主体资格审核制度；  \n（二）公告发布制度；  \n（三）网络拍卖规则；  \n（四）保密制度；  \n（五）数据安全管理制度；  \n（六）信息披露制度；  \n（七）信用评价制度。  \n\n（来源：文档1）",
+              "ref_answer": "8网络拍卖档案 8.1形式 网络拍卖档案可以电子数据形式保存。拍卖人应妥善保管网络拍卖档案，保管期限自委托拍卖合同终止之日起计算，不得少于五年。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 29,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063380",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.8889,
+              "relevance": 0.2836,
+              "rouge_l": 0.1495,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "结合《财政部关于印发《政府采购评审专家管理办法》的通知》全文要点，实施或执行时宜关注哪些合规事项？",
+              "answer": "根据《财政部关于印发〈政府采购评审专家管理办法〉的通知》全文要点，实施或执行时宜关注以下合规事项：\n\n1. **评审专家选聘与解聘**：评审专家应符合特定条件（如职业道德、专业背景等），并经省级以上人民政府财政部门审核选聘。对于不符合条件或存在不良行为的专家，应及时解聘。\n\n2. **评审专家库管理**：评审专家库实行统一标准、管用分离、随机抽取的原则。各级财政部门需依法履行监督管理职责，确保专家库的动态管理和互联互通。\n\n3. **评审专家抽取与使用**：采购人或采购代理机构应从评审专家库中随机抽取专家，确保评审过程的公正性。技术复杂、专业性强的项目可经批准后自行选定专家，但应优先选择本单位以外的专家。\n\n4. **回避制度**：评审专家与供应商存在利害关系时应主动回避，以保障评审活动的公平性和公正性。\n\n5. **评审纪律与法律责任**：评审专家需严格遵守评审工作纪律，独立评审，并对评审意见承担法律责任。违反规定者将面临警告、罚款甚至刑事责任。\n\n6. **劳务报酬与差旅费**：评审专家的劳务报酬由采购人或集中采购机构支付，异地评审产生的费用可凭据报销。\n\n7. **信用记录与评价**：评审专家需在政府采购信用评价系统中记录履职情况，信用记录将影响其抽取概率。\n\n8. **监督管理与责任追究**：财政部门需加强对评审专家的监督管理，对违法违规行为进行追责；采购人和采购代理机构也需按规定报告问题。\n\n9. **信息公开与保密**：评审专家名单应在评审结果公告前保密，评审结束后需随中标、成交结果一并公告。\n\n10. **法律法规遵循**：所有评审活动应依据《中华人民共和国政府采购法》《中华人民共和国政府采购法实施条例》等相关法律法规执行。\n\n以上事项均来源于【文档1】。",
+              "ref_answer": "采购，以及异地评审的项目外，采购人或者采购代理机构抽取评审专家的开始时间原则上不得早于评审活动开始前 2个工作日。第十五条 采购人或者采购代理机构应当在评审活动开始前宣布评审工作纪律，并将记载评审工作纪律的书面文件作为采购文件一并存档。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 21,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063427",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.9375,
+              "relevance": 0.7684,
+              "rouge_l": 0.141,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《住房和城乡建设部等部门关于加快推进房屋建筑和市政基础设施工程实行工程担保制度的指导意见》何时起施行？文本中还载明了哪些生效或修订信息？",
+              "answer": "《住房和城乡建设部等部门关于加快推进房屋建筑和市政基础设施工程实行工程担保制度的指导意见》由中华人民共和国住房和城乡建设部等六部门联合发布，发布日期为2019年6月20日。根据文档内容，该文件自发布之日起施行。文中未提及具体的生效或修订信息。",
+              "ref_answer": "当前建筑市场存在着工程防风险能力不强，履约纠纷频发，工程欠款、欠薪屡禁不止等问题，亟需通过完善工程担保应用机制加以解决。加快推行银行保函制度，在有条件的地区推行工程担保公司保函和工程保证保险。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 112,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063491",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.3333,
+              "relevance": 0.7576,
+              "rouge_l": 0.1382,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "篮球比赛第四节最后两分钟暂停规则与 FIBA 有何不同？",
+              "answer": "参考文档中未包含有关篮球比赛第四节最后两分钟暂停规则与 FIBA 有何不同的信息。",
+              "ref_answer": "",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 18,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063430",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.0,
+              "relevance": 0.9623,
+              "rouge_l": null,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《电子招标投标办法》对期限、时间或期间有哪些规定？",
+              "answer": "《电子招标投标办法》对期限、时间或期间的规定包括：\n- 投标人应当在投标截止时间前完成投标文件的传输递交，并可以补充、修改或者撤回投标文件。投标截止时间前未完成投标文件传输的，视为撤回投标文件。投标截止时间后送达的投标文件，电子招标投标交易平台应当拒收。（来源：文档1）\n- 电子开标应当按照招标文件确定的时间，在电子招标投标交易平台上公开进行，所有投标人均应当准时在线参加开标。（来源：文档1）\n- 因投标人原因造成投标文件未解密的，视为撤销其投标文件；因投标人之外的原因造成投标文件未解密的，视为撤回其投标文件，投标人有权要求责任方赔偿因此遭受的直接损失。（来源：文档1）",
+              "ref_answer": "第四十二条 各级人民政府有关部门应当按照《中华人民共和国政府信息公开条例》等规定，在本部门网站及时公布并允许下载下列信息： （一）有关法律法规规章及规范性文件； （二）取得相关工程、服务资质证书或货物生产、经营许可证的单位名称、营业范围及年检情况； （三）取得有关职称、职业资格的从业人员的姓名、电子证书编号； （四）对有关违法行为作出的行政处理决定和招标投标活动的投诉处理情况； （五）依法公开的工商、税务、海关、金融等相关信息。第四十四条 电子招标投标公共服务平台应当按照本办法和技术规范规定，具备下列主要功能： （一）链接各级人民政府及其部门网站，收集、整合和发布有关法律法规规章及规范性文件、行政许可、行政处理决定、市场监管和服务的相关信息； （二）连接电子招标投标交易平台、国家规定的公告媒介，交换、整合和发布本办法第四十一条规定的信息； （三）连接依法设立的评标专家库，实现专家资源共享； （四）支持不同电子认证服务机构数字证书…",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 87,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063279",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.6667,
+              "relevance": 0.766,
+              "rouge_l": 0.1467,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "请根据《农村土地承包合同管理办法》说明一项带列举（如「（一）（二）」）的制度要求。",
+              "answer": "根据【文档1】，承包合同应当符合下列要求：  \n（一）文本规范；  \n（二）内容合法；  \n（三）双方当事人签名、盖章或者按指印；  \n（四）法律、法规和规章规定的其他要求。  \n（来源：文档1）",
+              "ref_answer": "承包方自愿交回承包地的，应当提前半年以书面形式通知发包方。第十 九 条 为了方便耕种或者各自需要，承包方之间可以互换属于同一集体经济组织的不同承包地块的土地承包经营权。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 7,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8068398",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.8333,
+              "relevance": 0.1899,
+              "rouge_l": 0.1319,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《农村土地承包合同管理办法》主要适用于哪些活动、主体或事项？",
+              "answer": "《农村土地承包合同管理办法》主要适用于农村土地承包合同的管理活动，包括承包合同的订立、变更和终止，以及土地承包经营权调查等事项。该办法适用于发包方和承包方，即农村集体经济组织和其成员，以及其他相关主体。来源：文档1",
+              "ref_answer": "承包方承包土地后，享有土地承包经营权，可以自己经营，也可以保留土地承包权，流转其承包地的土地经营权，由他人经营。第六条 农业农村部负责全国农村土地承包合同管理的指导。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 7,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8068398",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.6667,
+              "relevance": 0.6667,
+              "rouge_l": 0.2211,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《财政部关于印发《政务信息系统政府采购管理暂行办法》的通知》主要适用于哪些活动、主体或事项？",
+              "answer": "《财政部关于印发〈政务信息系统政府采购管理暂行办法〉的通知》主要适用于政务信息系统的政府采购活动，具体包括由政府投资建设、政府和社会企业联合建设、政府向社会购买服务或需要政府运行维护的，用于支撑政务部门履行管理和服务职能的各类信息系统及相关货物和服务的采购活动。适用主体包括中共中央、全国人大、国务院、全国政协、最高法院、最高检察院及中央和国家机关各部门，各级地方党委、人大、政府、政协、法院、检察院及其直属各部门（单位）。(来源：文档1)",
+              "ref_answer": "第三条 政务信息系统政府采购工作由各相关政务部门（以下简称采购人）负责统一规划和具体实施，各级财政部门依法履行政府采购监管职责。第四条 采购人应当按照可行性研究报告、初步设计报告、预算审批时核准的内容和实际工作需要确定政务信息系统采购需求（以下简称采购需求）并组织采购。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 20,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063428",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.6667,
+              "relevance": 0.6629,
+              "rouge_l": 0.1915,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《财政部关于印发《国有资产评估项目备案管理办法》的通知》对违法违规、法律责任或追责有何表述？",
+              "answer": "参考文档中未包含有关违法违规、法律责任或追责的相关信息。",
+              "ref_answer": "第十一条 省级财政部门、集团公司或有关部门可以根据本办法制定补充规定。第十二条 本办法自发布之日起施行。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 45,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063291",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.0,
+              "relevance": 0.236,
+              "rouge_l": 0.15,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "《司法部关于印发《招标投标公证程序细则》的通知》何时起施行？文本中还载明了哪些生效或修订信息？",
+              "answer": "《司法部关于印发〈招标投标公证程序细则〉的通知》自下发之日起施行。文档中未载明其他生效或修订信息。",
+              "ref_answer": "第二十六条 公证处应在公证员宣读公证词后的七日内出具公证书。第二十七条 其他招标投标公证，参照本细则办理。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 48,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063499",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.5,
+              "relevance": 0.5495,
+              "rouge_l": 0.1765,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《中华人民共和国农村土地承包法》对期限、时间或期间有哪些规定？",
+              "answer": "《中华人民共和国农村土地承包法》对期限、时间或期间的规定如下：\n\n1. **承包期限**：\n   - 耕地的承包期为三十年。草地的承包期为三十年至五十年。林地的承包期为三十年至七十年。\n   - 前款规定的耕地承包期届满后再延长三十年，草地、林地承包期届满后依照前款规定相应延长。（来源：文档1）\n\n2. **承包合同生效与取得经营权**：\n   - 承包合同自成立之日起生效。承包方自承包合同生效时取得土地承包经营权。（来源：文档1）\n\n3. **土地经营权流转期限**：\n   - 土地经营权流转期限不得超过承包期的剩余期限。（来源：文档1）\n\n4. **交回承包地的通知期限**：\n   - 承包方自愿交回承包地的，应当提前半年以书面形式通知发包方。（来源：文档1）\n\n5. **土地经营权登记**：\n   - 土地经营权流转期限为五年以上的，当事人可以向登记机构申请土地经营权登记。未经登记，不得对抗善意第三人。（来源：文档1）\n\n6. **土地经营权融资担保**：\n   - 担保物权自融资担保合同生效时设立。当事人可以向登记机构申请登记；未经登记，不得对抗善意第三人。（来源：文档1）\n\n以上内容均来源于【文档1】。",
+              "ref_answer": "员会第七次会议《关于修改〈中华人民共和国农村土地承包法〉的决定》第二次修正） 中华人民共和国农村土地承包法(2018修正) 目 录 第一章 总 则 第二章 家庭承包 第一节 发包方和承包方的权利和义务 第二节 承包的原则和程序 第三节 承包期限和承包合同 第四节 土地承包经营权的保护和互换、转让 第五节 土地经营权 第三章 其他方式的承包 第四章 争议的解决和法律责任 第五章 附 则 第一章 总 则 第一条 为了巩固和完善以家庭承包经营为基础、统分结合的双层经营体制，保持农村土地承包关系稳定并长久不变，维护农村土地承包经营当事人的合法权益，促进农业、农村经济发展和农村社会和谐稳定，根据宪法，制定本法。第二条 本法所称农村土地，是指农民集体所有和国家所有依法由农民集体使用的耕地、林地、草地，以及其他依法用于农业的土地。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 104,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063159",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.6923,
+              "relevance": 0.8136,
+              "rouge_l": 0.2075,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《关于调整网络安全专用产品安全管理有关事项的公告》对期限、时间或期间有哪些规定？",
+              "answer": "根据【文档1】，《关于调整网络安全专用产品安全管理有关事项的公告》中规定自2023年7月1日起实施相关管理措施。但文档中未明确提及具体的期限、时间或期间的规定。  \n\n参考文档中未包含有关期限、时间或期间的具体信息。",
+              "ref_answer": "委员会统一公布和更新符合要求的网络关键设备和网络安全专用产品清单，供社会查询和使用。国家互联网信息办公室 工业和信息化部 公安部 财政部 国家认证认可监督管理委员会 2023年4月12日。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 6,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8068399",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.3333,
+              "relevance": 0.7895,
+              "rouge_l": 0.2079,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "结合《民航局机场司关于印发《民航专业工程建设项目招标投标管理办法》的通知》全文要点，实施或执行时宜关注哪些合规事项？",
+              "answer": "根据【文档1】，实施或执行《民航专业工程建设项目招标投标管理办法》时，宜关注以下合规事项：\n\n1. **遵循法律与规章**：民航专业工程建设项目招标投标活动应严格遵守《中华人民共和国招标投标法》、《中华人民共和国招标投标法实施条例》等法律法规及相关规章。\n\n2. **适用范围明确**：本办法适用于民航专业工程建设项目的招标投标管理，但不包括机电产品的国际招标投标。\n\n3. **项目备案要求**：依法必须招标的项目应在发布资格预审公告、招标公告或发出投标邀请书前，将招标方案报民航地区管理局备案。\n\n4. **地方交易市场认定**：招标人应当在民航地区管理局认定的省级或市级地方交易市场进行资格审查、开标、评标等活动。\n\n5. **专家抽取与管理**：评标专家应当从专家库中随机抽取，且不得以任何方式指定或变相指定。对于特殊项目，可经批准后由招标人直接选择专家。\n\n6. **评标过程规范**：评标委员会成员需遵守保密原则，不得私下接触投标人，不得收受财物或其他好处，确保评标过程公正、透明。\n\n7. **失信被执行人管理**：招标人应当在招标文件中明确规定对失信被执行人的处理方法和评标标准，限制其投标活动。\n\n8. **合同签订与备案**：招标人和中标人应当依法签订书面合同，合同内容应与招标文件和中标人的投标文件一致，并在合同签订后5日内向中标人和未中标的投标人退还投标保证金及银行同期存款利息。\n\n9. **监督管理职责**：民航地区管理局负责辖区内招标投标活动的监督管理，依法查处违法违规行为。\n\n10. **信息公开与存档**：招标公告、资格预审文件、评标报告、中标通知书、合同等文件应妥善保存，以备核查。\n\n以上要点均来源于【文档1】。",
+              "ref_answer": "不得与评标无关的人员进行接触。第四十五条 评标委员会成员应当遵守地方交易市场的有关规定。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 115,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063488",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.9231,
+              "relevance": 0.5091,
+              "rouge_l": 0.0597,
+              "refusal_markers_present": false
+            },
+            {
+              "question": "《国务院国有资产监督管理委员会关于印发《国家出资企业产权登记管理工作指引》的通知》对违法违规、法律责任或追责有何表述？",
+              "answer": "参考文档中未包含有关违法违规、法律责任或追责的具体表述。",
+              "ref_answer": "溯改正的，应当分析原因、明确责任、完善制度、加强管理。第十三条 国有资产监督管理机构向国家出资企业下发限期整改通知书应当以书面形式，内容应当包括整改事项、要求和期限等。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 41,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063308",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.0,
+              "relevance": 0.1947,
+              "rouge_l": 0.0714,
+              "refusal_markers_present": true
+            },
+            {
+              "question": "结合《国家发展改革委、工业和信息化部、住房城乡建设部、交通运输部、水利部、商务部、国家新闻出版广电总局、国家铁路局、中国民用航空局关于印发《标准设备采购招标文件》等五个标准招标文件的通知》全文要点，实施或执行时宜关注哪些合规事项？",
+              "answer": "根据【文档1】，在实施或执行《标准设备采购招标文件》等五个标准招标文件时，宜关注以下合规事项：\n\n1. **适用范围**：确保所涉及的项目属于依法必须招标的与工程建设有关的设备、材料等货物项目和勘察、设计、监理等服务项目。\n\n2. **引用内容**：不加修改地引用《标准文件》中的“投标人须知”（投标人须知前附表和其他附表除外）、“评标办法”（评标办法前附表除外）以及“通用合同条款”。\n\n3. **行业主管部门补充规定**：允许国务院有关行业主管部门对相关文件中的“专用合同条款”、“供货要求”、“发包人要求”、“委托人要求”作出具体规定，但不得与“通用合同条款”相抵触。\n\n4. **招标人补充、细化和修改内容**：\n   - “投标人须知前附表”用于进一步明确“投标人须知”正文中的未尽事宜，不得与正文内容相抵触。\n   - “评标办法前附表”用于明确评标的方法、因素、标准和程序，需详细列明全部审查或评审因素和标准。\n   - 在“专用合同条款”中可对“通用合同条款”进行补充、细化和修改，但不得违反法律、行政法规的强制性规定及平等、自愿、公平和诚实信用原则。\n\n5. **实施时间与解释**：《标准文件》自2018年1月1日起实施，如需解释或修改，由国家发展改革委会同国务院有关部门进行，并具有同等效力。\n\n6. **报告经验与问题**：各地及各部门应认真组织落实《标准文件》，及时总结经验和发现问题，并向上级主管部门报告。\n\n来源：文档1",
+              "ref_answer": "一、适用范围 本《标准文件》适用于依法必须招标的与工程建设有关的设备、材料等货物项目和勘察、设计、监理等服务项目。机电产品国际招标项目，应当使用商务部编制的机电产品国际招标标准文本（中英文）。",
+              "context_source": "db",
+              "retrieval_meta": [
+                {
+                  "id": 86,
+                  "detail_url": "https://www.shggzy.com/gjzcfg/8063373",
+                  "truncated": false
+                }
+              ],
+              "faithfulness": 0.9091,
+              "relevance": 0.283,
+              "rouge_l": 0.1692,
+              "refusal_markers_present": false
+            }
+          ],
+          "sampling": {
+            "full_n": 1200,
+            "used_n": 20,
+            "subsampled": true,
+            "seed": 42
+          }
+        },
+        "elapsed_s": 67.22
+      }
+    }
+  }
+}

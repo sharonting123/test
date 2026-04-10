@@ -1,0 +1,38 @@
+# 可选：覆盖文件配置（勿提交 .env）
+# ZHEN_DB_URL=mysql+pymysql://USER:PASSWORD@HOST:3306/bidding?charset=utf8mb4
+#
+# 默认使用 config/mysql.local.json（已 .gitignore）生成连接串；
+# 模板见 config/mysql.example.json。
+#
+# 业务表：NL2SQL → shggzy_bid_result；RAG → shggzy_policy（body_text + detail_url）
+#
+# run_eval.py 会自动读取本文件（不覆盖已在 shell 里 export 的变量）。
+#
+# ── 推理（与 model_registry 一致）──────────────────────────────────────────
+# 未设置 USE_API 时，代码默认按 USE_API=0（本地 HuggingFace + CUDA，见 model_registry）。
+# 本文件若 export USE_API=1，则 Qwen/GLM 走百炼/智谱，不再用本机显卡算子（与 ZHEN_DEVICE 无关）。
+# 本地 GPU 评测：保持 USE_API=0；仅用云 API：改为 USE_API=1 并配置下方 KEY。
+export USE_API=0
+# export USE_API=1
+#
+# 百炼 Qwen（仅 USE_API=1 时需要）：pip install openai
+# export DASHSCOPE_API_KEY=sk-请替换
+# export ZHIPU_API_KEY=
+#
+# 本地 HF 评测（USE_API=0 时生效）：批大小，显存不足可改为 1 或 2
+export ZHEN_EVAL_BATCH_SIZE=4
+#
+# 注意：chatglm2-6b、yi-1.5-9b-chat、deepseek-v2-lite 在 USE_API=1 时仍走本地 HF，
+# 除非另设 USE_EAS=1 且在 config/eas_models.json 里为该 key 配 OpenAI 兼容网关。
+# USE_EAS 与 USE_API 同时开启时，eas_models.json 里出现的模型优先走 EAS。
+export CUDA_VISIBLE_DEVICES=0
+export ZHEN_DEVICE=cuda
+# export ZHEN_DEVICE=auto
+# export ZHEN_CUDA_FAST=1
+# export ZHEN_CUDNN_BENCHMARK=0
+#
+# DeepSeek-V2-Lite：默认全权重留 GPU（禁止 CPU offload，显著快于 disk_offload）；24GB 可配合 INT8
+export ZHEN_DEEPSEEK_FULL_GPU=1
+# export ZHEN_DEEPSEEK_INT8=1
+# 默认代码里对 CUDA 加载传 offload_buffers=True（有 disk 卸载时少占 GPU staging）；关闭：export ZHEN_DEEPSEEK_OFFLOAD_BUFFERS=0
+# 若 generate 仍报 DynamicCache 错：export ZHEN_DEEPSEEK_NO_KV_CACHE=1

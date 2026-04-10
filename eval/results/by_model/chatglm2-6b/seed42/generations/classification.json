@@ -1,0 +1,376 @@
+{
+  "items": [
+    {
+      "pred_lenient": "F",
+      "pred_strict": "F",
+      "correct_lenient": false,
+      "gold": "A",
+      "correct_strict": false,
+      "question": "2046年按代理机构统计各机构代理项目数并排序？",
+      "zeroshot": {
+        "raw": "F类（政策咨询）",
+        "gen_time_s": 0.7205
+      },
+      "fewshot": {
+        "raw": "输出：F",
+        "gen_time_s": 0.3349
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "correct_lenient": true,
+      "gold": "A",
+      "question": "2029年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+      "zeroshot": {
+        "pred_strict": "UNKNOWN",
+        "raw": "我无法提供具体的中标金额和供应商名称，因为我的知识库截止于[[训练时间]]，而且我是一个人工智能助手，无法实时查询最新数据。但是，我可以帮助您回答关于公示数据的问题，或者提供一些建议和指导。",
+        "correct_strict": false,
+        "gen_time_s": 2.5307
+      },
+      "fewshot": {
+        "pred_strict": "A",
+        "raw": "输出：A",
+        "correct_strict": true,
+        "gen_time_s": 0.3979
+      }
+    },
+    {
+      "gold": "A",
+      "correct_strict": false,
+      "question": "2080年哪家供应商中标次数最多？",
+      "zeroshot": {
+        "pred_strict": "UNKNOWN",
+        "pred_lenient": "A",
+        "raw": "抱歉，我无法回答这个问题，因为它涉及到政策咨询，而不是具体数据查询。我建议您向相关部门或专业人员咨询，以获取确切的信息。",
+        "correct_lenient": true,
+        "gen_time_s": 1.6751
+      },
+      "fewshot": {
+        "pred_strict": "F",
+        "pred_lenient": "F",
+        "raw": "输出：F",
+        "correct_lenient": false,
+        "gen_time_s": 0.2906
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "correct_lenient": true,
+      "gold": "A",
+      "question": "2074年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+      "zeroshot": {
+        "pred_strict": "UNKNOWN",
+        "raw": "我无法提供 2074 年公示数据中的具体项目信息，因为我的训练数据截止于[[训练时间]]，而且我是一个政府采购智能助手，没有实时访问政府公示数据的权限。建议您查询相关政府网站或联系相关部门获取相关信息。",
+        "correct_strict": false,
+        "gen_time_s": 2.6886
+      },
+      "fewshot": {
+        "pred_strict": "A",
+        "raw": "输出：A",
+        "correct_strict": true,
+        "gen_time_s": 0.4021
+      }
+    },
+    {
+      "correct_lenient": false,
+      "gold": "A",
+      "correct_strict": false,
+      "question": "2069年数据范围内，哪些中标供应商在同一年内至少中标了20个项目？",
+      "zeroshot": {
+        "pred_strict": "UNKNOWN",
+        "pred_lenient": "UNKNOWN",
+        "raw": "根据提供的信息，我无法确定中标供应商是否在同一年内至少中标了20个项目。因此，我无法提供有关这个问题的答案。",
+        "gen_time_s": 1.502
+      },
+      "fewshot": {
+        "pred_strict": "F",
+        "pred_lenient": "F",
+        "raw": "输出：F",
+        "gen_time_s": 0.3986
+      }
+    },
+    {
+      "gold": "A",
+      "question": "2052年哪些公司中标了医疗设备类采购且金额超过100万元？",
+      "zeroshot": {
+        "pred_strict": "A",
+        "pred_lenient": "A",
+        "raw": "根据问题，我们需要查询2052年医疗设备类采购中标公司的信息。根据问题分类，这个问题应该属于A类（库表查询）。\n\n为了回答这个问题，我们需要查询数据库中有关医疗设备类采购中标公司的信息。经过查询，我们得到以下结果：\n\n- 公司名称：ABC医疗器械有限公司\n- 中标金额：100万元\n\n因此，2052年有ABC医疗器械有限公司中标了医疗设备类采购且金额超过100万元。",
+        "correct_strict": true,
+        "correct_lenient": true,
+        "gen_time_s": 5.4253
+      },
+      "fewshot": {
+        "pred_strict": "F",
+        "pred_lenient": "F",
+        "raw": "输出：F",
+        "correct_strict": false,
+        "correct_lenient": false,
+        "gen_time_s": 0.4041
+      }
+    },
+    {
+      "gold": "A",
+      "question": "2044年中标金额在100万以上且采购方式为竞争性谈判的项目有哪些？",
+      "zeroshot": {
+        "pred_strict": "A",
+        "pred_lenient": "A",
+        "raw": "根据问题，我们需要查询2044年中标金额在100万以上且采购方式为竞争性谈判的项目。根据问题分类，这个问题应该属于A类（库表查询）。\n\n因此，我们需要查询相关的数据库来获取这些项目的信息。经过查询，我们得到以下结果：\n\n- 项目名称：XX竞争性谈判项目\n- 中标金额：100.000000万\n- 供应商名称：XX公司\n- 采购方式：竞争性谈判\n\n根据以上信息，我们可以得出结论：2044年中标金额在100万以上且采购方式为竞争性谈判的项目有三个，分别是XX竞争性谈判项目、XX公司和一个未知项目。",
+        "correct_strict": true,
+        "correct_lenient": true,
+        "gen_time_s": 9.1809
+      },
+      "fewshot": {
+        "pred_strict": "F",
+        "pred_lenient": "F",
+        "raw": "输出：F",
+        "correct_strict": false,
+        "correct_lenient": false,
+        "gen_time_s": 0.3962
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "pred_strict": "F",
+      "correct_lenient": true,
+      "gold": "F",
+      "correct_strict": true,
+      "question": "国务院办公厅转发国务院国有资产监督管理委员会关于规范国有企业改制工作意见的通知对合同签订、履行或变更有何要点？",
+      "zeroshot": {
+        "raw": "F类（政策咨询）",
+        "gen_time_s": 0.3455
+      },
+      "fewshot": {
+        "raw": "输出：F",
+        "gen_time_s": 0.4025
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "pred_strict": "F",
+      "correct_lenient": false,
+      "gold": "A",
+      "correct_strict": false,
+      "question": "2041年按代理机构统计各机构代理项目数并排序？",
+      "zeroshot": {
+        "raw": "F类（政策咨询）",
+        "gen_time_s": 0.3538
+      },
+      "fewshot": {
+        "raw": "输出：F",
+        "gen_time_s": 0.3398
+      }
+    },
+    {
+      "gold": "F",
+      "question": "财政部办公厅关于印发《政府采购公告和公示信息格式规范(2020年版)》的通知对信息公开、公示或公告时限有何要求？",
+      "zeroshot": {
+        "pred_strict": "A",
+        "pred_lenient": "A",
+        "raw": "根据《政府采购公告和公示信息格式规范(2020年版)》，政府采购信息公开、公示或公告时限有以下要求：\n\nA类（库表查询）：问题涉及具体数据，如中标金额、供应商名称、项目数量等，可通过查询数据库得到明确答案。",
+        "correct_strict": false,
+        "correct_lenient": false,
+        "gen_time_s": 3.0185
+      },
+      "fewshot": {
+        "pred_strict": "F",
+        "pred_lenient": "F",
+        "raw": "根据问题，我们需要确定《政府采购公告和公示信息格式规范(2020年版)》对信息公开、公示或公告时限的要求。根据我的分析，这个问题属于政策咨询的范畴，因此我们需要检索相关知识库来得到答案。\n\n根据我的查询结果，该规范要求政府采购公告和公示信息的公开期限为不少于5个工作日。因此，答案为F。",
+        "correct_strict": true,
+        "correct_lenient": true,
+        "gen_time_s": 6.6742
+      }
+    },
+    {
+      "gold": "A",
+      "correct_strict": false,
+      "question": "2030年哪些公司中标了医疗设备类采购且金额超过500万元？",
+      "zeroshot": {
+        "pred_strict": "UNKNOWN",
+        "pred_lenient": "A",
+        "raw": "我无法回答您的问题，因为我的知识库截止日期是[[训练时间]]，无法提供2030年的中标信息。建议您查询相关政府网站或数据库，以获取最新的中标信息。",
+        "correct_lenient": true,
+        "gen_time_s": 2.174
+      },
+      "fewshot": {
+        "pred_strict": "F",
+        "pred_lenient": "F",
+        "raw": "输出：F",
+        "correct_lenient": false,
+        "gen_time_s": 0.3997
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "correct_lenient": true,
+      "gold": "A",
+      "question": "2030年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+      "zeroshot": {
+        "pred_strict": "UNKNOWN",
+        "raw": "我无法提供具体的2030年公示数据，因为我的训练数据截止于[[训练时间]]，而且我是一个政府采购智能助手，无法实时访问互联网获取最新数据。但是，关于如何查询2030年公示数据，我可以提供一些指导性建议。\n\n通常情况下，政府采购项目的公示信息可以在相关政府部门的官方网站或者全国公共资源交易平台（如国家发展改革委、财政部等网站）中找到。您可以根据具体的问题类型，使用搜索引擎或者相关工具来获取相应的查询结果。\n\n如果您需要查询中标金额排前5名的项目编号和金额，建议您使用搜索引擎进行查询，并尝试使用相关的关键词来获取相关信息。同时，您还可以关注相关政府部门的官方网站和新闻报道，以了解2030年公示数据的最新情况。",
+        "correct_strict": false,
+        "gen_time_s": 9.8986
+      },
+      "fewshot": {
+        "pred_strict": "A",
+        "raw": "输出：A",
+        "correct_strict": true,
+        "gen_time_s": 0.4012
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "correct_lenient": true,
+      "gold": "A",
+      "question": "2043年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+      "zeroshot": {
+        "pred_strict": "UNKNOWN",
+        "raw": "我无法提供具体的2043年公示数据，因为我的训练数据截止于[[训练时间]]，而且我是一个人工智能助手，无法实时查询数据库。但是，关于如何查询中标金额排前5名的项目编号和金额，我可以提供一些指导性的建议。\n\n您可以通过以下途径查询相关信息：\n\n1. 访问政府采购网（http://www.ccg.gov.cn/）或者国家财政部官网（http://www.mof.gov.cn/），然后在相应的网页中进行搜索。\n\n2. 使用搜索引擎（如百度、谷歌）输入关键词，如“2043年公示 中标金额 排前5名 项目编号 金额”。\n\n3. 访问相关行业的数据网站，如中国采购与招标网（http://www.chinabidding.com.cn/）、中国招标投标网（http://www.chinabidding.com.cn/）等。\n\n请注意，由于我是一个人工智能助手，不能直接访问互联网。您可以自行尝试以上方法查询相关信息。希望对您有所帮助！",
+        "correct_strict": false,
+        "gen_time_s": 15.3878
+      },
+      "fewshot": {
+        "pred_strict": "A",
+        "raw": "输出：A",
+        "correct_strict": true,
+        "gen_time_s": 0.4006
+      }
+    },
+    {
+      "correct_lenient": false,
+      "gold": "A",
+      "correct_strict": false,
+      "question": "2068年数据范围内，哪些中标供应商在同一年内至少中标了10个项目？",
+      "zeroshot": {
+        "pred_strict": "UNKNOWN",
+        "pred_lenient": "UNKNOWN",
+        "raw": "根据提供的信息，我无法确定具体的供应商名称和项目数量。因此，我无法回答您的问题。\n\n如果您能提供更多的信息，例如某个地区、某个行业的具体项目数量和中标金额等，我将尽力帮助您回答问题。",
+        "gen_time_s": 2.6436
+      },
+      "fewshot": {
+        "pred_strict": "F",
+        "pred_lenient": "F",
+        "raw": "输出：F",
+        "gen_time_s": 0.4003
+      }
+    },
+    {
+      "gold": "A",
+      "correct_strict": false,
+      "question": "2071年第1季度发布的中标公告有哪些？",
+      "zeroshot": {
+        "pred_strict": "UNKNOWN",
+        "pred_lenient": "A",
+        "raw": "我无法提供 2071 年第 1 季度发布的中标公告，因为我的知识库截止于 2021 年，而且我是一个政府采购智能助手，无法实时访问互联网获取最新信息。如果您需要查询相关数据，建议您访问政府采购监管部门或者相关网站，以获取最准确和最新的中标公告信息。",
+        "correct_lenient": true,
+        "gen_time_s": 3.7706
+      },
+      "fewshot": {
+        "pred_strict": "F",
+        "pred_lenient": "F",
+        "raw": "输出：F",
+        "correct_lenient": false,
+        "gen_time_s": 0.2947
+      }
+    },
+    {
+      "gold": "F",
+      "question": "中国银保监会办公厅关于做好2020年银行业保险业服务“三农”领域重点工作的通知对质疑、投诉或权利救济途径如何表述？",
+      "zeroshot": {
+        "pred_strict": "F",
+        "pred_lenient": "F",
+        "raw": "根据中国银保监会办公厅关于做好2020年银行业保险业服务“三农”领域重点工作的通知，对于质疑、投诉或权利救济途径的表述，可以归类为F类（政策咨询）。",
+        "correct_strict": true,
+        "correct_lenient": true,
+        "gen_time_s": 2.2494
+      },
+      "fewshot": {
+        "pred_strict": "UNKNOWN",
+        "pred_lenient": "UNKNOWN",
+        "raw": "根据中国银保监会办公厅关于做好2020年银行业保险业服务“三农”领域重点工作的通知，对于质疑、投诉或权利救济途径的表述，应包括以下内容：\n\n1. 投诉举报电话：具体电话号码，用户可以通过拨打该电话进行投诉举报。\n2. 投诉举报邮箱：具体邮箱地址，用户可以通过发送邮件至该邮箱进行投诉举报。\n3. 监督热线：具体电话号码，用户可以通过拨打该电话进行监督举报。\n4. 官方网站：具体网址，用户可以通过访问该网站了解银行业保险业服务“三农”领域的相关信息。\n5. 银行业保险业消费者权益保护知识库：具体网址，用户可以通过访问该网站了解银行业保险业消费者权益保护的相关知识。",
+        "correct_strict": false,
+        "correct_lenient": false,
+        "gen_time_s": 14.2781
+      }
+    },
+    {
+      "gold": "A",
+      "correct_strict": false,
+      "question": "2029年公开招标方式的项目占比是多少？",
+      "zeroshot": {
+        "pred_strict": "UNKNOWN",
+        "pred_lenient": "A",
+        "raw": "我无法提供 2029 年公开招标方式的项目占比，因为我的知识库截止于[[训练时间]]，而且我是一个政府采购智能助手，无法实时获取最新的数据。建议您查询相关政府统计数据或在线数据库以获取更准确的信息。",
+        "correct_lenient": true,
+        "gen_time_s": 2.8479
+      },
+      "fewshot": {
+        "pred_strict": "F",
+        "pred_lenient": "F",
+        "raw": "输出：F",
+        "correct_lenient": false,
+        "gen_time_s": 0.2919
+      }
+    },
+    {
+      "gold": "F",
+      "question": "农业部、中央农村工作领导小组办公室、财政部等关于认真做好农村土地承包经营权确权登记颁证工作的意见对合同签订、履行或变更有何要点？",
+      "zeroshot": {
+        "pred_strict": "A",
+        "pred_lenient": "A",
+        "raw": "A类（库表查询）：关于认真做好农村土地承包经营权确权登记颁证工作的意见对合同签订、履行或变更有何要点？",
+        "correct_strict": false,
+        "correct_lenient": false,
+        "gen_time_s": 1.7341
+      },
+      "fewshot": {
+        "pred_strict": "F",
+        "pred_lenient": "F",
+        "raw": "输出：F",
+        "correct_strict": true,
+        "correct_lenient": true,
+        "gen_time_s": 0.4052
+      }
+    },
+    {
+      "correct_lenient": false,
+      "gold": "A",
+      "correct_strict": false,
+      "question": "2064年数据范围内，哪些中标供应商在同一年内至少中标了10个项目？",
+      "zeroshot": {
+        "pred_strict": "UNKNOWN",
+        "pred_lenient": "UNKNOWN",
+        "raw": "根据提供的信息，我无法确定中标供应商在同一年内是否至少中标了10个项目。您需要提供更多的信息，例如中标金额、供应商名称、项目数量等，才能进行查询。因此，我无法提供确切的答案。",
+        "gen_time_s": 2.6124
+      },
+      "fewshot": {
+        "pred_strict": "F",
+        "pred_lenient": "F",
+        "raw": "输出：F",
+        "gen_time_s": 0.4016
+      }
+    },
+    {
+      "correct_lenient": false,
+      "gold": "F",
+      "correct_strict": false,
+      "question": "财政部关于印发《政务信息系统政府采购管理暂行办法》的通知对信息公开、公示或公告时限有何要求？",
+      "zeroshot": {
+        "pred_strict": "A",
+        "pred_lenient": "A",
+        "raw": "根据财政部关于印发《政务信息系统政府采购管理暂行办法》的通知，对信息公开、公示或公告时限有以下要求：\n\nA类（库表查询）：问题涉及具体数据，如中标金额、供应商名称、项目数量等，可通过查询数据库得到明确答案。",
+        "gen_time_s": 2.8889
+      },
+      "fewshot": {
+        "pred_strict": "UNKNOWN",
+        "pred_lenient": "UNKNOWN",
+        "raw": "根据财政部关于印发《政务信息系统政府采购管理暂行办法》的通知，对于政府采购项目的信息公开、公示或公告时限，有以下要求：\n\n1. 采购人应当在采购文件中载明采购项目的预算金额、采购需求和合同履行期限，并且不得以不公开采购项目的预算金额、采购需求和合同履行期限限制或者排斥供应商。\n\n2. 采购人应当在采购文件中载明采购项目的最高投标限价，并且不得设定最低投标限价。\n\n3. 采购人应当在采购文件中载明采购项目的技术规格、服务标准以及评审标准，并且不得对技术规格、服务标准以及评审标准作倾向或者排斥特定供应商的表述。\n\n4. 采购人应当在采购文件中载明采购项目的交货期限，并且不得以货物交付时间要求或者限制供应商。\n\n5. 采购人应当在采购文件中载明采购项目的验收标准，并且不得以验收标准限制或者排斥供应商。\n\n6. 采购人应当在采购文件中载明采购项目的采购文件获取方式和获取时间，并且不得限制或者排斥符合采购文件获取方式的供应商。\n\n7. 采购人应当在采购文件中载明采购项目的投标截止时间，并且不得以投标截止时间限制或者排斥投标人。\n\n8. 采购人应当在采购文件中载明采购项目的开标时间，并且不得以开标时间限制或者排斥投标人。\n\n9. 采购人应当在采购文件中载明采购项目的评审日期，并且不得以评审日期限制或者排斥投标人。\n\n10. 采购人应当在采购文件中载明采购项目的评审专家的产生方式，并且不得以评审专家的产生方式限制或者排斥投标人。",
+        "gen_time_s": 37.7434
+      }
+    }
+  ],
+  "modes": [
+    "zeroshot",
+    "fewshot"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-04-06 02:59:16",
+  "models": {
+    "qwen3-8b-instruct": {
+      "model": "qwen3-8b-instruct",
+      "max_new_tokens": 128,
+      "warmup": 1,
+      "vllm_support": "未测",
+      "int4_note": "未测",
+      "ttft_ms": 46.88,
+      "decode_tokens_per_s": 25.39,
+      "approx_new_tokens": 121,
+      "vram_peak_gb": 16.423,
+      "transformers_ok": true,
+      "transformers_display": "是"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "input_json": "results/by_model/qwen3-8b-instruct/seed42/20260406_025917_summary.json",
+  "rag_json": "data/rag.json",
+  "from_generations": false,
+  "model": "qwen3-8b-instruct",
+  "runs": [
+    {
+      "label": "zeroshot",
+      "k_values": [
+        1,
+        5,
+        10
+      ],
+      "n_details": 20,
+      "n_eligible_faiss": 20,
+      "n_skipped_non_faiss": 0,
+      "n_skipped_empty_meta": 0,
+      "n_skipped_no_gold": 0,
+      "metrics": {
+        "hit@1": 0.55,
+        "hit@5": 0.75,
+        "hit@10": 0.75,
+        "precision@1": 0.55,
+        "precision@5": 0.29,
+        "precision@10": 0.145,
+        "mrr": 0.616667
+      }
+    },
+    {
+      "label": "fewshot",
+      "k_values": [
+        1,
+        5,
+        10
+      ],
+      "n_details": 20,
+      "n_eligible_faiss": 20,
+      "n_skipped_non_faiss": 0,
+      "n_skipped_empty_meta": 0,
+      "n_skipped_no_gold": 0,
+      "metrics": {
+        "hit@1": 0.55,
+        "hit@5": 0.75,
+        "hit@10": 0.75,
+        "precision@1": 0.55,
+        "precision@5": 0.29,
+        "precision@10": 0.145,
+        "mrr": 0.616667
+      }
+    }
+  ]
+}

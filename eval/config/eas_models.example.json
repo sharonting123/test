@@ -1,0 +1,18 @@
+{
+  "_comment": "复制为 eas_models.json 并填入真实 Endpoint/Token。与 run_eval.py 中 --model 名称一致。base_url 需含 /v1 结尾（若控制台只给域名，请手动补上 /v1）。",
+  "qwen2.5-7b-instruct": {
+    "base_url": "https://your-service.cn-shanghai.pai-eas.aliyuncs.com/v1",
+    "api_key": "YOUR_EAS_TOKEN",
+    "model": "Qwen2.5-7B-Instruct"
+  },
+  "glm-4-9b-chat": {
+    "base_url": "https://your-glm-service.cn-shanghai.pai-eas.aliyuncs.com/v1",
+    "api_key": "YOUR_EAS_TOKEN",
+    "model": "glm-4-9b-chat"
+  },
+  "deepseek-v2-lite": {
+    "base_url": "https://your-deepseek-eas.cn-shanghai.pai-eas.aliyuncs.com/v1",
+    "api_key": "YOUR_EAS_TOKEN",
+    "model": "DeepSeek-V2-Lite-Chat"
+  }
+}

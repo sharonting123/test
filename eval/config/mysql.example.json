@@ -1,0 +1,15 @@
+{
+  "host": "127.0.0.1",
+  "port": 3306,
+  "user": "your_user",
+  "password": "your_password",
+  "database": "bidding",
+  "charset": "utf8mb4",
+  "policy": {
+    "table": "shggzy_policy",
+    "id_column": "id",
+    "body_column": "body_text",
+    "link_column": "detail_url",
+    "body_max_chars": 12000
+  }
+}

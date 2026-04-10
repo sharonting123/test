@@ -1,0 +1,210 @@
+[
+  {
+    "index": 2,
+    "question": "中标金额排名前3的项目信息",
+    "gold_sql": "SELECT project_no, winner, bid_amount FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 3;",
+    "pred_sql": "SELECT title, project_no, bid_amount, winner FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 3;",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 7,
+    "question": "各采购方式的中标总金额分别是多少？",
+    "gold_sql": "SELECT CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END AS purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END ORDER BY total DESC;",
+    "pred_sql": "SELECT \n    REGEXP_SUBSTR(bid_content, '公开招标|邀请招标|竞争性谈判|单一来源|询价|竞争性磋商') AS purchase_method,\n    SUM(bid_amount) AS total_amount\nFROM shggzy_bid_result\nGROUP BY purchase_method;",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 8,
+    "question": "最近28天内公示的中标记录",
+    "gold_sql": "SELECT project_no, winner, publish_date FROM shggzy_bid_result WHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 28 DAY) ORDER BY publish_date DESC;",
+    "pred_sql": "SELECT id, title, project_no, publish_date, winner, bid_amount \nFROM shggzy_bid_result \nWHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 28 DAY);",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 9,
+    "question": "2026年每个月的中标项目数量统计",
+    "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2026 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+    "pred_sql": "SELECT COUNT(id) AS monthly_count\nFROM shggzy_bid_result\nWHERE DATE_FORMAT(publish_date, '%Y') = '2026'\nGROUP BY DATE_FORMAT(publish_date, '%Y-%m')\nORDER BY DATE_FORMAT(publish_date, '%Y-%m');",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 26,
+    "question": "各采购方式的中标总金额分别是多少？",
+    "gold_sql": "SELECT CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END AS purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END ORDER BY total DESC;",
+    "pred_sql": "SELECT \n    CASE \n        WHEN bid_content LIKE '%公开招标%' THEN '公开招标'\n        WHEN bid_content LIKE '%邀请招标%' THEN '邀请招标'\n        WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判'\n        ELSE '其他'\n    END AS 采购方式,\n    SUM(bid_amount) AS 总金额\nFROM shggzy_bid_result\nGROUP BY 采购方式;",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 30,
+    "question": "2026年每个月的中标项目数量统计",
+    "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2026 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+    "pred_sql": "SELECT COUNT(id) AS monthly_count\nFROM shggzy_bid_result\nWHERE DATE_FORMAT(publish_date, '%Y') = '2026'\nGROUP BY DATE_FORMAT(publish_date, '%Y-%m')\nORDER BY DATE_FORMAT(publish_date, '%Y-%m');",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 31,
+    "question": "最近28天内公示的中标记录",
+    "gold_sql": "SELECT project_no, winner, publish_date FROM shggzy_bid_result WHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 28 DAY) ORDER BY publish_date DESC;",
+    "pred_sql": "SELECT * FROM shggzy_bid_result WHERE publish_date >= CURDATE() - INTERVAL 28 DAY;",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 36,
+    "question": "最近42天内公示的中标记录",
+    "gold_sql": "SELECT project_no, winner, publish_date FROM shggzy_bid_result WHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 42 DAY) ORDER BY publish_date DESC;",
+    "pred_sql": "SELECT * FROM shggzy_bid_result WHERE DATE_FORMAT(publish_date, '%Y-%m-%d') >= DATE_FORMAT(DATE_SUB(CURDATE(), INTERVAL 42 DAY), '%Y-%m-%d');",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 46,
+    "question": "中标金额在200万以上且采购方式为单一来源采购的项目有哪些？",
+    "gold_sql": "SELECT project_no, bid_amount FROM shggzy_bid_result WHERE bid_amount > 2000000 AND bid_content LIKE '%单一来源采购%';",
+    "pred_sql": "SELECT id, title, project_no, bid_amount, bid_content \nFROM shggzy_bid_result \nWHERE bid_amount > 2000000 \nAND bid_content LIKE '%单一来源采购%' \nORDER BY publish_date DESC;",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 48,
+    "question": "中标金额在200万以上且采购方式为单一来源采购的项目有哪些？",
+    "gold_sql": "SELECT project_no, bid_amount FROM shggzy_bid_result WHERE bid_amount > 2000000 AND bid_content LIKE '%单一来源采购%';",
+    "pred_sql": "SELECT id, title, project_no, bid_amount, bid_content \nFROM shggzy_bid_result \nWHERE bid_amount > 2000000 \nAND bid_content LIKE '%单一来源采购%' \nORDER BY publish_date DESC;",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 51,
+    "question": "最近21天内公示的中标记录",
+    "gold_sql": "SELECT project_no, winner, publish_date FROM shggzy_bid_result WHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 21 DAY) ORDER BY publish_date DESC;",
+    "pred_sql": "SELECT * FROM shggzy_bid_result WHERE publish_date >= CURDATE() - INTERVAL 21 DAY;",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 53,
+    "question": "最近42天内公示的中标记录",
+    "gold_sql": "SELECT project_no, winner, publish_date FROM shggzy_bid_result WHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 42 DAY) ORDER BY publish_date DESC;",
+    "pred_sql": "SELECT * FROM shggzy_bid_result WHERE DATE_FORMAT(publish_date, '%Y-%m-%d') >= DATE_FORMAT(DATE_SUB(CURDATE(), INTERVAL 42 DAY), '%Y-%m-%d');",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 55,
+    "question": "中标金额在500万以上且采购方式为单一来源采购的项目有哪些？",
+    "gold_sql": "SELECT project_no, bid_amount FROM shggzy_bid_result WHERE bid_amount > 5000000 AND bid_content LIKE '%单一来源采购%';",
+    "pred_sql": "SELECT id, project_no, title, bid_amount \nFROM shggzy_bid_result \nWHERE bid_amount > 5000000 \nAND bid_content LIKE '%单一来源采购%' \nORDER BY publish_date DESC;",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 56,
+    "question": "中标金额排名前5的项目信息",
+    "gold_sql": "SELECT project_no, winner, bid_amount FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 5;",
+    "pred_sql": "SELECT id, title, project_no, publish_date, bidder, winner, bid_amount \nFROM shggzy_bid_result \nORDER BY bid_amount DESC \nLIMIT 5;",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 59,
+    "question": "各采购方式的中标总金额分别是多少？",
+    "gold_sql": "SELECT CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END AS purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END ORDER BY total DESC;",
+    "pred_sql": "SELECT \n    REGEXP_SUBSTR(bid_content, '公开招标|邀请招标|竞争性谈判|单一来源|询价|竞争性磋商') AS purchase_method,\n    SUM(bid_amount) AS total_amount\nFROM shggzy_bid_result\nGROUP BY purchase_method;",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 61,
+    "question": "某政府采购代理机构在2027年代理了多少个项目？",
+    "gold_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE agency LIKE '%某政府采购代理机构%' AND YEAR(publish_date)=2027;",
+    "pred_sql": "SELECT agency, COUNT(*) AS count FROM shggzy_bid_result WHERE YEAR(publish_date) = 2027 GROUP BY agency;",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 70,
+    "question": "2026年每个月的中标项目数量统计",
+    "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2026 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+    "pred_sql": "SELECT COUNT(id) AS monthly_count\nFROM shggzy_bid_result\nWHERE DATE_FORMAT(publish_date, '%Y') = '2026'\nGROUP BY DATE_FORMAT(publish_date, '%Y-%m')\nORDER BY DATE_FORMAT(publish_date, '%Y-%m');",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 74,
+    "question": "中标金额排名前1的项目信息",
+    "gold_sql": "SELECT project_no, winner, bid_amount FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 1;",
+    "pred_sql": "SELECT * FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 1;",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 77,
+    "question": "各采购方式的中标总金额分别是多少？",
+    "gold_sql": "SELECT CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END AS purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END ORDER BY total DESC;",
+    "pred_sql": "SELECT \n    CASE \n        WHEN bid_content LIKE '%公开招标%' THEN '公开招标'\n        WHEN bid_content LIKE '%邀请招标%' THEN '邀请招标'\n        WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判'\n        ELSE '其他'\n    END AS 采购方式,\n    SUM(bid_amount) AS 总金额\nFROM shggzy_bid_result\nGROUP BY 采购方式;",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 82,
+    "question": "2026年每个月的中标项目数量统计",
+    "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2026 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+    "pred_sql": "SELECT COUNT(id) AS monthly_count\nFROM shggzy_bid_result\nWHERE DATE_FORMAT(publish_date, '%Y') = '2026'\nGROUP BY DATE_FORMAT(publish_date, '%Y-%m')\nORDER BY DATE_FORMAT(publish_date, '%Y-%m');",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 86,
+    "question": "中标金额排名前3的项目信息",
+    "gold_sql": "SELECT project_no, winner, bid_amount FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 3;",
+    "pred_sql": "SELECT id, title, project_no, bid_amount \nFROM shggzy_bid_result \nORDER BY bid_amount DESC \nLIMIT 3;",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 87,
+    "question": "最近28天内公示的中标记录",
+    "gold_sql": "SELECT project_no, winner, publish_date FROM shggzy_bid_result WHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 28 DAY) ORDER BY publish_date DESC;",
+    "pred_sql": "SELECT id, title, project_no, publish_date, winner, bid_amount \nFROM shggzy_bid_result \nWHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 28 DAY);",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 92,
+    "question": "各采购方式的中标总金额分别是多少？",
+    "gold_sql": "SELECT CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END AS purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END ORDER BY total DESC;",
+    "pred_sql": "SELECT \n    REGEXP_SUBSTR(bid_content, '公开招标|邀请招标|竞争性谈判|单一来源|询价|竞争性磋商') AS purchase_method,\n    SUM(bid_amount) AS total_amount\nFROM shggzy_bid_result\nGROUP BY purchase_method;",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 93,
+    "question": "最近21天内公示的中标记录",
+    "gold_sql": "SELECT project_no, winner, publish_date FROM shggzy_bid_result WHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 21 DAY) ORDER BY publish_date DESC;",
+    "pred_sql": "SELECT * FROM shggzy_bid_result WHERE publish_date >= CURDATE() - INTERVAL 21 DAY;",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 94,
+    "question": "中标金额排名前10的项目信息",
+    "gold_sql": "SELECT project_no, winner, bid_amount FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 10;",
+    "pred_sql": "SELECT * FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 10;",
+    "exact_match": false,
+    "ref_exec_error": null
+  },
+  {
+    "index": 99,
+    "question": "最近35天内公示的中标记录",
+    "gold_sql": "SELECT project_no, winner, publish_date FROM shggzy_bid_result WHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 35 DAY) ORDER BY publish_date DESC;",
+    "pred_sql": "SELECT * FROM shggzy_bid_result WHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 35 DAY);",
+    "exact_match": false,
+    "ref_exec_error": null
+  }
+]

@@ -1,0 +1,357 @@
+{
+  "items": [
+    {
+      "ref_exec_error": null,
+      "exec_acc": true,
+      "question": "中标金额在100万以上且采购方式为询价的项目有哪些？",
+      "exact_match": false,
+      "pred_exec_error": null,
+      "valid": true,
+      "gold_sql": "SELECT project_no, bid_amount FROM shggzy_bid_result WHERE bid_amount > 1000000 AND bid_content LIKE '%询价%';",
+      "zeroshot": {
+        "pred_sql": "WITH \n  询价项目 AS (\n    SELECT \n      id,\n      project_no,\n      bid_amount,\n      bid_content\n    FROM \n      shggzy_bid_result\n    WHERE \n      bid_amount > 1000000 AND \n      bid_content LIKE '%询价%'\n  )\nSELECT \n  id,\n  project_no,\n  bid_amount,\n  bid_content\nFROM \n  询价项目;",
+        "gen_time_s": 1.4882
+      },
+      "fewshot": {
+        "pred_sql": "SELECT project_no FROM shggzy_bid_result WHERE bid_amount > 1000000 AND bid_content LIKE '%询价%';",
+        "gen_time_s": 0.5728
+      }
+    },
+    {
+      "ref_exec_error": null,
+      "exec_acc": false,
+      "question": "各采购方式的中标总金额分别是多少？",
+      "exact_match": false,
+      "valid": true,
+      "gold_sql": "SELECT CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END AS purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END ORDER BY total DESC;",
+      "zeroshot": {
+        "pred_sql": "WITH \n  purchase_method AS (\n    SELECT \n      CASE \n        WHEN bid_content LIKE '%招标%' THEN '招标'\n        WHEN bid_content LIKE '%询价%' THEN '询价'\n        WHEN bid_content LIKE '%谈判%' THEN '谈判'\n        ELSE '其他'\n      END AS purchase_method\n    FROM \n      shggzy_bid_result\n  )\nSELECT \n  purchase_method, \n  SUM(bid_amount) AS total_amount\nFROM \n  shggzy_bid_result\nGROUP BY \n  purchase_method;",
+        "gen_time_s": 1.4882,
+        "pred_exec_error": "OperationalError: (pymysql.err.OperationalError) (1054, \"Unknown column 'purchase_method' in 'field list'\")\n[SQL: WITH \n  purchase_method AS (\n    SELECT \n      CASE \n        WHEN bid_content LIKE '%%招标%%' THEN '招标'\n        WHEN bid_content LIKE '%%询价%%' THEN '询价'\n        WHEN bid_content LIKE '%%谈判%%' THEN '谈判'\n        ELSE '其他'\n      END AS purchase_method\n    FROM \n      shggzy_bid_result\n  )\nSELECT \n  purchase_method, \n  SUM(bid_amount) AS total_amount\nFROM \n  shggzy_bid_result\nGROUP BY \n  p"
+      },
+      "fewshot": {
+        "pred_sql": "SELECT bidder, SUM(bid_amount) FROM shggzy_bid_result GROUP BY bidder;",
+        "gen_time_s": 0.5728,
+        "pred_exec_error": null
+      }
+    },
+    {
+      "ref_exec_error": null,
+      "exec_acc": false,
+      "question": "中标金额排名前3的项目信息",
+      "exact_match": false,
+      "valid": true,
+      "gold_sql": "SELECT project_no, winner, bid_amount FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 3;",
+      "zeroshot": {
+        "pred_sql": "WITH \n  ranked_projects AS (\n    SELECT \n      project_no,\n      bid_amount,\n      ROW_NUMBER() OVER (ORDER BY bid_amount DESC) AS rank\n    FROM \n      shggzy_bid_result\n  )\nSELECT \n  project_no,\n  bid_amount\nFROM \n  ranked_projects\nWHERE \n  rank <= 3;",
+        "gen_time_s": 1.4882,
+        "pred_exec_error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'rank\\n    FROM \\n      shggzy_bid_result\\n  )\\nSELECT \\n  project_no,\\n  bid_amount\\nFR' at line 6\")\n[SQL: WITH \n  ranked_projects AS (\n    SELECT \n      project_no,\n      bid_amount,\n      ROW_NUMBER() OVER (ORDER BY bid_amount DESC) AS rank\n    FROM \n      shggzy_bid_result\n  )\nSELECT \n  project_no,\n  bid"
+      },
+      "fewshot": {
+        "pred_sql": "SELECT project_no, title, bid_amount FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 3;",
+        "gen_time_s": 0.5728,
+        "pred_exec_error": null
+      }
+    },
+    {
+      "ref_exec_error": null,
+      "exec_acc": false,
+      "question": "各采购方式的中标总金额分别是多少？",
+      "exact_match": false,
+      "valid": true,
+      "gold_sql": "SELECT CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END AS purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END ORDER BY total DESC;",
+      "zeroshot": {
+        "pred_sql": "WITH \n  purchase_method AS (\n    SELECT \n      CASE \n        WHEN bid_content LIKE '%招标%' THEN '招标'\n        WHEN bid_content LIKE '%询价%' THEN '询价'\n        WHEN bid_content LIKE '%谈判%' THEN '谈判'\n        ELSE '其他'\n      END AS purchase_method\n    FROM \n      shggzy_bid_result\n  )\nSELECT \n  purchase_method, \n  SUM(bid_amount) AS total_amount\nFROM \n  shggzy_bid_result\nGROUP BY \n  purchase_method;",
+        "gen_time_s": 1.4882,
+        "pred_exec_error": "OperationalError: (pymysql.err.OperationalError) (1054, \"Unknown column 'purchase_method' in 'field list'\")\n[SQL: WITH \n  purchase_method AS (\n    SELECT \n      CASE \n        WHEN bid_content LIKE '%%招标%%' THEN '招标'\n        WHEN bid_content LIKE '%%询价%%' THEN '询价'\n        WHEN bid_content LIKE '%%谈判%%' THEN '谈判'\n        ELSE '其他'\n      END AS purchase_method\n    FROM \n      shggzy_bid_result\n  )\nSELECT \n  purchase_method, \n  SUM(bid_amount) AS total_amount\nFROM \n  shggzy_bid_result\nGROUP BY \n  p"
+      },
+      "fewshot": {
+        "pred_sql": "SELECT bidder, SUM(bid_amount) FROM shggzy_bid_result GROUP BY bidder;",
+        "gen_time_s": 0.5728,
+        "pred_exec_error": null
+      }
+    },
+    {
+      "ref_exec_error": null,
+      "question": "哪些中标供应商在同一年内中标了3个及以上项目？",
+      "pred_exec_error": null,
+      "valid": true,
+      "gold_sql": "SELECT winner, YEAR(publish_date) AS yr, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY winner, YEAR(publish_date) HAVING cnt >= 3;",
+      "zeroshot": {
+        "pred_sql": "WITH supplier_bid_count AS (\n  SELECT \n    winner,\n    COUNT(*) AS bid_count,\n    YEAR(publish_date) AS bid_year\n  FROM \n    shggzy_bid_result\n  GROUP BY \n    winner, YEAR(publish_date)\n)\nSELECT \n  winner\nFROM \n  supplier_bid_count\nWHERE \n  bid_count >= 3;",
+        "exact_match": false,
+        "exec_acc": false,
+        "gen_time_s": 1.4947
+      },
+      "fewshot": {
+        "pred_sql": "SELECT winner, YEAR(publish_date) AS yr, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY winner, YEAR(publish_date) HAVING cnt >= 3;",
+        "exact_match": true,
+        "exec_acc": true,
+        "gen_time_s": 0.7154
+      }
+    },
+    {
+      "ref_exec_error": null,
+      "exec_acc": true,
+      "question": "2028年公示的中标记录共有多少条？",
+      "pred_exec_error": null,
+      "valid": true,
+      "gold_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE YEAR(publish_date)=2028;",
+      "zeroshot": {
+        "pred_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE YEAR(publish_date) = 2028;",
+        "exact_match": false,
+        "gen_time_s": 1.4947
+      },
+      "fewshot": {
+        "pred_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE YEAR(publish_date)=2028;",
+        "exact_match": true,
+        "gen_time_s": 0.7154
+      }
+    },
+    {
+      "ref_exec_error": null,
+      "pred_sql": "SELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;",
+      "exec_acc": true,
+      "question": "数据库中共有多少个不同的中标供应商？",
+      "exact_match": true,
+      "pred_exec_error": null,
+      "valid": true,
+      "gold_sql": "SELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;",
+      "zeroshot": {
+        "gen_time_s": 1.4947
+      },
+      "fewshot": {
+        "gen_time_s": 0.7154
+      }
+    },
+    {
+      "ref_exec_error": null,
+      "exec_acc": false,
+      "question": "各采购方式的中标总金额分别是多少？",
+      "exact_match": false,
+      "valid": true,
+      "gold_sql": "SELECT CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END AS purchase_method, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY CASE WHEN bid_content LIKE '%单一来源%' THEN '单一来源采购' WHEN bid_content LIKE '%竞争性谈判%' THEN '竞争性谈判' WHEN bid_content LIKE '%竞争性磋商%' THEN '竞争性磋商' WHEN bid_content LIKE '%公开招标%' THEN '公开招标' WHEN bid_content LIKE '%询价%' THEN '询价' ELSE '其他' END ORDER BY total DESC;",
+      "zeroshot": {
+        "pred_sql": "WITH \n  purchase_method AS (\n    SELECT \n      CASE \n        WHEN bid_content LIKE '%招标%' THEN '招标'\n        WHEN bid_content LIKE '%询价%' THEN '询价'\n        WHEN bid_content LIKE '%谈判%' THEN '谈判'\n        ELSE '其他'\n      END AS purchase_method\n    FROM \n      shggzy_bid_result\n  )\nSELECT \n  purchase_method, \n  SUM(bid_amount) AS total_amount\nFROM \n  shggzy_bid_result\nGROUP BY \n  purchase_method;",
+        "gen_time_s": 1.4947,
+        "pred_exec_error": "OperationalError: (pymysql.err.OperationalError) (1054, \"Unknown column 'purchase_method' in 'field list'\")\n[SQL: WITH \n  purchase_method AS (\n    SELECT \n      CASE \n        WHEN bid_content LIKE '%%招标%%' THEN '招标'\n        WHEN bid_content LIKE '%%询价%%' THEN '询价'\n        WHEN bid_content LIKE '%%谈判%%' THEN '谈判'\n        ELSE '其他'\n      END AS purchase_method\n    FROM \n      shggzy_bid_result\n  )\nSELECT \n  purchase_method, \n  SUM(bid_amount) AS total_amount\nFROM \n  shggzy_bid_result\nGROUP BY \n  p"
+      },
+      "fewshot": {
+        "pred_sql": "SELECT bidder, SUM(bid_amount) FROM shggzy_bid_result GROUP BY bidder;",
+        "gen_time_s": 0.7154,
+        "pred_exec_error": null
+      }
+    },
+    {
+      "ref_exec_error": null,
+      "exec_acc": false,
+      "question": "最近28天内公示的中标记录",
+      "exact_match": false,
+      "pred_exec_error": null,
+      "valid": true,
+      "gold_sql": "SELECT project_no, winner, publish_date FROM shggzy_bid_result WHERE publish_date >= DATE_SUB(CURDATE(), INTERVAL 28 DAY) ORDER BY publish_date DESC;",
+      "zeroshot": {
+        "pred_sql": "SELECT \n  id, \n  title, \n  project_no, \n  publish_date, \n  detail_url, \n  bidder, \n  bidder_contact, \n  bidder_phone, \n  agency, \n  agency_contact, \n  agency_phone, \n  winner, \n  winner_contact, \n  winner_phone, \n  bid_amount, \n  bid_content, \n  project_location, \n  tender_file, \n  crawl_time, \n  url_hash, \n  agency_service_fee_amount\nFROM \n  shggzy_bid_result\nWHERE \n  publish_date >= DATE_SUB(CURDATE(), INTERVAL 28 DAY);",
+        "gen_time_s": 1.7119
+      },
+      "fewshot": {
+        "pred_sql": "SELECT project_no, bid_amount FROM shggzy_bid_result WHERE DATE_FORMAT(crawl_time, '%Y-%m-%d') >= DATE_SUB(CURDATE(), INTERVAL 28 DAY);",
+        "gen_time_s": 0.9084
+      }
+    },
+    {
+      "ref_exec_error": null,
+      "exec_acc": false,
+      "question": "2026年每个月的中标项目数量统计",
+      "exact_match": false,
+      "pred_exec_error": null,
+      "valid": true,
+      "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2026 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+      "zeroshot": {
+        "pred_sql": "WITH \n  每月中标项目数量 AS (\n    SELECT \n      YEAR(publish_date) AS 年份,\n      MONTH(publish_date) AS 月份,\n      COUNT(*) AS 中标项目数量\n    FROM \n      shggzy_bid_result\n    WHERE \n      publish_date BETWEEN '2026-01-01' AND '2026-12-31'\n    GROUP BY \n      年份,\n      月份\n  )\nSELECT \n  年份,\n  月份,\n  中标项目数量\nFROM \n  每月中标项目数量\nORDER BY \n  年份,\n  月份;",
+        "gen_time_s": 1.7119
+      },
+      "fewshot": {
+        "pred_sql": "SELECT \n  MONTH(publish_date) AS month,\n  COUNT(*) AS cnt\nFROM \n  shggzy_bid_result\nWHERE \n  YEAR(publish_date)=2026\nGROUP BY \n  MONTH(publish_date)\nORDER BY \n  month;",
+        "gen_time_s": 0.9084
+      }
+    },
+    {
+      "ref_exec_error": null,
+      "question": "上海建实财务监理有限公司在2028年代理了多少个项目？",
+      "exact_match": false,
+      "valid": true,
+      "gold_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE agency LIKE '%上海建实财务监理有限公司%' AND YEAR(publish_date)=2028;",
+      "zeroshot": {
+        "pred_sql": "WITH agency AS (\n  SELECT agency FROM shggzy_bid_result\n)\nSELECT COUNT(DISTINCT project_no) FROM agency WHERE agency = '上海建实财务监理有限公司';",
+        "exec_acc": false,
+        "gen_time_s": 1.7119,
+        "pred_exec_error": "OperationalError: (pymysql.err.OperationalError) (1054, \"Unknown column 'project_no' in 'field list'\")\n[SQL: WITH agency AS (\n  SELECT agency FROM shggzy_bid_result\n)\nSELECT COUNT(DISTINCT project_no) FROM agency WHERE agency = '上海建实财务监理有限公司';]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)"
+      },
+      "fewshot": {
+        "pred_sql": "SELECT COUNT(*) FROM shggzy_bid_result WHERE agency = '上海建实财务监理有限公司' AND YEAR(publish_date) = 2028;",
+        "exec_acc": true,
+        "gen_time_s": 0.9084,
+        "pred_exec_error": null
+      }
+    },
+    {
+      "ref_exec_error": null,
+      "question": "中标金额排名第15的项目编号是什么？",
+      "exact_match": false,
+      "pred_exec_error": null,
+      "valid": true,
+      "gold_sql": "SELECT project_no FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 1 OFFSET 14;",
+      "zeroshot": {
+        "pred_sql": "WITH ranked_bid_amount AS (\n  SELECT project_no, bid_amount, \n  RANK() OVER (ORDER BY bid_amount DESC) AS bid_amount_rank\n  FROM shggzy_bid_result\n)\nSELECT project_no\nFROM ranked_bid_amount\nWHERE bid_amount_rank = 15;",
+        "exec_acc": true,
+        "gen_time_s": 1.7119
+      },
+      "fewshot": {
+        "pred_sql": "SELECT project_no FROM shggzy_bid_result ORDER BY bid_amount DESC LIMIT 15, 1;",
+        "exec_acc": false,
+        "gen_time_s": 0.9084
+      }
+    },
+    {
+      "ref_exec_error": null,
+      "exec_acc": true,
+      "question": "平均中标金额最高的前1个代理机构",
+      "exact_match": false,
+      "pred_exec_error": null,
+      "valid": true,
+      "gold_sql": "SELECT agency, AVG(bid_amount) AS avg_amt FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amt DESC LIMIT 1;",
+      "zeroshot": {
+        "pred_sql": "WITH \n  avg_bid_amount AS (\n    SELECT \n      agency, \n      AVG(bid_amount) AS avg_bid_amount\n    FROM \n      shggzy_bid_result\n    GROUP BY \n      agency\n  )\nSELECT \n  agency, \n  avg_bid_amount\nFROM \n  avg_bid_amount\nORDER BY \n  avg_bid_amount DESC\nLIMIT 1;",
+        "gen_time_s": 1.0725
+      },
+      "fewshot": {
+        "pred_sql": "SELECT agency, AVG(bid_amount) AS avg_bid_amount FROM shggzy_bid_result GROUP BY agency ORDER BY avg_bid_amount DESC LIMIT 1;",
+        "gen_time_s": 0.6405
+      }
+    },
+    {
+      "ref_exec_error": null,
+      "exec_acc": true,
+      "question": "中标过5个以上项目的中标供应商名单及其总中标金额",
+      "exact_match": false,
+      "pred_exec_error": null,
+      "valid": true,
+      "gold_sql": "SELECT winner, COUNT(*) AS cnt, SUM(bid_amount) AS total FROM shggzy_bid_result GROUP BY winner HAVING cnt > 5 ORDER BY total DESC;",
+      "zeroshot": {
+        "pred_sql": "WITH supplier_bid_amount AS (\n  SELECT \n    winner,\n    SUM(bid_amount) AS total_bid_amount\n  FROM \n    shggzy_bid_result\n  GROUP BY \n    winner\n  HAVING \n    COUNT(*) > 5\n)\nSELECT \n  winner,\n  total_bid_amount\nFROM \n  supplier_bid_amount;",
+        "gen_time_s": 1.0725
+      },
+      "fewshot": {
+        "pred_sql": "SELECT winner, SUM(bid_amount) AS total_amount FROM shggzy_bid_result GROUP BY winner HAVING COUNT(*) >= 5;",
+        "gen_time_s": 0.6405
+      }
+    },
+    {
+      "ref_exec_error": null,
+      "exec_acc": true,
+      "question": "平均中标金额最高的前3个代理机构",
+      "exact_match": false,
+      "pred_exec_error": null,
+      "valid": true,
+      "gold_sql": "SELECT agency, AVG(bid_amount) AS avg_amt FROM shggzy_bid_result GROUP BY agency ORDER BY avg_amt DESC LIMIT 3;",
+      "zeroshot": {
+        "pred_sql": "WITH \n  avg_bid_amount AS (\n    SELECT \n      agency,\n      AVG(bid_amount) AS avg_bid_amount\n    FROM \n      shggzy_bid_result\n    GROUP BY \n      agency\n  )\nSELECT \n  agency,\n  avg_bid_amount\nFROM \n  avg_bid_amount\nORDER BY \n  avg_bid_amount DESC\nLIMIT 3;",
+        "gen_time_s": 1.0725
+      },
+      "fewshot": {
+        "pred_sql": "SELECT agency, AVG(bid_amount) AS avg_bid_amount FROM shggzy_bid_result GROUP BY agency ORDER BY avg_bid_amount DESC LIMIT 3;",
+        "gen_time_s": 0.6405
+      }
+    },
+    {
+      "ref_exec_error": null,
+      "pred_sql": "SELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;",
+      "exec_acc": true,
+      "question": "数据库中共有多少个不同的中标供应商？",
+      "exact_match": true,
+      "pred_exec_error": null,
+      "valid": true,
+      "gold_sql": "SELECT COUNT(DISTINCT winner) FROM shggzy_bid_result;",
+      "zeroshot": {
+        "gen_time_s": 1.0725
+      },
+      "fewshot": {
+        "gen_time_s": 0.6405
+      }
+    },
+    {
+      "ref_exec_error": null,
+      "exec_acc": true,
+      "question": "2027年每个月的中标项目数量统计",
+      "exact_match": false,
+      "pred_exec_error": null,
+      "valid": true,
+      "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2027 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+      "zeroshot": {
+        "pred_sql": "WITH \n  年度项目统计 AS (\n    SELECT \n      YEAR(publish_date) AS 年度,\n      MONTH(publish_date) AS 月份,\n      COUNT(*) AS 中标项目数量\n    FROM \n      shggzy_bid_result\n    WHERE \n      YEAR(publish_date) = 2027\n    GROUP BY \n      YEAR(publish_date),\n      MONTH(publish_date)\n  )\nSELECT \n  年度,\n  月份,\n  中标项目数量\nFROM \n  年度项目统计\nORDER BY \n  年度,\n  月份;",
+        "gen_time_s": 2.1898
+      },
+      "fewshot": {
+        "pred_sql": "SELECT bidder, MONTH(publish_date) AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2027 GROUP BY bidder, MONTH(publish_date);",
+        "gen_time_s": 0.7265
+      }
+    },
+    {
+      "ref_exec_error": null,
+      "exec_acc": true,
+      "question": "2025年每个月的中标项目数量统计",
+      "exact_match": false,
+      "pred_exec_error": null,
+      "valid": true,
+      "gold_sql": "SELECT DATE_FORMAT(publish_date, '%Y-%m') AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2025 GROUP BY DATE_FORMAT(publish_date, '%Y-%m') ORDER BY month;",
+      "zeroshot": {
+        "pred_sql": "WITH \n  每月中标项目数量 AS (\n    SELECT \n      YEAR(publish_date) AS 年份,\n      MONTH(publish_date) AS 月份,\n      COUNT(*) AS 中标项目数量\n    FROM \n      shggzy_bid_result\n    WHERE \n      publish_date BETWEEN '2025-01-01' AND '2025-12-31'\n    GROUP BY \n      年份,\n      月份\n  )\nSELECT \n  年份,\n  月份,\n  中标项目数量\nFROM \n  每月中标项目数量\nORDER BY \n  年份,\n  月份;",
+        "gen_time_s": 2.1898
+      },
+      "fewshot": {
+        "pred_sql": "SELECT bidder, MONTH(publish_date) AS month, COUNT(*) AS cnt FROM shggzy_bid_result WHERE YEAR(publish_date)=2025 GROUP BY bidder, MONTH(publish_date);",
+        "gen_time_s": 0.7265
+      }
+    },
+    {
+      "ref_exec_error": null,
+      "exec_acc": true,
+      "question": "按代理机构统计代理项目数，取前10名",
+      "pred_exec_error": null,
+      "valid": true,
+      "gold_sql": "SELECT agency, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY agency ORDER BY cnt DESC LIMIT 10;",
+      "zeroshot": {
+        "pred_sql": "WITH \nagency_project_count AS (\n  SELECT \n    agency,\n    COUNT(*) AS project_count\n  FROM \n    shggzy_bid_result\n  GROUP BY \n    agency\n)\nSELECT \n  agency,\n  project_count\nFROM \n  agency_project_count\nORDER BY \n  project_count DESC\nLIMIT 10;",
+        "exact_match": false,
+        "gen_time_s": 2.1898
+      },
+      "fewshot": {
+        "pred_sql": "SELECT agency, COUNT(*) AS cnt FROM shggzy_bid_result GROUP BY agency ORDER BY cnt DESC LIMIT 10;",
+        "exact_match": true,
+        "gen_time_s": 0.7265
+      }
+    },
+    {
+      "ref_exec_error": null,
+      "exec_acc": true,
+      "question": "2026年第2季度发布的中标公告列表",
+      "exact_match": false,
+      "pred_exec_error": null,
+      "valid": true,
+      "gold_sql": "SELECT project_no, publish_date FROM shggzy_bid_result WHERE publish_date BETWEEN '2026-04-01' AND '2026-06-30';",
+      "zeroshot": {
+        "pred_sql": "WITH \n  season_2026_2 AS (\n    SELECT \n      id,\n      publish_date\n    FROM \n      shggzy_bid_result\n    WHERE \n      YEAR(publish_date) = 2026\n      AND QUARTER(publish_date) = 2\n  )\nSELECT \n  id,\n  title,\n  project_no,\n  publish_date,\n  detail_url,\n  bidder,\n  bidder_contact,\n  bidder_phone,\n  agency,\n  agency_contact,\n  agency_phone,\n  winner,\n  winner_contact,\n  winner_phone,\n  bid_amount,\n  bid_content,\n  project_location,\n  tender_file,\n  crawl_time,\n  url_hash,\n  agency_service_fee_amount\nFROM \n  shggzy_bid_result\nWHERE \n  id IN (SELECT id FROM season_2026_2);",
+        "gen_time_s": 2.1898
+      },
+      "fewshot": {
+        "pred_sql": "SELECT title FROM shggzy_bid_result WHERE YEAR(publish_date)=2026 AND MONTH(publish_date) IN (7,8,9);",
+        "gen_time_s": 0.7265
+      }
+    }
+  ],
+  "modes": [
+    "zeroshot",
+    "fewshot"
+  ]
+}

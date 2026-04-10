@@ -1,0 +1,1508 @@
+{
+  "items": [
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2046年按代理机构统计各机构代理项目数并排序？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.1485
+      },
+      "fewshot": {
+        "gen_time_s": 0.0785
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2029年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.1485
+      },
+      "fewshot": {
+        "gen_time_s": 0.0785
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2080年哪家供应商中标次数最多？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.1485
+      },
+      "fewshot": {
+        "gen_time_s": 0.0785
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2074年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.1485
+      },
+      "fewshot": {
+        "gen_time_s": 0.0785
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2069年数据范围内，哪些中标供应商在同一年内至少中标了20个项目？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0557
+      },
+      "fewshot": {
+        "gen_time_s": 0.0776
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2052年哪些公司中标了医疗设备类采购且金额超过100万元？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0557
+      },
+      "fewshot": {
+        "gen_time_s": 0.0776
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2044年中标金额在100万以上且采购方式为竞争性谈判的项目有哪些？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0557
+      },
+      "fewshot": {
+        "gen_time_s": 0.0776
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "国务院办公厅转发国务院国有资产监督管理委员会关于规范国有企业改制工作意见的通知对合同签订、履行或变更有何要点？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0557
+      },
+      "fewshot": {
+        "gen_time_s": 0.0776
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2041年按代理机构统计各机构代理项目数并排序？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0562
+      },
+      "fewshot": {
+        "gen_time_s": 0.0775
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "财政部办公厅关于印发《政府采购公告和公示信息格式规范(2020年版)》的通知对信息公开、公示或公告时限有何要求？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0562
+      },
+      "fewshot": {
+        "gen_time_s": 0.0775
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2030年哪些公司中标了医疗设备类采购且金额超过500万元？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0562
+      },
+      "fewshot": {
+        "gen_time_s": 0.0775
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2030年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0562
+      },
+      "fewshot": {
+        "gen_time_s": 0.0775
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2043年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0572
+      },
+      "fewshot": {
+        "gen_time_s": 0.0782
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2068年数据范围内，哪些中标供应商在同一年内至少中标了10个项目？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0572
+      },
+      "fewshot": {
+        "gen_time_s": 0.0782
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2071年第1季度发布的中标公告有哪些？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0572
+      },
+      "fewshot": {
+        "gen_time_s": 0.0782
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "中国银保监会办公厅关于做好2020年银行业保险业服务“三农”领域重点工作的通知对质疑、投诉或权利救济途径如何表述？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0572
+      },
+      "fewshot": {
+        "gen_time_s": 0.0782
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2029年公开招标方式的项目占比是多少？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0593
+      },
+      "fewshot": {
+        "gen_time_s": 0.0781
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "农业部、中央农村工作领导小组办公室、财政部等关于认真做好农村土地承包经营权确权登记颁证工作的意见对合同签订、履行或变更有何要点？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0593
+      },
+      "fewshot": {
+        "gen_time_s": 0.0781
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2064年数据范围内，哪些中标供应商在同一年内至少中标了10个项目？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0593
+      },
+      "fewshot": {
+        "gen_time_s": 0.0781
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "财政部关于印发《政务信息系统政府采购管理暂行办法》的通知对信息公开、公示或公告时限有何要求？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0593
+      },
+      "fewshot": {
+        "gen_time_s": 0.0781
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2069年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0553
+      },
+      "fewshot": {
+        "gen_time_s": 0.0776
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "商业银行股权管理暂行办法对信息公开、公示或公告时限有何要求？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0553
+      },
+      "fewshot": {
+        "gen_time_s": 0.0776
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2080年中标金额在100万以上且采购方式为竞争性谈判的项目有哪些？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0553
+      },
+      "fewshot": {
+        "gen_time_s": 0.0776
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2025年哪家供应商中标次数最多？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0553
+      },
+      "fewshot": {
+        "gen_time_s": 0.0776
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2056年第3季度发布的中标公告有哪些？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0554
+      },
+      "fewshot": {
+        "gen_time_s": 0.0786
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "国土资源部、监察部关于落实工业用地招标拍卖挂牌出让制度有关问题的通知对信息公开、公示或公告时限有何要求？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0554
+      },
+      "fewshot": {
+        "gen_time_s": 0.0786
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "中华人民共和国招标投标法对供应商或参与方的资格条件有哪些原则性要求？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0554
+      },
+      "fewshot": {
+        "gen_time_s": 0.0786
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2055年按代理机构统计各机构代理项目数并排序？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0554
+      },
+      "fewshot": {
+        "gen_time_s": 0.0786
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2068年上海建实财务监理有限公司作为代理机构参与公示的项目共有多少个？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0559
+      },
+      "fewshot": {
+        "gen_time_s": 0.0777
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "最高人民法院关于审理涉及农村土地承包纠纷案件适用法律问题的解释对供应商或参与方的资格条件有哪些原则性要求？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0559
+      },
+      "fewshot": {
+        "gen_time_s": 0.0777
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2042年中标金额在500万以上且采购方式为竞争性谈判的项目有哪些？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0559
+      },
+      "fewshot": {
+        "gen_time_s": 0.0777
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "水利工程建设项目招标投标管理规定对采购方式的选择或适用情形有何规定？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0559
+      },
+      "fewshot": {
+        "gen_time_s": 0.0777
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2043年按代理机构统计各机构代理项目数并排序？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0564
+      },
+      "fewshot": {
+        "gen_time_s": 0.0774
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "财政部、发展改革委、生态环境部、市场监管总局关于调整优化节能产品、环境标志产品政府采购执行机制的通知对采购方式的选择或适用情形有何规定？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0564
+      },
+      "fewshot": {
+        "gen_time_s": 0.0774
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "中华人民共和国民事诉讼法对供应商或参与方的资格条件有哪些原则性要求？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0564
+      },
+      "fewshot": {
+        "gen_time_s": 0.0774
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2078年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0564
+      },
+      "fewshot": {
+        "gen_time_s": 0.0774
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2032年按代理机构统计各机构代理项目数并排序？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0555
+      },
+      "fewshot": {
+        "gen_time_s": 0.0784
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "中华人民共和国企业国有资产法对信息公开、公示或公告时限有何要求？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0555
+      },
+      "fewshot": {
+        "gen_time_s": 0.0784
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "财政部关于加强政府采购活动内部控制管理的指导意见对合同签订、履行或变更有何要点？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0555
+      },
+      "fewshot": {
+        "gen_time_s": 0.0784
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2049年哪些公司中标了医疗设备类采购且金额超过200万元？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0555
+      },
+      "fewshot": {
+        "gen_time_s": 0.0784
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "国土资源部关于加强房地产用地供应和监管有关问题的通知对采购方式的选择或适用情形有何规定？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0557
+      },
+      "fewshot": {
+        "gen_time_s": 0.0787
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2040年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0557
+      },
+      "fewshot": {
+        "gen_time_s": 0.0787
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "财政部关于做好政府采购信息公开工作的通知对合同签订、履行或变更有何要点？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0557
+      },
+      "fewshot": {
+        "gen_time_s": 0.0787
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "评标专家和评标专家库管理办法对供应商或参与方的资格条件有哪些原则性要求？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0557
+      },
+      "fewshot": {
+        "gen_time_s": 0.0787
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "财政部关于印发《政府采购评审专家管理办法》的通知对采购方式的选择或适用情形有何规定？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0552
+      },
+      "fewshot": {
+        "gen_time_s": 0.0777
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "中华人民共和国农村土地承包经营纠纷调解仲裁法对合同签订、履行或变更有何要点？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0552
+      },
+      "fewshot": {
+        "gen_time_s": 0.0777
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2063年哪家供应商中标次数最多？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0552
+      },
+      "fewshot": {
+        "gen_time_s": 0.0777
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2038年总共有多少条中标记录？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0552
+      },
+      "fewshot": {
+        "gen_time_s": 0.0777
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2033年哪家供应商中标次数最多？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0464
+      },
+      "fewshot": {
+        "gen_time_s": 0.0773
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2070年第3季度发布的中标公告有哪些？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0464
+      },
+      "fewshot": {
+        "gen_time_s": 0.0773
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2083年总共有多少条中标记录？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0464
+      },
+      "fewshot": {
+        "gen_time_s": 0.0773
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2040年哪家供应商中标次数最多？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0464
+      },
+      "fewshot": {
+        "gen_time_s": 0.0773
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2044年第3季度发布的中标公告有哪些？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.047
+      },
+      "fewshot": {
+        "gen_time_s": 0.0776
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "国务院关于深化改革严格土地管理的决定对信息公开、公示或公告时限有何要求？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.047
+      },
+      "fewshot": {
+        "gen_time_s": 0.0776
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "机动车拍卖规程对采购方式的选择或适用情形有何规定？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.047
+      },
+      "fewshot": {
+        "gen_time_s": 0.0776
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2057年哪家供应商中标次数最多？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.047
+      },
+      "fewshot": {
+        "gen_time_s": 0.0776
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "国务院国有资产监督管理委员会关于企业国有资产评估报告审核工作有关事项的通知对采购方式的选择或适用情形有何规定？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0553
+      },
+      "fewshot": {
+        "gen_time_s": 0.0787
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "农村土地经营权流转管理办法对采购方式的选择或适用情形有何规定？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0553
+      },
+      "fewshot": {
+        "gen_time_s": 0.0787
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2066年中标金额在500万以上且采购方式为竞争性谈判的项目有哪些？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0553
+      },
+      "fewshot": {
+        "gen_time_s": 0.0787
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2078年第3季度发布的中标公告有哪些？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0553
+      },
+      "fewshot": {
+        "gen_time_s": 0.0787
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2038年第3季度发布的中标公告有哪些？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0559
+      },
+      "fewshot": {
+        "gen_time_s": 0.078
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2059年国信招标集团股份有限公司作为代理机构参与公示的项目共有多少个？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0559
+      },
+      "fewshot": {
+        "gen_time_s": 0.078
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "中华人民共和国招标投标法实施条例对合同签订、履行或变更有何要点？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0559
+      },
+      "fewshot": {
+        "gen_time_s": 0.078
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2057年公开招标方式的项目占比是多少？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0559
+      },
+      "fewshot": {
+        "gen_time_s": 0.078
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "中华人民共和国合伙企业法对信息公开、公示或公告时限有何要求？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0471
+      },
+      "fewshot": {
+        "gen_time_s": 0.0774
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "不动产拍卖规程对采购方式的选择或适用情形有何规定？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0471
+      },
+      "fewshot": {
+        "gen_time_s": 0.0774
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2079年总共有多少条中标记录？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0471
+      },
+      "fewshot": {
+        "gen_time_s": 0.0774
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "港口工程建设管理规定对合同签订、履行或变更有何要点？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0471
+      },
+      "fewshot": {
+        "gen_time_s": 0.0774
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2068年中标金额在100万以上且采购方式为竞争性谈判的项目有哪些？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0561
+      },
+      "fewshot": {
+        "gen_time_s": 0.0786
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "事业单位国有资产管理暂行办法对供应商或参与方的资格条件有哪些原则性要求？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0561
+      },
+      "fewshot": {
+        "gen_time_s": 0.0786
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2035年公开招标方式的项目占比是多少？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0561
+      },
+      "fewshot": {
+        "gen_time_s": 0.0786
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2070年中标金额在500万以上且采购方式为竞争性谈判的项目有哪些？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0561
+      },
+      "fewshot": {
+        "gen_time_s": 0.0786
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "国家发展改革委关于印发《全国公共资源交易目录指引》的通知对供应商或参与方的资格条件有哪些原则性要求？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0552
+      },
+      "fewshot": {
+        "gen_time_s": 0.0786
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "中华人民共和国农业法对采购方式的选择或适用情形有何规定？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0552
+      },
+      "fewshot": {
+        "gen_time_s": 0.0786
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2078年按代理机构统计各机构代理项目数并排序？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0552
+      },
+      "fewshot": {
+        "gen_time_s": 0.0786
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2037年哪些公司中标了医疗设备类采购且金额超过200万元？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0552
+      },
+      "fewshot": {
+        "gen_time_s": 0.0786
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2067年总共有多少条中标记录？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.055
+      },
+      "fewshot": {
+        "gen_time_s": 0.0782
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "金融企业国有资产转让管理办法对合同签订、履行或变更有何要点？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.055
+      },
+      "fewshot": {
+        "gen_time_s": 0.0782
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "财政部关于印发《国有资产评估项目备案管理办法》的通知对供应商或参与方的资格条件有哪些原则性要求？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.055
+      },
+      "fewshot": {
+        "gen_time_s": 0.0782
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2067年哪些公司中标了医疗设备类采购且金额超过1000万元？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.055
+      },
+      "fewshot": {
+        "gen_time_s": 0.0782
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "农村公路建设管理办法(2018)对质疑、投诉或权利救济途径如何表述？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0557
+      },
+      "fewshot": {
+        "gen_time_s": 0.0778
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "最高人民法院关于审理涉及农村土地承包经营纠纷调解仲裁案件适用法律若干问题的解释对采购方式的选择或适用情形有何规定？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0557
+      },
+      "fewshot": {
+        "gen_time_s": 0.0778
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "中华人民共和国拍卖法对信息公开、公示或公告时限有何要求？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0557
+      },
+      "fewshot": {
+        "gen_time_s": 0.0778
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2053年总共有多少条中标记录？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0557
+      },
+      "fewshot": {
+        "gen_time_s": 0.0778
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2078年总共有多少条中标记录？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0563
+      },
+      "fewshot": {
+        "gen_time_s": 0.0772
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2074年哪些公司中标了医疗设备类采购且金额超过500万元？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0563
+      },
+      "fewshot": {
+        "gen_time_s": 0.0772
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "财政部关于政府采购竞争性磋商采购方式管理暂行办法有关问题的补充通知对合同签订、履行或变更有何要点？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0563
+      },
+      "fewshot": {
+        "gen_time_s": 0.0772
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2077年按代理机构统计各机构代理项目数并排序？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0563
+      },
+      "fewshot": {
+        "gen_time_s": 0.0772
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "铁路建设工程招标投标监管暂行办法对合同签订、履行或变更有何要点？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0551
+      },
+      "fewshot": {
+        "gen_time_s": 0.0788
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "国务院国有资产监督管理委员会关于印发《企业国有产权交易操作规则》的通知对信息公开、公示或公告时限有何要求？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0551
+      },
+      "fewshot": {
+        "gen_time_s": 0.0788
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "地方国有资产监管工作指导监督办法对合同签订、履行或变更有何要点？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0551
+      },
+      "fewshot": {
+        "gen_time_s": 0.0788
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "中华人民共和国文物保护法对采购方式的选择或适用情形有何规定？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0551
+      },
+      "fewshot": {
+        "gen_time_s": 0.0788
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "财政部关于在政府采购活动中查询及使用信用记录有关问题的通知对采购方式的选择或适用情形有何规定？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0548
+      },
+      "fewshot": {
+        "gen_time_s": 0.0785
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2052年哪家供应商中标次数最多？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0548
+      },
+      "fewshot": {
+        "gen_time_s": 0.0785
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "文物艺术品拍卖规程对质疑、投诉或权利救济途径如何表述？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0548
+      },
+      "fewshot": {
+        "gen_time_s": 0.0785
+      }
+    },
+    {
+      "pred_lenient": "F",
+      "gold": "F",
+      "question": "财政部关于做好政府采购信息公开工作的通知对质疑、投诉或权利救济途径如何表述？",
+      "correct_strict": true,
+      "pred_strict": "F",
+      "raw": "F",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0548
+      },
+      "fewshot": {
+        "gen_time_s": 0.0785
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2042年第3季度发布的中标公告有哪些？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0463
+      },
+      "fewshot": {
+        "gen_time_s": 0.0779
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2033年第1季度发布的中标公告有哪些？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0463
+      },
+      "fewshot": {
+        "gen_time_s": 0.0779
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2046年公开招标方式的项目占比是多少？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0463
+      },
+      "fewshot": {
+        "gen_time_s": 0.0779
+      }
+    },
+    {
+      "pred_lenient": "A",
+      "gold": "A",
+      "question": "2055年哪家供应商中标次数最多？",
+      "correct_strict": true,
+      "pred_strict": "A",
+      "raw": "A",
+      "correct_lenient": true,
+      "zeroshot": {
+        "gen_time_s": 0.0463
+      },
+      "fewshot": {
+        "gen_time_s": 0.0779
+      }
+    }
+  ],
+  "modes": [
+    "zeroshot",
+    "fewshot"
+  ]
+}

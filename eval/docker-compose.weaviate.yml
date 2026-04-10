@@ -1,0 +1,31 @@
+# 本地单机 Weaviate（自带向量，SentenceTransformer 在 eval 脚本里编码后写入）
+# 用法：在 eval 目录下
+#   docker compose -f docker-compose.weaviate.yml up -d
+# 默认 HTTP 8080、gRPC 50051；与 config 中 weaviate_http_port / weaviate_grpc_port 一致
+#
+# 参考：https://weaviate.io/developers/weaviate/installation/docker-compose
+
+services:
+  weaviate:
+    image: semitechnologies/weaviate:1.27.0
+    command:
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8080"
+      - --scheme
+      - http
+    ports:
+      - "8080:8080"
+      - "50051:50051"
+    volumes:
+      - weaviate_data:/var/lib/weaviate
+    environment:
+      QUERY_DEFAULTS_LIMIT: 25
+      AUTHENTICATION_ANONYMOUS_ACCESS_ENABLED: "true"
+      PERSISTENCE_DATA_PATH: /var/lib/weaviate
+      DEFAULT_VECTORIZER_MODULE: none
+      CLUSTER_HOSTNAME: node1
+
+volumes:
+  weaviate_data:

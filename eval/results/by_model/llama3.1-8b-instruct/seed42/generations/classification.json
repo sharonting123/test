@@ -1,0 +1,308 @@
+{
+  "items": [
+    {
+      "gold": "A",
+      "correct_lenient": true,
+      "pred_strict": "A",
+      "correct_strict": true,
+      "pred_lenient": "A",
+      "raw": "A",
+      "question": "2046年按代理机构统计各机构代理项目数并排序？",
+      "zeroshot": {
+        "gen_time_s": 0.1449
+      },
+      "fewshot": {
+        "gen_time_s": 0.0875
+      }
+    },
+    {
+      "gold": "A",
+      "correct_lenient": true,
+      "pred_strict": "A",
+      "correct_strict": true,
+      "pred_lenient": "A",
+      "raw": "A",
+      "question": "2029年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+      "zeroshot": {
+        "gen_time_s": 0.1449
+      },
+      "fewshot": {
+        "gen_time_s": 0.0875
+      }
+    },
+    {
+      "gold": "A",
+      "correct_lenient": true,
+      "pred_strict": "A",
+      "correct_strict": true,
+      "pred_lenient": "A",
+      "raw": "A",
+      "question": "2080年哪家供应商中标次数最多？",
+      "zeroshot": {
+        "gen_time_s": 0.1449
+      },
+      "fewshot": {
+        "gen_time_s": 0.0875
+      }
+    },
+    {
+      "gold": "A",
+      "correct_lenient": true,
+      "pred_strict": "A",
+      "correct_strict": true,
+      "pred_lenient": "A",
+      "raw": "A",
+      "question": "2074年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+      "zeroshot": {
+        "gen_time_s": 0.1449
+      },
+      "fewshot": {
+        "gen_time_s": 0.0875
+      }
+    },
+    {
+      "gold": "A",
+      "correct_lenient": true,
+      "pred_strict": "A",
+      "correct_strict": true,
+      "pred_lenient": "A",
+      "raw": "A",
+      "question": "2069年数据范围内，哪些中标供应商在同一年内至少中标了20个项目？",
+      "zeroshot": {
+        "gen_time_s": 0.0582
+      },
+      "fewshot": {
+        "gen_time_s": 0.0897
+      }
+    },
+    {
+      "gold": "A",
+      "correct_lenient": true,
+      "pred_strict": "A",
+      "correct_strict": true,
+      "pred_lenient": "A",
+      "raw": "A",
+      "question": "2052年哪些公司中标了医疗设备类采购且金额超过100万元？",
+      "zeroshot": {
+        "gen_time_s": 0.0582
+      },
+      "fewshot": {
+        "gen_time_s": 0.0897
+      }
+    },
+    {
+      "gold": "A",
+      "correct_lenient": true,
+      "pred_strict": "A",
+      "correct_strict": true,
+      "pred_lenient": "A",
+      "raw": "A",
+      "question": "2044年中标金额在100万以上且采购方式为竞争性谈判的项目有哪些？",
+      "zeroshot": {
+        "gen_time_s": 0.0582
+      },
+      "fewshot": {
+        "gen_time_s": 0.0897
+      }
+    },
+    {
+      "gold": "F",
+      "correct_lenient": true,
+      "pred_strict": "F",
+      "correct_strict": true,
+      "pred_lenient": "F",
+      "raw": "F",
+      "question": "国务院办公厅转发国务院国有资产监督管理委员会关于规范国有企业改制工作意见的通知对合同签订、履行或变更有何要点？",
+      "zeroshot": {
+        "gen_time_s": 0.0582
+      },
+      "fewshot": {
+        "gen_time_s": 0.0897
+      }
+    },
+    {
+      "gold": "A",
+      "correct_lenient": true,
+      "pred_strict": "A",
+      "correct_strict": true,
+      "pred_lenient": "A",
+      "raw": "A",
+      "question": "2041年按代理机构统计各机构代理项目数并排序？",
+      "zeroshot": {
+        "gen_time_s": 0.057
+      },
+      "fewshot": {
+        "gen_time_s": 0.0896
+      }
+    },
+    {
+      "gold": "F",
+      "correct_lenient": true,
+      "pred_strict": "F",
+      "correct_strict": true,
+      "pred_lenient": "F",
+      "raw": "F",
+      "question": "财政部办公厅关于印发《政府采购公告和公示信息格式规范(2020年版)》的通知对信息公开、公示或公告时限有何要求？",
+      "zeroshot": {
+        "gen_time_s": 0.057
+      },
+      "fewshot": {
+        "gen_time_s": 0.0896
+      }
+    },
+    {
+      "gold": "A",
+      "correct_lenient": true,
+      "pred_strict": "A",
+      "correct_strict": true,
+      "pred_lenient": "A",
+      "raw": "A",
+      "question": "2030年哪些公司中标了医疗设备类采购且金额超过500万元？",
+      "zeroshot": {
+        "gen_time_s": 0.057
+      },
+      "fewshot": {
+        "gen_time_s": 0.0896
+      }
+    },
+    {
+      "gold": "A",
+      "correct_lenient": true,
+      "pred_strict": "A",
+      "correct_strict": true,
+      "pred_lenient": "A",
+      "raw": "A",
+      "question": "2030年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+      "zeroshot": {
+        "gen_time_s": 0.057
+      },
+      "fewshot": {
+        "gen_time_s": 0.0896
+      }
+    },
+    {
+      "gold": "A",
+      "correct_lenient": true,
+      "pred_strict": "A",
+      "correct_strict": true,
+      "pred_lenient": "A",
+      "raw": "A",
+      "question": "2043年公示数据里，中标金额排前5名的项目编号和金额分别是多少？",
+      "zeroshot": {
+        "gen_time_s": 0.0592
+      },
+      "fewshot": {
+        "gen_time_s": 0.0897
+      }
+    },
+    {
+      "gold": "A",
+      "correct_lenient": true,
+      "pred_strict": "A",
+      "correct_strict": true,
+      "pred_lenient": "A",
+      "raw": "A",
+      "question": "2068年数据范围内，哪些中标供应商在同一年内至少中标了10个项目？",
+      "zeroshot": {
+        "gen_time_s": 0.0592
+      },
+      "fewshot": {
+        "gen_time_s": 0.0897
+      }
+    },
+    {
+      "gold": "A",
+      "correct_lenient": true,
+      "pred_strict": "A",
+      "correct_strict": true,
+      "pred_lenient": "A",
+      "raw": "A",
+      "question": "2071年第1季度发布的中标公告有哪些？",
+      "zeroshot": {
+        "gen_time_s": 0.0592
+      },
+      "fewshot": {
+        "gen_time_s": 0.0897
+      }
+    },
+    {
+      "gold": "F",
+      "correct_lenient": true,
+      "pred_strict": "F",
+      "correct_strict": true,
+      "pred_lenient": "F",
+      "raw": "F",
+      "question": "中国银保监会办公厅关于做好2020年银行业保险业服务“三农”领域重点工作的通知对质疑、投诉或权利救济途径如何表述？",
+      "zeroshot": {
+        "gen_time_s": 0.0592
+      },
+      "fewshot": {
+        "gen_time_s": 0.0897
+      }
+    },
+    {
+      "gold": "A",
+      "correct_lenient": true,
+      "pred_strict": "A",
+      "correct_strict": true,
+      "pred_lenient": "A",
+      "raw": "A",
+      "question": "2029年公开招标方式的项目占比是多少？",
+      "zeroshot": {
+        "gen_time_s": 0.0674
+      },
+      "fewshot": {
+        "gen_time_s": 0.0902
+      }
+    },
+    {
+      "gold": "F",
+      "correct_lenient": true,
+      "pred_strict": "F",
+      "correct_strict": true,
+      "pred_lenient": "F",
+      "raw": "F",
+      "question": "农业部、中央农村工作领导小组办公室、财政部等关于认真做好农村土地承包经营权确权登记颁证工作的意见对合同签订、履行或变更有何要点？",
+      "zeroshot": {
+        "gen_time_s": 0.0674
+      },
+      "fewshot": {
+        "gen_time_s": 0.0902
+      }
+    },
+    {
+      "gold": "A",
+      "correct_lenient": true,
+      "pred_strict": "A",
+      "correct_strict": true,
+      "pred_lenient": "A",
+      "raw": "A",
+      "question": "2064年数据范围内，哪些中标供应商在同一年内至少中标了10个项目？",
+      "zeroshot": {
+        "gen_time_s": 0.0674
+      },
+      "fewshot": {
+        "gen_time_s": 0.0902
+      }
+    },
+    {
+      "gold": "F",
+      "correct_lenient": true,
+      "pred_strict": "F",
+      "correct_strict": true,
+      "pred_lenient": "F",
+      "raw": "F",
+      "question": "财政部关于印发《政务信息系统政府采购管理暂行办法》的通知对信息公开、公示或公告时限有何要求？",
+      "zeroshot": {
+        "gen_time_s": 0.0674
+      },
+      "fewshot": {
+        "gen_time_s": 0.0902
+      }
+    }
+  ],
+  "modes": [
+    "zeroshot",
+    "fewshot"
+  ]
+}

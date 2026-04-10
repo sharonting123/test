@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-04-06 00:09:16",
+  "models": {
+    "glm-4-9b-chat": {
+      "model": "glm-4-9b-chat",
+      "max_new_tokens": 128,
+      "warmup": 1,
+      "vllm_support": "未测",
+      "int4_note": "未测",
+      "ttft_ms": 47.8,
+      "decode_tokens_per_s": 19.05,
+      "approx_new_tokens": 69,
+      "vram_peak_gb": 18.903,
+      "transformers_ok": true,
+      "transformers_display": "是"
+    }
+  }
+}
