@@ -1,0 +1,1044 @@
+F:\Openswam\projects\codes\
+├── eval\
+│   ├── config\
+│   │   ├── eas_models.example.json
+│   │   ├── env
+│   │   ├── env.example
+│   │   ├── mysql.example.json
+│   │   ├── mysql.local.json
+│   │   ├── rag_retrieval.example.json
+│   │   ├── rag_retrieval.json
+│   │   ├── rag_retrieval.milvus.example.json
+│   │   ├── rag_retrieval.pgvector.example.json
+│   │   ├── rag_retrieval.qdrant.example.json
+│   │   └── rag_retrieval.weaviate.example.json
+│   ├── data\
+│   │   ├── seed42\
+│   │   │   ├── _sampling_meta.json
+│   │   │   ├── classification.json
+│   │   │   ├── nl2sql.json
+│   │   │   └── rag.json
+│   │   ├── seed42n100\
+│   │   │   ├── _sampling_meta.json
+│   │   │   ├── classification.json
+│   │   │   ├── nl2sql.json
+│   │   │   └── rag.json
+│   │   ├── classification.json
+│   │   ├── nl2sql.json
+│   │   └── rag.json
+│   ├── docs\
+│   │   ├── # 开源大模型选型评测报告（4模型完整版）.md
+│   │   ├── directory_structure.md
+│   │   ├── directory_structure_brief.md
+│   │   ├── embedding_retrieval_evaluation_report.md
+│   │   ├── evaluation_metrics_by_scenario.md
+│   │   ├── evaluation_metrics_reference.md
+│   │   ├── external_benchmarks_ceval_cmmlu_dusql_dureader.md
+│   │   ├── four_model_efficiency_engineering_table.md
+│   │   ├── four_model_metric_system.md
+│   │   ├── four_model_metric_system_xmind.md
+│   │   ├── four_model_score_derivation_seed42.md
+│   │   ├── gold_label_generation.md
+│   │   ├── nl2sql_zeroshot_exec_mismatch_seed42n100.md
+│   │   ├── rag_pipeline_flowchart.md
+│   │   ├── README.md
+│   │   └── run_commands.md
+│   ├── evaluators\
+│   │   ├── __init__.py
+│   │   ├── classification_eval.py
+│   │   ├── nl2sql_eval.py
+│   │   └── rag_eval.py
+│   ├── models\
+│   │   ├── __init__.py
+│   │   └── model_registry.py
+│   ├── results\
+│   │   ├── backup\
+│   │   │   ├── 20260404_035143_report.md
+│   │   │   ├── 20260404_035143_summary.json
+│   │   │   ├── 20260404_044058_report.md
+│   │   │   ├── 20260404_044058_summary.json
+│   │   │   ├── 20260404_080527_radar_fewshot.png
+│   │   │   ├── 20260404_080527_radar_zeroshot.png
+│   │   │   ├── 20260404_080527_report.md
+│   │   │   ├── 20260404_080527_summary.json
+│   │   │   ├── 20260404_094336_radar_fewshot.png
+│   │   │   ├── 20260404_094336_radar_zeroshot.png
+│   │   │   ├── 20260404_094336_report.md
+│   │   │   ├── 20260404_094336_summary.json
+│   │   │   ├── 20260404_104139_radar_fewshot.png
+│   │   │   ├── 20260404_104139_radar_zeroshot.png
+│   │   │   ├── 20260404_104139_report.md
+│   │   │   ├── 20260404_104139_summary.json
+│   │   │   ├── 20260404_110116_radar_fewshot.png
+│   │   │   ├── 20260404_110116_radar_zeroshot.png
+│   │   │   ├── 20260404_110116_report.md
+│   │   │   ├── 20260404_110116_summary.json
+│   │   │   ├── 20260404_113250_radar_fewshot.png
+│   │   │   ├── 20260404_113250_radar_zeroshot.png
+│   │   │   ├── 20260404_113250_report.md
+│   │   │   ├── 20260404_113250_summary.json
+│   │   │   ├── 20260404_121137_radar_fewshot.png
+│   │   │   ├── 20260404_121137_radar_zeroshot.png
+│   │   │   ├── 20260404_121137_report.md
+│   │   │   ├── 20260404_121137_summary.json
+│   │   │   ├── benchmark_llama3.1-8b-instruct.json
+│   │   │   ├── benchmark_qwen3-8b-instruct.json
+│   │   │   ├── download_models.log
+│   │   │   └── qwen3_local_full_eval.log
+│   │   ├── by_model\
+│   │   │   ├── chatglm2-6b\
+│   │   │   │   ├── seed42\
+│   │   │   │   │   ├── generations\
+│   │   │   │   │   │   ├── classification.json
+│   │   │   │   │   │   ├── nl2sql.json
+│   │   │   │   │   │   └── rag.json
+│   │   │   │   │   ├── 20260404_141555.json
+│   │   │   │   │   ├── 20260404_141555_radar_fewshot.png
+│   │   │   │   │   ├── 20260404_141555_radar_zeroshot.png
+│   │   │   │   │   ├── 20260404_141555_report.md
+│   │   │   │   │   ├── 20260404_141555_summary.json
+│   │   │   │   │   ├── 20260406_031035.json
+│   │   │   │   │   ├── 20260406_031035_radar_fewshot.png
+│   │   │   │   │   ├── 20260406_031035_radar_zeroshot.png
+│   │   │   │   │   ├── 20260406_031035_report.md
+│   │   │   │   │   └── 20260406_031035_summary.json
+│   │   │   │   └── benchmark_chatglm2-6b.json
+│   │   │   ├── glm-4-9b-chat\
+│   │   │   │   ├── seed42\
+│   │   │   │   │   ├── generations\
+│   │   │   │   │   │   ├── classification.json
+│   │   │   │   │   │   ├── nl2sql.json
+│   │   │   │   │   │   └── rag.json
+│   │   │   │   │   ├── 20260406_000917.json
+│   │   │   │   │   ├── 20260406_000917_radar_fewshot.png
+│   │   │   │   │   ├── 20260406_000917_radar_zeroshot.png
+│   │   │   │   │   ├── 20260406_000917_report.md
+│   │   │   │   │   └── 20260406_000917_summary.json
+│   │   │   │   ├── 20260405_143526.json
+│   │   │   │   ├── 20260405_143526_report.md
+│   │   │   │   ├── 20260405_143526_summary.json
+│   │   │   │   └── benchmark_glm-4-9b-chat.json
+│   │   │   ├── llama3.1-8b-instruct\
+│   │   │   │   ├── seed42\
+│   │   │   │   │   ├── generations\
+│   │   │   │   │   │   ├── classification.json
+│   │   │   │   │   │   ├── nl2sql.json
+│   │   │   │   │   │   └── rag.json
+│   │   │   │   │   ├── 20260404_121137.json
+│   │   │   │   │   ├── 20260404_154441.json
+│   │   │   │   │   ├── 20260404_154441_radar_fewshot.png
+│   │   │   │   │   ├── 20260404_154441_radar_zeroshot.png
+│   │   │   │   │   ├── 20260404_154441_report.md
+│   │   │   │   │   ├── 20260404_154441_summary.json
+│   │   │   │   │   ├── 20260406_024930.json
+│   │   │   │   │   ├── 20260406_024930_radar_fewshot.png
+│   │   │   │   │   ├── 20260406_024930_radar_zeroshot.png
+│   │   │   │   │   ├── 20260406_024930_report.md
+│   │   │   │   │   └── 20260406_024930_summary.json
+│   │   │   │   ├── seed42n100\
+│   │   │   │   │   ├── generations\
+│   │   │   │   │   │   ├── classification.json
+│   │   │   │   │   │   ├── nl2sql.json
+│   │   │   │   │   │   └── rag.json
+│   │   │   │   │   ├── 20260405_110822.json
+│   │   │   │   │   ├── 20260405_110822_radar_fewshot.png
+│   │   │   │   │   ├── 20260405_110822_radar_zeroshot.png
+│   │   │   │   │   ├── 20260405_110822_report.md
+│   │   │   │   │   └── 20260405_110822_summary.json
+│   │   │   │   └── benchmark_llama3.1-8b-instruct.json
+│   │   │   ├── qwen3-8b-instruct\
+│   │   │   │   ├── seed42\
+│   │   │   │   │   ├── generations\
+│   │   │   │   │   │   ├── classification.json
+│   │   │   │   │   │   ├── nl2sql.json
+│   │   │   │   │   │   └── rag.json
+│   │   │   │   │   ├── 20260404_152340.json
+│   │   │   │   │   ├── 20260404_152340_radar_fewshot.png
+│   │   │   │   │   ├── 20260404_152340_radar_zeroshot.png
+│   │   │   │   │   ├── 20260404_152340_report.md
+│   │   │   │   │   ├── 20260404_152340_summary.json
+│   │   │   │   │   ├── 20260406_024050.json
+│   │   │   │   │   ├── 20260406_024050_radar_fewshot.png
+│   │   │   │   │   ├── 20260406_024050_radar_zeroshot.png
+│   │   │   │   │   ├── 20260406_024050_report.md
+│   │   │   │   │   ├── 20260406_024050_summary.json
+│   │   │   │   │   ├── 20260406_025917.json
+│   │   │   │   │   ├── 20260406_025917_radar_fewshot.png
+│   │   │   │   │   ├── 20260406_025917_radar_zeroshot.png
+│   │   │   │   │   ├── 20260406_025917_report.md
+│   │   │   │   │   ├── 20260406_025917_retrieval_metrics.json
+│   │   │   │   │   └── 20260406_025917_summary.json
+│   │   │   │   ├── seed42n100\
+│   │   │   │   │   ├── generations\
+│   │   │   │   │   │   ├── classification.json
+│   │   │   │   │   │   ├── nl2sql.json
+│   │   │   │   │   │   └── rag.json
+│   │   │   │   │   ├── 20260405_094610.json
+│   │   │   │   │   ├── 20260405_094610_radar_fewshot.png
+│   │   │   │   │   ├── 20260405_094610_radar_zeroshot.png
+│   │   │   │   │   ├── 20260405_094610_report.md
+│   │   │   │   │   ├── 20260405_094610_summary.json
+│   │   │   │   │   ├── 20260405_123815.json
+│   │   │   │   │   ├── 20260405_123815_radar_fewshot.png
+│   │   │   │   │   ├── 20260405_123815_radar_zeroshot.png
+│   │   │   │   │   ├── 20260405_123815_report.md
+│   │   │   │   │   ├── 20260405_123815_summary.json
+│   │   │   │   │   └── nl2sql_zeroshot_exec_mismatch.json
+│   │   │   │   └── benchmark_qwen3-8b-instruct.json
+│   │   │   └── seed42\
+│   │   │       ├── generations\
+│   │   │       │   ├── classification.json
+│   │   │       │   ├── nl2sql.json
+│   │   │       │   └── rag.json
+│   │   │       ├── 20260404_035143.json
+│   │   │       ├── 20260404_044058.json
+│   │   │       ├── 20260404_080527.json
+│   │   │       ├── 20260404_094336.json
+│   │   │       ├── 20260404_104139.json
+│   │   │       ├── 20260404_110116.json
+│   │   │       └── 20260404_113250.json
+│   │   ├── embedding_bge-large-zh-v1.5_full_rag\
+│   │   │   ├── bge-large-zh-v1.5\
+│   │   │   │   ├── metrics.json
+│   │   │   │   └── policy.faiss
+│   │   │   └── summary.json
+│   │   ├── embedding_bge-m3_full_rag\
+│   │   │   ├── bge-m3\
+│   │   │   │   ├── metrics.json
+│   │   │   │   └── policy.faiss
+│   │   │   └── summary.json
+│   │   ├── embedding_bge_large_zh_v15_full_rag\
+│   │   │   ├── bge-large-zh-v1.5\
+│   │   │   │   ├── metrics.json
+│   │   │   │   └── policy.faiss
+│   │   │   └── summary.json
+│   │   ├── embedding_bge_m3_full_rag\
+│   │   │   ├── bge-m3\
+│   │   │   │   ├── metrics.json
+│   │   │   │   └── policy.faiss
+│   │   │   └── summary.json
+│   │   ├── embedding_gte-large-zh_full_rag\
+│   │   │   ├── gte-large-zh\
+│   │   │   │   ├── metrics.json
+│   │   │   │   └── policy.faiss
+│   │   │   └── summary.json
+│   │   ├── embedding_gte_large_zh_full_rag\
+│   │   │   ├── gte-large-zh\
+│   │   │   │   ├── metrics.json
+│   │   │   │   └── policy.faiss
+│   │   │   └── summary.json
+│   │   ├── embedding_qwen3-embedding-0.6B_full_rag\
+│   │   │   ├── qwen3-embedding-0.6B\
+│   │   │   │   ├── metrics.json
+│   │   │   │   └── policy.faiss
+│   │   │   └── summary.json
+│   │   ├── embedding_qwen3_embedding_06b_full_rag\
+│   │   │   ├── qwen3-embedding-0.6B\
+│   │   │   │   ├── metrics.json
+│   │   │   │   ├── policy.faiss
+│   │   │   │   └── policy_chunks.json
+│   │   │   └── summary.json
+│   │   ├── embedding_text2vec-base-chinese_full_rag\
+│   │   │   ├── text2vec-base-chinese\
+│   │   │   │   ├── metrics.json
+│   │   │   │   └── policy.faiss
+│   │   │   └── summary.json
+│   │   ├── embedding_text2vec_base_chinese_full_rag\
+│   │   │   ├── text2vec-base-chinese\
+│   │   │   │   ├── metrics.json
+│   │   │   │   └── policy.faiss
+│   │   │   └── summary.json
+│   │   └── seed42_4model_compare\
+│   │       ├── seed42_4models_20260406_031035_radar_fewshot.png
+│   │       ├── seed42_4models_20260406_031035_radar_fewshot_v2.png
+│   │       ├── seed42_4models_20260406_031035_radar_zeroshot.png
+│   │       └── seed42_4models_20260406_031035_radar_zeroshot_v2.png
+│   ├── scripts\
+│   │   ├── _clear_vector_dbs_eval.py
+│   │   ├── benchmark_embedding_retrieval.py
+│   │   ├── benchmark_faiss_perf.py
+│   │   ├── benchmark_inference.py
+│   │   ├── benchmark_model_db_retrieval_matrix.py
+│   │   ├── benchmark_vector_db_perf.py
+│   │   ├── build_faiss_index.py
+│   │   ├── clear_vector_dbs_eval.sh
+│   │   ├── compute_rag_retrieval_metrics.py
+│   │   ├── download_models.py
+│   │   ├── export_embedding_retrieval_report.py
+│   │   ├── generate_all_eval_data.py
+│   │   ├── generate_rag_dataset.py
+│   │   ├── ingest_policy_chunks_to_chroma.py
+│   │   ├── ingest_policy_chunks_to_milvus.py
+│   │   ├── ingest_policy_chunks_to_pgvector.py
+│   │   ├── ingest_policy_chunks_to_qdrant.py
+│   │   ├── ingest_policy_chunks_to_weaviate.py
+│   │   ├── install_pytorch_cu124_aliyun.sh
+│   │   ├── make_macos_eval_snippet.py
+│   │   ├── merge_benchmark_json.py
+│   │   ├── plot_search_throughput_comparison.py
+│   │   ├── plot_seed42_four_model_radar.py
+│   │   ├── READ_ME.md
+│   │   ├── rebuild_policy_chunks_from_mysql_and_build_faiss.py
+│   │   ├── regenerate_report.py
+│   │   ├── run_benchmark_vector_db_bge_m3.sh
+│   │   ├── run_benchmark_vector_db_qwen3.sh
+│   │   ├── run_eval_api.sh
+│   │   ├── run_eval_cuda.sh
+│   │   ├── run_eval_full1200.sh
+│   │   ├── run_eval_glm4_9b_seed42n100.sh
+│   │   ├── run_eval_seed42.sh
+│   │   ├── run_eval_seed42n100.sh
+│   │   ├── run_mmlu_pro_zhen.py
+│   │   ├── run_retrieval_matrix_bge_m3.sh
+│   │   ├── run_retrieval_matrix_qwen3.sh
+│   │   ├── smoke_chroma_rag.py
+│   │   ├── smoke_faiss_rag.py
+│   │   ├── smoke_milvus_rag.py
+│   │   ├── smoke_pgvector_rag.py
+│   │   ├── smoke_qdrant_rag.py
+│   │   ├── smoke_weaviate_rag.py
+│   │   ├── start_retrieval_chroma.sh
+│   │   ├── start_retrieval_faiss.sh
+│   │   ├── start_retrieval_milvus.sh
+│   │   ├── start_retrieval_pgvector.sh
+│   │   ├── start_retrieval_qdrant.sh
+│   │   └── start_retrieval_weaviate.sh
+│   ├── utils\
+│   │   ├── __init__.py
+│   │   ├── chroma_retriever.py
+│   │   ├── eval_paths.py
+│   │   ├── faiss_retriever.py
+│   │   ├── hf_chat_inputs.py
+│   │   ├── milvus_retriever.py
+│   │   ├── model_paths.py
+│   │   ├── mysql_policy.py
+│   │   ├── mysql_settings.py
+│   │   ├── pgvector_retriever.py
+│   │   ├── prompts.py
+│   │   ├── qdrant_retriever.py
+│   │   ├── radar_plots.py
+│   │   ├── rag_retrieval_config.py
+│   │   ├── report.py
+│   │   ├── retrieval_metrics.py
+│   │   ├── subsample.py
+│   │   └── weaviate_retriever.py
+│   ├── cost_analysis.md
+│   ├── docker-compose.chroma.yml
+│   ├── docker-compose.milvus.yml
+│   ├── docker-compose.pgvector.yml
+│   ├── docker-compose.qdrant.yml
+│   ├── docker-compose.weaviate.yml
+│   ├── gen_cost_analysis.py
+│   ├── gen_macos_code_box.py
+│   ├── gen_report_charts.py
+│   ├── gen_report_docx_v2.py
+│   ├── gen_report_final.py
+│   ├── gen_report_final_v2.py
+│   ├── requirements.txt
+│   └── run_eval.py
+├── worktree\
+│   ├── 0b0e9cf4-fa9a-4323-a88c-09f384423ad4\
+│   │   ├── eval\
+│   │   │   ├── config\
+│   │   │   │   ├── eas_models.example.json
+│   │   │   │   ├── env
+│   │   │   │   ├── env.example
+│   │   │   │   ├── mysql.example.json
+│   │   │   │   ├── rag_retrieval.example.json
+│   │   │   │   ├── rag_retrieval.json
+│   │   │   │   ├── rag_retrieval.milvus.example.json
+│   │   │   │   ├── rag_retrieval.pgvector.example.json
+│   │   │   │   ├── rag_retrieval.qdrant.example.json
+│   │   │   │   └── rag_retrieval.weaviate.example.json
+│   │   │   ├── data\
+│   │   │   │   ├── seed42\
+│   │   │   │   │   ├── _sampling_meta.json
+│   │   │   │   │   ├── classification.json
+│   │   │   │   │   ├── nl2sql.json
+│   │   │   │   │   └── rag.json
+│   │   │   │   ├── seed42n100\
+│   │   │   │   │   ├── _sampling_meta.json
+│   │   │   │   │   ├── classification.json
+│   │   │   │   │   ├── nl2sql.json
+│   │   │   │   │   └── rag.json
+│   │   │   │   ├── classification.json
+│   │   │   │   ├── nl2sql.json
+│   │   │   │   └── rag.json
+│   │   │   ├── docs\
+│   │   │   │   ├── # 开源大模型选型评测报告（4模型完整版）.md
+│   │   │   │   ├── directory_structure.md
+│   │   │   │   ├── directory_structure_brief.md
+│   │   │   │   ├── embedding_retrieval_evaluation_report.md
+│   │   │   │   ├── evaluation_metrics_by_scenario.md
+│   │   │   │   ├── evaluation_metrics_reference.md
+│   │   │   │   ├── external_benchmarks_ceval_cmmlu_dusql_dureader.md
+│   │   │   │   ├── four_model_efficiency_engineering_table.md
+│   │   │   │   ├── four_model_metric_system.md
+│   │   │   │   ├── four_model_metric_system_xmind.md
+│   │   │   │   ├── four_model_score_derivation_seed42.md
+│   │   │   │   ├── gold_label_generation.md
+│   │   │   │   ├── nl2sql_zeroshot_exec_mismatch_seed42n100.md
+│   │   │   │   ├── rag_pipeline_flowchart.md
+│   │   │   │   ├── README.md
+│   │   │   │   └── run_commands.md
+│   │   │   ├── evaluators\
+│   │   │   │   ├── __init__.py
+│   │   │   │   ├── classification_eval.py
+│   │   │   │   ├── nl2sql_eval.py
+│   │   │   │   └── rag_eval.py
+│   │   │   ├── models\
+│   │   │   │   ├── __init__.py
+│   │   │   │   └── model_registry.py
+│   │   │   ├── results\
+│   │   │   │   ├── backup\
+│   │   │   │   │   ├── 20260404_035143_report.md
+│   │   │   │   │   ├── 20260404_035143_summary.json
+│   │   │   │   │   ├── 20260404_044058_report.md
+│   │   │   │   │   ├── 20260404_044058_summary.json
+│   │   │   │   │   ├── 20260404_080527_radar_fewshot.png
+│   │   │   │   │   ├── 20260404_080527_radar_zeroshot.png
+│   │   │   │   │   ├── 20260404_080527_report.md
+│   │   │   │   │   ├── 20260404_080527_summary.json
+│   │   │   │   │   ├── 20260404_094336_radar_fewshot.png
+│   │   │   │   │   ├── 20260404_094336_radar_zeroshot.png
+│   │   │   │   │   ├── 20260404_094336_report.md
+│   │   │   │   │   ├── 20260404_094336_summary.json
+│   │   │   │   │   ├── 20260404_104139_radar_fewshot.png
+│   │   │   │   │   ├── 20260404_104139_radar_zeroshot.png
+│   │   │   │   │   ├── 20260404_104139_report.md
+│   │   │   │   │   ├── 20260404_104139_summary.json
+│   │   │   │   │   ├── 20260404_110116_radar_fewshot.png
+│   │   │   │   │   ├── 20260404_110116_radar_zeroshot.png
+│   │   │   │   │   ├── 20260404_110116_report.md
+│   │   │   │   │   ├── 20260404_110116_summary.json
+│   │   │   │   │   ├── 20260404_113250_radar_fewshot.png
+│   │   │   │   │   ├── 20260404_113250_radar_zeroshot.png
+│   │   │   │   │   ├── 20260404_113250_report.md
+│   │   │   │   │   ├── 20260404_113250_summary.json
+│   │   │   │   │   ├── 20260404_121137_radar_fewshot.png
+│   │   │   │   │   ├── 20260404_121137_radar_zeroshot.png
+│   │   │   │   │   ├── 20260404_121137_report.md
+│   │   │   │   │   ├── 20260404_121137_summary.json
+│   │   │   │   │   ├── benchmark_llama3.1-8b-instruct.json
+│   │   │   │   │   ├── benchmark_qwen3-8b-instruct.json
+│   │   │   │   │   ├── download_models.log
+│   │   │   │   │   └── qwen3_local_full_eval.log
+│   │   │   │   ├── by_model\
+│   │   │   │   │   ├── chatglm2-6b\
+│   │   │   │   │   │   ├── seed42\
+│   │   │   │   │   │   │   ├── generations\
+│   │   │   │   │   │   │   │   ├── classification.json
+│   │   │   │   │   │   │   │   ├── nl2sql.json
+│   │   │   │   │   │   │   │   └── rag.json
+│   │   │   │   │   │   │   ├── 20260404_141555.json
+│   │   │   │   │   │   │   ├── 20260404_141555_radar_fewshot.png
+│   │   │   │   │   │   │   ├── 20260404_141555_radar_zeroshot.png
+│   │   │   │   │   │   │   ├── 20260404_141555_report.md
+│   │   │   │   │   │   │   ├── 20260404_141555_summary.json
+│   │   │   │   │   │   │   ├── 20260406_031035.json
+│   │   │   │   │   │   │   ├── 20260406_031035_radar_fewshot.png
+│   │   │   │   │   │   │   ├── 20260406_031035_radar_zeroshot.png
+│   │   │   │   │   │   │   ├── 20260406_031035_report.md
+│   │   │   │   │   │   │   └── 20260406_031035_summary.json
+│   │   │   │   │   │   └── benchmark_chatglm2-6b.json
+│   │   │   │   │   ├── glm-4-9b-chat\
+│   │   │   │   │   │   ├── seed42\
+│   │   │   │   │   │   │   ├── generations\
+│   │   │   │   │   │   │   │   ├── classification.json
+│   │   │   │   │   │   │   │   ├── nl2sql.json
+│   │   │   │   │   │   │   │   └── rag.json
+│   │   │   │   │   │   │   ├── 20260406_000917.json
+│   │   │   │   │   │   │   ├── 20260406_000917_radar_fewshot.png
+│   │   │   │   │   │   │   ├── 20260406_000917_radar_zeroshot.png
+│   │   │   │   │   │   │   ├── 20260406_000917_report.md
+│   │   │   │   │   │   │   └── 20260406_000917_summary.json
+│   │   │   │   │   │   ├── 20260405_143526.json
+│   │   │   │   │   │   ├── 20260405_143526_report.md
+│   │   │   │   │   │   ├── 20260405_143526_summary.json
+│   │   │   │   │   │   └── benchmark_glm-4-9b-chat.json
+│   │   │   │   │   ├── llama3.1-8b-instruct\
+│   │   │   │   │   │   ├── seed42\
+│   │   │   │   │   │   │   ├── generations\
+│   │   │   │   │   │   │   │   ├── classification.json
+│   │   │   │   │   │   │   │   ├── nl2sql.json
+│   │   │   │   │   │   │   │   └── rag.json
+│   │   │   │   │   │   │   ├── 20260404_121137.json
+│   │   │   │   │   │   │   ├── 20260404_154441.json
+│   │   │   │   │   │   │   ├── 20260404_154441_radar_fewshot.png
+│   │   │   │   │   │   │   ├── 20260404_154441_radar_zeroshot.png
+│   │   │   │   │   │   │   ├── 20260404_154441_report.md
+│   │   │   │   │   │   │   ├── 20260404_154441_summary.json
+│   │   │   │   │   │   │   ├── 20260406_024930.json
+│   │   │   │   │   │   │   ├── 20260406_024930_radar_fewshot.png
+│   │   │   │   │   │   │   ├── 20260406_024930_radar_zeroshot.png
+│   │   │   │   │   │   │   ├── 20260406_024930_report.md
+│   │   │   │   │   │   │   └── 20260406_024930_summary.json
+│   │   │   │   │   │   ├── seed42n100\
+│   │   │   │   │   │   │   ├── generations\
+│   │   │   │   │   │   │   │   ├── classification.json
+│   │   │   │   │   │   │   │   ├── nl2sql.json
+│   │   │   │   │   │   │   │   └── rag.json
+│   │   │   │   │   │   │   ├── 20260405_110822.json
+│   │   │   │   │   │   │   ├── 20260405_110822_radar_fewshot.png
+│   │   │   │   │   │   │   ├── 20260405_110822_radar_zeroshot.png
+│   │   │   │   │   │   │   ├── 20260405_110822_report.md
+│   │   │   │   │   │   │   └── 20260405_110822_summary.json
+│   │   │   │   │   │   └── benchmark_llama3.1-8b-instruct.json
+│   │   │   │   │   ├── qwen3-8b-instruct\
+│   │   │   │   │   │   ├── seed42\
+│   │   │   │   │   │   │   ├── generations\
+│   │   │   │   │   │   │   │   ├── classification.json
+│   │   │   │   │   │   │   │   ├── nl2sql.json
+│   │   │   │   │   │   │   │   └── rag.json
+│   │   │   │   │   │   │   ├── 20260404_152340.json
+│   │   │   │   │   │   │   ├── 20260404_152340_radar_fewshot.png
+│   │   │   │   │   │   │   ├── 20260404_152340_radar_zeroshot.png
+│   │   │   │   │   │   │   ├── 20260404_152340_report.md
+│   │   │   │   │   │   │   ├── 20260404_152340_summary.json
+│   │   │   │   │   │   │   ├── 20260406_024050.json
+│   │   │   │   │   │   │   ├── 20260406_024050_radar_fewshot.png
+│   │   │   │   │   │   │   ├── 20260406_024050_radar_zeroshot.png
+│   │   │   │   │   │   │   ├── 20260406_024050_report.md
+│   │   │   │   │   │   │   ├── 20260406_024050_summary.json
+│   │   │   │   │   │   │   ├── 20260406_025917.json
+│   │   │   │   │   │   │   ├── 20260406_025917_radar_fewshot.png
+│   │   │   │   │   │   │   ├── 20260406_025917_radar_zeroshot.png
+│   │   │   │   │   │   │   ├── 20260406_025917_report.md
+│   │   │   │   │   │   │   ├── 20260406_025917_retrieval_metrics.json
+│   │   │   │   │   │   │   └── 20260406_025917_summary.json
+│   │   │   │   │   │   ├── seed42n100\
+│   │   │   │   │   │   │   ├── generations\
+│   │   │   │   │   │   │   │   ├── classification.json
+│   │   │   │   │   │   │   │   ├── nl2sql.json
+│   │   │   │   │   │   │   │   └── rag.json
+│   │   │   │   │   │   │   ├── 20260405_094610.json
+│   │   │   │   │   │   │   ├── 20260405_094610_radar_fewshot.png
+│   │   │   │   │   │   │   ├── 20260405_094610_radar_zeroshot.png
+│   │   │   │   │   │   │   ├── 20260405_094610_report.md
+│   │   │   │   │   │   │   ├── 20260405_094610_summary.json
+│   │   │   │   │   │   │   ├── 20260405_123815.json
+│   │   │   │   │   │   │   ├── 20260405_123815_radar_fewshot.png
+│   │   │   │   │   │   │   ├── 20260405_123815_radar_zeroshot.png
+│   │   │   │   │   │   │   ├── 20260405_123815_report.md
+│   │   │   │   │   │   │   ├── 20260405_123815_summary.json
+│   │   │   │   │   │   │   └── nl2sql_zeroshot_exec_mismatch.json
+│   │   │   │   │   │   └── benchmark_qwen3-8b-instruct.json
+│   │   │   │   │   └── seed42\
+│   │   │   │   │       ├── generations\
+│   │   │   │   │       │   ├── classification.json
+│   │   │   │   │       │   ├── nl2sql.json
+│   │   │   │   │       │   └── rag.json
+│   │   │   │   │       ├── 20260404_035143.json
+│   │   │   │   │       ├── 20260404_044058.json
+│   │   │   │   │       ├── 20260404_080527.json
+│   │   │   │   │       ├── 20260404_094336.json
+│   │   │   │   │       ├── 20260404_104139.json
+│   │   │   │   │       ├── 20260404_110116.json
+│   │   │   │   │       └── 20260404_113250.json
+│   │   │   │   ├── embedding_bge-large-zh-v1.5_full_rag\
+│   │   │   │   │   ├── bge-large-zh-v1.5\
+│   │   │   │   │   │   ├── metrics.json
+│   │   │   │   │   │   └── policy.faiss
+│   │   │   │   │   └── summary.json
+│   │   │   │   ├── embedding_bge-m3_full_rag\
+│   │   │   │   │   ├── bge-m3\
+│   │   │   │   │   │   ├── metrics.json
+│   │   │   │   │   │   └── policy.faiss
+│   │   │   │   │   └── summary.json
+│   │   │   │   ├── embedding_bge_large_zh_v15_full_rag\
+│   │   │   │   │   ├── bge-large-zh-v1.5\
+│   │   │   │   │   │   ├── metrics.json
+│   │   │   │   │   │   └── policy.faiss
+│   │   │   │   │   └── summary.json
+│   │   │   │   ├── embedding_bge_m3_full_rag\
+│   │   │   │   │   ├── bge-m3\
+│   │   │   │   │   │   ├── metrics.json
+│   │   │   │   │   │   └── policy.faiss
+│   │   │   │   │   └── summary.json
+│   │   │   │   ├── embedding_gte-large-zh_full_rag\
+│   │   │   │   │   ├── gte-large-zh\
+│   │   │   │   │   │   ├── metrics.json
+│   │   │   │   │   │   └── policy.faiss
+│   │   │   │   │   └── summary.json
+│   │   │   │   ├── embedding_gte_large_zh_full_rag\
+│   │   │   │   │   ├── gte-large-zh\
+│   │   │   │   │   │   ├── metrics.json
+│   │   │   │   │   │   └── policy.faiss
+│   │   │   │   │   └── summary.json
+│   │   │   │   ├── embedding_qwen3-embedding-0.6B_full_rag\
+│   │   │   │   │   ├── qwen3-embedding-0.6B\
+│   │   │   │   │   │   ├── metrics.json
+│   │   │   │   │   │   └── policy.faiss
+│   │   │   │   │   └── summary.json
+│   │   │   │   ├── embedding_qwen3_embedding_06b_full_rag\
+│   │   │   │   │   ├── qwen3-embedding-0.6B\
+│   │   │   │   │   │   ├── metrics.json
+│   │   │   │   │   │   ├── policy.faiss
+│   │   │   │   │   │   └── policy_chunks.json
+│   │   │   │   │   └── summary.json
+│   │   │   │   ├── embedding_text2vec-base-chinese_full_rag\
+│   │   │   │   │   ├── text2vec-base-chinese\
+│   │   │   │   │   │   ├── metrics.json
+│   │   │   │   │   │   └── policy.faiss
+│   │   │   │   │   └── summary.json
+│   │   │   │   ├── embedding_text2vec_base_chinese_full_rag\
+│   │   │   │   │   ├── text2vec-base-chinese\
+│   │   │   │   │   │   ├── metrics.json
+│   │   │   │   │   │   └── policy.faiss
+│   │   │   │   │   └── summary.json
+│   │   │   │   └── seed42_4model_compare\
+│   │   │   │       ├── seed42_4models_20260406_031035_radar_fewshot.png
+│   │   │   │       ├── seed42_4models_20260406_031035_radar_fewshot_v2.png
+│   │   │   │       ├── seed42_4models_20260406_031035_radar_zeroshot.png
+│   │   │   │       └── seed42_4models_20260406_031035_radar_zeroshot_v2.png
+│   │   │   ├── scripts\
+│   │   │   │   ├── _clear_vector_dbs_eval.py
+│   │   │   │   ├── benchmark_embedding_retrieval.py
+│   │   │   │   ├── benchmark_faiss_perf.py
+│   │   │   │   ├── benchmark_inference.py
+│   │   │   │   ├── benchmark_model_db_retrieval_matrix.py
+│   │   │   │   ├── benchmark_vector_db_perf.py
+│   │   │   │   ├── build_faiss_index.py
+│   │   │   │   ├── clear_vector_dbs_eval.sh
+│   │   │   │   ├── compute_rag_retrieval_metrics.py
+│   │   │   │   ├── download_models.py
+│   │   │   │   ├── export_embedding_retrieval_report.py
+│   │   │   │   ├── generate_all_eval_data.py
+│   │   │   │   ├── generate_rag_dataset.py
+│   │   │   │   ├── ingest_policy_chunks_to_chroma.py
+│   │   │   │   ├── ingest_policy_chunks_to_milvus.py
+│   │   │   │   ├── ingest_policy_chunks_to_pgvector.py
+│   │   │   │   ├── ingest_policy_chunks_to_qdrant.py
+│   │   │   │   ├── ingest_policy_chunks_to_weaviate.py
+│   │   │   │   ├── install_pytorch_cu124_aliyun.sh
+│   │   │   │   ├── make_macos_eval_snippet.py
+│   │   │   │   ├── merge_benchmark_json.py
+│   │   │   │   ├── plot_search_throughput_comparison.py
+│   │   │   │   ├── plot_seed42_four_model_radar.py
+│   │   │   │   ├── READ_ME.md
+│   │   │   │   ├── rebuild_policy_chunks_from_mysql_and_build_faiss.py
+│   │   │   │   ├── regenerate_report.py
+│   │   │   │   ├── run_benchmark_vector_db_bge_m3.sh
+│   │   │   │   ├── run_benchmark_vector_db_qwen3.sh
+│   │   │   │   ├── run_eval_api.sh
+│   │   │   │   ├── run_eval_cuda.sh
+│   │   │   │   ├── run_eval_full1200.sh
+│   │   │   │   ├── run_eval_glm4_9b_seed42n100.sh
+│   │   │   │   ├── run_eval_seed42.sh
+│   │   │   │   ├── run_eval_seed42n100.sh
+│   │   │   │   ├── run_mmlu_pro_zhen.py
+│   │   │   │   ├── run_retrieval_matrix_bge_m3.sh
+│   │   │   │   ├── run_retrieval_matrix_qwen3.sh
+│   │   │   │   ├── smoke_chroma_rag.py
+│   │   │   │   ├── smoke_faiss_rag.py
+│   │   │   │   ├── smoke_milvus_rag.py
+│   │   │   │   ├── smoke_pgvector_rag.py
+│   │   │   │   ├── smoke_qdrant_rag.py
+│   │   │   │   ├── smoke_weaviate_rag.py
+│   │   │   │   ├── start_retrieval_chroma.sh
+│   │   │   │   ├── start_retrieval_faiss.sh
+│   │   │   │   ├── start_retrieval_milvus.sh
+│   │   │   │   ├── start_retrieval_pgvector.sh
+│   │   │   │   ├── start_retrieval_qdrant.sh
+│   │   │   │   └── start_retrieval_weaviate.sh
+│   │   │   ├── utils\
+│   │   │   │   ├── __init__.py
+│   │   │   │   ├── chroma_retriever.py
+│   │   │   │   ├── eval_paths.py
+│   │   │   │   ├── faiss_retriever.py
+│   │   │   │   ├── hf_chat_inputs.py
+│   │   │   │   ├── milvus_retriever.py
+│   │   │   │   ├── model_paths.py
+│   │   │   │   ├── mysql_policy.py
+│   │   │   │   ├── mysql_settings.py
+│   │   │   │   ├── pgvector_retriever.py
+│   │   │   │   ├── prompts.py
+│   │   │   │   ├── qdrant_retriever.py
+│   │   │   │   ├── radar_plots.py
+│   │   │   │   ├── rag_retrieval_config.py
+│   │   │   │   ├── report.py
+│   │   │   │   ├── retrieval_metrics.py
+│   │   │   │   ├── subsample.py
+│   │   │   │   └── weaviate_retriever.py
+│   │   │   ├── cost_analysis.md
+│   │   │   ├── docker-compose.chroma.yml
+│   │   │   ├── docker-compose.milvus.yml
+│   │   │   ├── docker-compose.pgvector.yml
+│   │   │   ├── docker-compose.qdrant.yml
+│   │   │   ├── docker-compose.weaviate.yml
+│   │   │   ├── gen_cost_analysis.py
+│   │   │   ├── gen_macos_code_box.py
+│   │   │   ├── gen_report_charts.py
+│   │   │   ├── gen_report_docx_v2.py
+│   │   │   ├── gen_report_final.py
+│   │   │   ├── gen_report_final_v2.py
+│   │   │   ├── requirements.txt
+│   │   │   └── run_eval.py
+│   │   ├── worktree\
+│   │   │   ├── 6f1b6d3e-55d5-4abb-8ffe-cd91b6e2e2b2\
+│   │   │   └── 88caf21d-6bf6-45f5-8b72-4e5ade12090d\
+│   │   ├── _update_survey_docx.py
+│   │   └── print_directory_tree.py
+│   └── 6f1b6d3e-55d5-4abb-8ffe-cd91b6e2e2b2\
+│       ├── agents\
+│       │   └── vector_index_policy_unzipped\
+│       │       └── vector_index_policy\
+│       │           ├── model_name.txt
+│       │           ├── policy.faiss
+│       │           └── policy_chunks.json
+│       ├── eval\
+│       │   ├── config\
+│       │   │   ├── eas_models.example.json
+│       │   │   ├── env
+│       │   │   ├── env.example
+│       │   │   ├── mysql.example.json
+│       │   │   ├── rag_retrieval.example.json
+│       │   │   ├── rag_retrieval.json
+│       │   │   ├── rag_retrieval.milvus.example.json
+│       │   │   ├── rag_retrieval.pgvector.example.json
+│       │   │   ├── rag_retrieval.qdrant.example.json
+│       │   │   └── rag_retrieval.weaviate.example.json
+│       │   ├── data\
+│       │   │   ├── seed42\
+│       │   │   │   ├── _sampling_meta.json
+│       │   │   │   ├── classification.json
+│       │   │   │   ├── nl2sql.json
+│       │   │   │   └── rag.json
+│       │   │   ├── seed42n100\
+│       │   │   │   ├── _sampling_meta.json
+│       │   │   │   ├── classification.json
+│       │   │   │   ├── nl2sql.json
+│       │   │   │   └── rag.json
+│       │   │   ├── classification.json
+│       │   │   ├── nl2sql.json
+│       │   │   └── rag.json
+│       │   ├── docs\
+│       │   │   ├── # 开源大模型选型评测报告（4模型完整版）.md
+│       │   │   ├── analysis_qwen3_seed42n100_20260405.md
+│       │   │   ├── directory_structure.md
+│       │   │   ├── directory_structure_brief.md
+│       │   │   ├── embedding_retrieval_evaluation_report.md
+│       │   │   ├── evaluation_metrics_by_scenario.md
+│       │   │   ├── evaluation_metrics_reference.md
+│       │   │   ├── external_benchmarks_ceval_cmmlu_dusql_dureader.md
+│       │   │   ├── four_model_efficiency_engineering_table.md
+│       │   │   ├── four_model_metric_system.md
+│       │   │   ├── four_model_metric_system_xmind.md
+│       │   │   ├── four_model_score_derivation_seed42.md
+│       │   │   ├── gold_label_generation.md
+│       │   │   ├── nl2sql_evaluation_metrics.md
+│       │   │   ├── nl2sql_zeroshot_exec_mismatch_seed42n100.md
+│       │   │   ├── rag_pipeline_flowchart.md
+│       │   │   └── run_commands.md
+│       │   ├── evaluators\
+│       │   │   ├── __init__.py
+│       │   │   ├── classification_eval.py
+│       │   │   ├── nl2sql_eval.py
+│       │   │   └── rag_eval.py
+│       │   ├── models\
+│       │   │   ├── __init__.py
+│       │   │   └── model_registry.py
+│       │   ├── results\
+│       │   │   ├── backup\
+│       │   │   │   ├── 20260404_035143_report.md
+│       │   │   │   ├── 20260404_035143_summary.json
+│       │   │   │   ├── 20260404_044058_report.md
+│       │   │   │   ├── 20260404_044058_summary.json
+│       │   │   │   ├── 20260404_080527_radar_fewshot.png
+│       │   │   │   ├── 20260404_080527_radar_zeroshot.png
+│       │   │   │   ├── 20260404_080527_report.md
+│       │   │   │   ├── 20260404_080527_summary.json
+│       │   │   │   ├── 20260404_094336_radar_fewshot.png
+│       │   │   │   ├── 20260404_094336_radar_zeroshot.png
+│       │   │   │   ├── 20260404_094336_report.md
+│       │   │   │   ├── 20260404_094336_summary.json
+│       │   │   │   ├── 20260404_104139_radar_fewshot.png
+│       │   │   │   ├── 20260404_104139_radar_zeroshot.png
+│       │   │   │   ├── 20260404_104139_report.md
+│       │   │   │   ├── 20260404_104139_summary.json
+│       │   │   │   ├── 20260404_110116_radar_fewshot.png
+│       │   │   │   ├── 20260404_110116_radar_zeroshot.png
+│       │   │   │   ├── 20260404_110116_report.md
+│       │   │   │   ├── 20260404_110116_summary.json
+│       │   │   │   ├── 20260404_113250_radar_fewshot.png
+│       │   │   │   ├── 20260404_113250_radar_zeroshot.png
+│       │   │   │   ├── 20260404_113250_report.md
+│       │   │   │   ├── 20260404_113250_summary.json
+│       │   │   │   ├── 20260404_121137_radar_fewshot.png
+│       │   │   │   ├── 20260404_121137_radar_zeroshot.png
+│       │   │   │   ├── 20260404_121137_report.md
+│       │   │   │   ├── 20260404_121137_summary.json
+│       │   │   │   ├── benchmark_llama3.1-8b-instruct.json
+│       │   │   │   ├── benchmark_qwen3-8b-instruct.json
+│       │   │   │   ├── download_models.log
+│       │   │   │   └── qwen3_local_full_eval.log
+│       │   │   ├── by_model\
+│       │   │   │   ├── chatglm2-6b\
+│       │   │   │   │   ├── seed42\
+│       │   │   │   │   │   ├── generations\
+│       │   │   │   │   │   │   ├── classification.json
+│       │   │   │   │   │   │   ├── nl2sql.json
+│       │   │   │   │   │   │   └── rag.json
+│       │   │   │   │   │   ├── 20260404_141555.json
+│       │   │   │   │   │   ├── 20260404_141555_radar_fewshot.png
+│       │   │   │   │   │   ├── 20260404_141555_radar_zeroshot.png
+│       │   │   │   │   │   ├── 20260404_141555_report.md
+│       │   │   │   │   │   ├── 20260404_141555_summary.json
+│       │   │   │   │   │   ├── 20260406_031035.json
+│       │   │   │   │   │   ├── 20260406_031035_radar_fewshot.png
+│       │   │   │   │   │   ├── 20260406_031035_radar_zeroshot.png
+│       │   │   │   │   │   ├── 20260406_031035_report.md
+│       │   │   │   │   │   └── 20260406_031035_summary.json
+│       │   │   │   │   └── benchmark_chatglm2-6b.json
+│       │   │   │   ├── glm-4-9b-chat\
+│       │   │   │   │   ├── seed42\
+│       │   │   │   │   │   ├── generations\
+│       │   │   │   │   │   │   ├── classification.json
+│       │   │   │   │   │   │   ├── nl2sql.json
+│       │   │   │   │   │   │   └── rag.json
+│       │   │   │   │   │   ├── 20260406_000917.json
+│       │   │   │   │   │   ├── 20260406_000917_radar_fewshot.png
+│       │   │   │   │   │   ├── 20260406_000917_radar_zeroshot.png
+│       │   │   │   │   │   ├── 20260406_000917_report.md
+│       │   │   │   │   │   └── 20260406_000917_summary.json
+│       │   │   │   │   ├── 20260405_143526.json
+│       │   │   │   │   ├── 20260405_143526_report.md
+│       │   │   │   │   ├── 20260405_143526_summary.json
+│       │   │   │   │   └── benchmark_glm-4-9b-chat.json
+│       │   │   │   ├── llama3.1-8b-instruct\
+│       │   │   │   │   ├── seed42\
+│       │   │   │   │   │   ├── generations\
+│       │   │   │   │   │   │   ├── classification.json
+│       │   │   │   │   │   │   ├── nl2sql.json
+│       │   │   │   │   │   │   └── rag.json
+│       │   │   │   │   │   ├── 20260404_121137.json
+│       │   │   │   │   │   ├── 20260404_154441.json
+│       │   │   │   │   │   ├── 20260404_154441_radar_fewshot.png
+│       │   │   │   │   │   ├── 20260404_154441_radar_zeroshot.png
+│       │   │   │   │   │   ├── 20260404_154441_report.md
+│       │   │   │   │   │   ├── 20260404_154441_summary.json
+│       │   │   │   │   │   ├── 20260406_024930.json
+│       │   │   │   │   │   ├── 20260406_024930_radar_fewshot.png
+│       │   │   │   │   │   ├── 20260406_024930_radar_zeroshot.png
+│       │   │   │   │   │   ├── 20260406_024930_report.md
+│       │   │   │   │   │   └── 20260406_024930_summary.json
+│       │   │   │   │   ├── seed42n100\
+│       │   │   │   │   │   ├── generations\
+│       │   │   │   │   │   │   ├── classification.json
+│       │   │   │   │   │   │   ├── nl2sql.json
+│       │   │   │   │   │   │   └── rag.json
+│       │   │   │   │   │   ├── 20260405_110822.json
+│       │   │   │   │   │   ├── 20260405_110822_radar_fewshot.png
+│       │   │   │   │   │   ├── 20260405_110822_radar_zeroshot.png
+│       │   │   │   │   │   ├── 20260405_110822_report.md
+│       │   │   │   │   │   └── 20260405_110822_summary.json
+│       │   │   │   │   └── benchmark_llama3.1-8b-instruct.json
+│       │   │   │   ├── qwen3-8b-instruct\
+│       │   │   │   │   ├── seed42\
+│       │   │   │   │   │   ├── generations\
+│       │   │   │   │   │   │   ├── classification.json
+│       │   │   │   │   │   │   ├── nl2sql.json
+│       │   │   │   │   │   │   └── rag.json
+│       │   │   │   │   │   ├── 20260404_152340.json
+│       │   │   │   │   │   ├── 20260404_152340_radar_fewshot.png
+│       │   │   │   │   │   ├── 20260404_152340_radar_zeroshot.png
+│       │   │   │   │   │   ├── 20260404_152340_report.md
+│       │   │   │   │   │   ├── 20260404_152340_summary.json
+│       │   │   │   │   │   ├── 20260406_024050.json
+│       │   │   │   │   │   ├── 20260406_024050_radar_fewshot.png
+│       │   │   │   │   │   ├── 20260406_024050_radar_zeroshot.png
+│       │   │   │   │   │   ├── 20260406_024050_report.md
+│       │   │   │   │   │   ├── 20260406_024050_summary.json
+│       │   │   │   │   │   ├── 20260406_025917.json
+│       │   │   │   │   │   ├── 20260406_025917_radar_fewshot.png
+│       │   │   │   │   │   ├── 20260406_025917_radar_zeroshot.png
+│       │   │   │   │   │   ├── 20260406_025917_report.md
+│       │   │   │   │   │   ├── 20260406_025917_retrieval_metrics.json
+│       │   │   │   │   │   └── 20260406_025917_summary.json
+│       │   │   │   │   ├── seed42n100\
+│       │   │   │   │   │   ├── generations\
+│       │   │   │   │   │   │   ├── classification.json
+│       │   │   │   │   │   │   ├── nl2sql.json
+│       │   │   │   │   │   │   └── rag.json
+│       │   │   │   │   │   ├── 20260405_094610.json
+│       │   │   │   │   │   ├── 20260405_094610_radar_fewshot.png
+│       │   │   │   │   │   ├── 20260405_094610_radar_zeroshot.png
+│       │   │   │   │   │   ├── 20260405_094610_report.md
+│       │   │   │   │   │   ├── 20260405_094610_summary.json
+│       │   │   │   │   │   ├── 20260405_123815.json
+│       │   │   │   │   │   ├── 20260405_123815_radar_fewshot.png
+│       │   │   │   │   │   ├── 20260405_123815_radar_zeroshot.png
+│       │   │   │   │   │   ├── 20260405_123815_report.md
+│       │   │   │   │   │   ├── 20260405_123815_summary.json
+│       │   │   │   │   │   └── nl2sql_zeroshot_exec_mismatch.json
+│       │   │   │   │   └── benchmark_qwen3-8b-instruct.json
+│       │   │   │   └── seed42\
+│       │   │   │       ├── generations\
+│       │   │   │       │   ├── classification.json
+│       │   │   │       │   ├── nl2sql.json
+│       │   │   │       │   └── rag.json
+│       │   │   │       ├── 20260404_035143.json
+│       │   │   │       ├── 20260404_044058.json
+│       │   │   │       ├── 20260404_080527.json
+│       │   │   │       ├── 20260404_094336.json
+│       │   │   │       ├── 20260404_104139.json
+│       │   │   │       ├── 20260404_110116.json
+│       │   │   │       └── 20260404_113250.json
+│       │   │   ├── embedding_bge-large-zh-v1.5_full_rag\
+│       │   │   │   ├── bge-large-zh-v1.5\
+│       │   │   │   │   ├── metrics.json
+│       │   │   │   │   └── policy.faiss
+│       │   │   │   └── summary.json
+│       │   │   ├── embedding_bge-m3_full_rag\
+│       │   │   │   ├── bge-m3\
+│       │   │   │   │   ├── metrics.json
+│       │   │   │   │   └── policy.faiss
+│       │   │   │   └── summary.json
+│       │   │   ├── embedding_bge_large_zh_v15_full_rag\
+│       │   │   │   ├── bge-large-zh-v1.5\
+│       │   │   │   │   ├── metrics.json
+│       │   │   │   │   └── policy.faiss
+│       │   │   │   └── summary.json
+│       │   │   ├── embedding_bge_m3_full_rag\
+│       │   │   │   ├── bge-m3\
+│       │   │   │   │   ├── metrics.json
+│       │   │   │   │   └── policy.faiss
+│       │   │   │   └── summary.json
+│       │   │   ├── embedding_gte-large-zh_full_rag\
+│       │   │   │   ├── gte-large-zh\
+│       │   │   │   │   ├── metrics.json
+│       │   │   │   │   └── policy.faiss
+│       │   │   │   └── summary.json
+│       │   │   ├── embedding_gte_large_zh_full_rag\
+│       │   │   │   ├── gte-large-zh\
+│       │   │   │   │   ├── metrics.json
+│       │   │   │   │   └── policy.faiss
+│       │   │   │   └── summary.json
+│       │   │   ├── embedding_qwen3-embedding-0.6B_full_rag\
+│       │   │   │   ├── qwen3-embedding-0.6B\
+│       │   │   │   │   ├── metrics.json
+│       │   │   │   │   └── policy.faiss
+│       │   │   │   └── summary.json
+│       │   │   ├── embedding_qwen3_embedding_06b_full_rag\
+│       │   │   │   ├── qwen3-embedding-0.6B\
+│       │   │   │   │   ├── metrics.json
+│       │   │   │   │   ├── policy.faiss
+│       │   │   │   │   └── policy_chunks.json
+│       │   │   │   └── summary.json
+│       │   │   ├── embedding_text2vec-base-chinese_full_rag\
+│       │   │   │   ├── text2vec-base-chinese\
+│       │   │   │   │   ├── metrics.json
+│       │   │   │   │   └── policy.faiss
+│       │   │   │   └── summary.json
+│       │   │   ├── embedding_text2vec_base_chinese_full_rag\
+│       │   │   │   ├── text2vec-base-chinese\
+│       │   │   │   │   ├── metrics.json
+│       │   │   │   │   └── policy.faiss
+│       │   │   │   └── summary.json
+│       │   │   └── seed42_4model_compare\
+│       │   │       ├── seed42_4models_20260406_031035_radar_fewshot.png
+│       │   │       ├── seed42_4models_20260406_031035_radar_fewshot_v2.png
+│       │   │       ├── seed42_4models_20260406_031035_radar_zeroshot.png
+│       │   │       └── seed42_4models_20260406_031035_radar_zeroshot_v2.png
+│       │   ├── scripts\
+│       │   │   ├── _clear_vector_dbs_eval.py
+│       │   │   ├── analyze_nl2sql_results.py
+│       │   │   ├── benchmark_embedding_retrieval.py
+│       │   │   ├── benchmark_faiss_perf.py
+│       │   │   ├── benchmark_inference.py
+│       │   │   ├── benchmark_model_db_retrieval_matrix.py
+│       │   │   ├── benchmark_vector_db_perf.py
+│       │   │   ├── build_faiss_index.py
+│       │   │   ├── clear_vector_dbs_eval.sh
+│       │   │   ├── compute_rag_retrieval_metrics.py
+│       │   │   ├── download_models.py
+│       │   │   ├── export_embedding_retrieval_report.py
+│       │   │   ├── generate_all_eval_data.py
+│       │   │   ├── generate_rag_dataset.py
+│       │   │   ├── ingest_policy_chunks_to_chroma.py
+│       │   │   ├── ingest_policy_chunks_to_milvus.py
+│       │   │   ├── ingest_policy_chunks_to_pgvector.py
+│       │   │   ├── ingest_policy_chunks_to_qdrant.py
+│       │   │   ├── ingest_policy_chunks_to_weaviate.py
+│       │   │   ├── install_pytorch_cu124_aliyun.sh
+│       │   │   ├── make_macos_eval_snippet.py
+│       │   │   ├── merge_benchmark_json.py
+│       │   │   ├── plot_search_throughput_comparison.py
+│       │   │   ├── plot_seed42_four_model_radar.py
+│       │   │   ├── READ_ME.md
+│       │   │   ├── rebuild_policy_chunks_from_mysql_and_build_faiss.py
+│       │   │   ├── regenerate_report.py
+│       │   │   ├── run_benchmark_vector_db_bge_m3.sh
+│       │   │   ├── run_benchmark_vector_db_qwen3.sh
+│       │   │   ├── run_eval_api.sh
+│       │   │   ├── run_eval_cuda.sh
+│       │   │   ├── run_eval_full1200.sh
+│       │   │   ├── run_eval_glm4_9b_seed42n100.sh
+│       │   │   ├── run_eval_seed42.sh
+│       │   │   ├── run_eval_seed42n100.sh
+│       │   │   ├── run_mmlu_pro_zhen.py
+│       │   │   ├── run_retrieval_matrix_bge_m3.sh
+│       │   │   ├── run_retrieval_matrix_qwen3.sh
+│       │   │   ├── smoke_chroma_rag.py
+│       │   │   ├── smoke_faiss_rag.py
+│       │   │   ├── smoke_milvus_rag.py
+│       │   │   ├── smoke_pgvector_rag.py
+│       │   │   ├── smoke_qdrant_rag.py
+│       │   │   ├── smoke_weaviate_rag.py
+│       │   │   ├── start_retrieval_chroma.sh
+│       │   │   ├── start_retrieval_faiss.sh
+│       │   │   ├── start_retrieval_milvus.sh
+│       │   │   ├── start_retrieval_pgvector.sh
+│       │   │   ├── start_retrieval_qdrant.sh
+│       │   │   └── start_retrieval_weaviate.sh
+│       │   ├── utils\
+│       │   │   ├── __init__.py
+│       │   │   ├── chroma_retriever.py
+│       │   │   ├── eval_paths.py
+│       │   │   ├── faiss_retriever.py
+│       │   │   ├── hf_chat_inputs.py
+│       │   │   ├── milvus_retriever.py
+│       │   │   ├── model_paths.py
+│       │   │   ├── mysql_policy.py
+│       │   │   ├── mysql_settings.py
+│       │   │   ├── pgvector_retriever.py
+│       │   │   ├── prompts.py
+│       │   │   ├── qdrant_retriever.py
+│       │   │   ├── radar_plots.py
+│       │   │   ├── rag_retrieval_config.py
+│       │   │   ├── report.py
+│       │   │   ├── retrieval_metrics.py
+│       │   │   ├── subsample.py
+│       │   │   └── weaviate_retriever.py
+│       │   ├── 200
+│       │   ├── cost_analysis.md
+│       │   ├── docker-compose.chroma.yml
+│       │   ├── docker-compose.milvus.yml
+│       │   ├── docker-compose.pgvector.yml
+│       │   ├── docker-compose.qdrant.yml
+│       │   ├── docker-compose.weaviate.yml
+│       │   ├── gen_cost_analysis.py
+│       │   ├── gen_macos_code_box.py
+│       │   ├── gen_report_charts.py
+│       │   ├── gen_report_docx_v2.py
+│       │   ├── gen_report_final.py
+│       │   ├── gen_report_final_v2.py
+│       │   ├── requirements.txt
+│       │   └── run_eval.py
+│       ├── files_zip_extracted\
+│       │   ├── classification.json
+│       │   ├── classification_eval.py
+│       │   ├── model_registry.py
+│       │   ├── nl2sql.json
+│       │   ├── nl2sql_eval.py
+│       │   ├── prompts.py
+│       │   ├── rag.json
+│       │   ├── rag_eval.py
+│       │   ├── README.md
+│       │   ├── report.py
+│       │   └── run_eval.py
+│       ├── _update_survey_docx.py
+│       └── README.md
+├── _update_survey_docx.py
+├── DIRECTORY_TREE.txt
+└── print_directory_tree.py
