@@ -12,13 +12,26 @@ FAISS + text2vec（与 agents 线上一致）：
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 from typing import Any, Optional, Union
 
-from utils.model_paths import text2vec_weights_dir
+
+def _text2vec_weights_dir() -> Path:
+    """RAG/FAISS 句向量默认目录。"""
+    raw = os.environ.get("ZHEN_MODELS_HUB", "").strip()
+    if raw:
+        models_hub = Path(raw).expanduser().resolve()
+    else:
+        # 默认 <AIprojects>/models
+        eval_root = Path(__file__).resolve().parent.parent
+        ai_projects = eval_root.parent.parent
+        models_hub = (ai_projects / "models").resolve()
+    return models_hub / "temp" / "text2vec-base-chinese"
+
 
 # 默认 <AIprojects>/models/temp/text2vec-base-chinese（768 维）；可用 ZHEN_MODELS_HUB 改根目录
-TEXT2VEC_LOCAL_DIR = text2vec_weights_dir()
+TEXT2VEC_LOCAL_DIR = _text2vec_weights_dir()
 DEFAULT_TEXT2VEC_MODEL = str(TEXT2VEC_LOCAL_DIR)
 
 
