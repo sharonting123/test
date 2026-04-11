@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "projectName": "F:\\Openswam\\projects\\codes",
   "projectPath": "F:\\Openswam\\projects\\codes",
-  "scannedAt": "2026-04-11T01:58:50.514Z",
+  "scannedAt": "2026-04-11T02:26:09.066Z",
   "project": {
-    "totalModules": 63,
+    "totalModules": 62,
     "totalTests": 0,
     "languages": [
       {
@@ -45,7 +45,6 @@
         "eval/models/model_registry.py",
         "eval/models/__init__.py",
         "eval/run_eval.py",
-        "eval/scripts/analyze_nl2sql_results.py",
         "eval/scripts/benchmark_embedding_retrieval.py",
         "eval/scripts/benchmark_faiss_perf.py",
         "eval/scripts/benchmark_inference.py",
