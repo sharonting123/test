@@ -6,7 +6,6 @@
 
 ```
 eval/
-├── run_eval.py                 # 主入口（请在 eval 目录下运行）
 ├── requirements.txt
 ├── docker-compose.qdrant.yml   # Qdrant 本地
 ├── docker-compose.milvus.yml   # Milvus standalone（etcd+minio）
@@ -16,9 +15,6 @@ eval/
 ├── docker/                     # 预留目录（当前为空）
 ├── docs/                       # 指标、命令、目录结构与分析文档
 ├── results/                    # 输出 JSON / Markdown / 图表
-├── gen_report_final.py         # 报告生成脚本
-├── gen_report_docx_v2.py
-├── gen_report_charts.py
 ├── config/
 │   ├── eas_models.example.json # PAI-EAS 配置样例
 │   ├── mysql.example.json      # MySQL + 政策表字段模板
@@ -103,50 +99,9 @@ pip install faiss-cpu sentence-transformers
 
 ## 运行方式
 
-**启动命令速查（含 seed42、造数）：** 见 [`docs/run_commands.md`](docs/run_commands.md)。
+**注意：** 模型评测功能已被移除。本目录主要保留 RAG 检索相关的功能与配置。
 
-```bash
-cd /mnt/workspace/AIprojects/codes/eval
-
-# 单模型 · 全场景 · Zero-shot + Few-shot（需本地 GPU 与显存）
-python run_eval.py --model chatglm2-6b --task all --mode both
-
-# NL2SQL 不连库（仅语法与 EM）
-python run_eval.py --model qwen2.5-7b-instruct --task nl2sql --no-exec
-
-# 全模型轮询
-python run_eval.py --model all --task all --mode both
-
-# 每任务随机抽 N 条（验链路 / 省时间；指标仅作 smoke 参考）
-python run_eval.py --model qwen3-8b-instruct --task all --mode both --max-samples 20
-
-# 同上，并把抽样后的 JSON 落盘到 data/seed42、结果写到 by_model/seed42/，且拆分 generations/*.json
-python run_eval.py --model qwen3-8b-instruct --task all --mode both --max-samples 20 --sample-seed 42 \
-  --export-sample-dir data/seed42 --by-model-subdir seed42
-```
-
-`generations/*.json` 在 **zeroshot + fewshot** 并存时为 `{"items":[...], "modes":[...]}`：**两模式完全相同的字段**（如 `question`、`gold`）只在顶层出现一份；**不一致的字段**（如 NL2SQL 的 `pred_sql`）放在 `zeroshot` / `fewshot` 子对象里。若两模式输出完全相同（如分类全对且 `raw` 一致），则不再重复整段列表。
-
-### 模型与路径约定（本地）
-
-- **通用权重根**：默认 ``<仓库上一级>/models``（即 `eval` → `codes` → 再上一级下的 `models/`，相对 eval 常为 ``../../models``），可用 **`ZHEN_MODELS_HUB`** 设为相对或绝对路径。
-- **多 Embedding 选型**：各句向量放在 ``<models>/embedding/<模型名>/``（每目录一套 HF 权重），或用 **`ZHEN_EMBEDDING_HUB`** 只改 embedding 父目录。
-- **Llama 3.1 8B Instruct**：默认 ``<models>/Llama/Llama-3.1-8B-Instruct``；其它路径用 **`ZHEN_LOCAL_LLAMA31_8B`**。
-
-### 多 Embedding 离线检索评测（不加载 LLM）
-
-对 embedding 目录批量建 FAISS，用同一套 `rag.json`（`question` + `policy_id`）算 Hit@K / P@K / MRR；指标定义见 [`docs/evaluation_metrics_reference.md`](docs/evaluation_metrics_reference.md) §4.6。
-
-```bash
-cd eval
-# 扫描 <models>/embedding/ 下所有含 config.json 的子目录
-python scripts/benchmark_embedding_retrieval.py --rag-json data/seed42/rag.json --device cuda
-
-# 只跑指定子目录，并指定输出
-python scripts/benchmark_embedding_retrieval.py --models my-bge my-text2vec --out-dir results/emb_bench_1
-```
-
-端到端 RAG 且固定本地 Llama：``USE_API=0``，在 `config/rag_retrieval.json` 把 **`embedding_model`** 设为某一 embedding 的绝对路径，再照常 `python run_eval.py --model llama3.1-8b-instruct --task rag ...`。
+启动向量数据库与 RAG 检索：
 
 ### RAG 使用 Qdrant（替代本地 FAISS）
 

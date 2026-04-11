@@ -12,4 +12,4 @@ for f in "$CHUNKS" "$FAISS_IDX"; do
 done
 echo "[ok] FAISS 索引与 chunks 已就绪"
 echo "     配置 config/rag_retrieval.json 中 mode=faiss（faiss_index / chunks_json 指向上述路径）"
-echo "     评测: python run_eval.py --task rag ..."
+echo "     模型评测功能已被移除；保留的是 RAG 检索功能"
